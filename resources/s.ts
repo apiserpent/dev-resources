@@ -603,6 +603,14 @@ export const resources: Resource[] = [
         url: 'https://sizzy.co/',
     },
     {
+        name: 'SkaleAgents',
+        description:
+            'Control plane for AI DevOps agents. Sign in with Google, publish specialist agents, connect MCP from your IDE.',
+        categories: ['AI'],
+        url: 'https://skaleagents.com',
+        keywords: ['ai agents', 'devops', 'mcp', 'developer tools', 'ai devops', 'automation'],
+    },
+    {
         name: 'Skelementor',
         description: 'The largest ready-to-use, free Elementor component library',
         categories: ['Template', 'UI', 'Design'],
@@ -697,6 +705,13 @@ export const resources: Resource[] = [
             'Every two weeks our editorial team works on short, relevant articles for the upcoming issue. The newsletter is sent out bi-weekly, on Tuesdays.',
         categories: ['Newsletter', 'Programming'],
         url: 'https://www.smashingmagazine.com/the-smashing-newsletter/',
+    },
+    {
+        name: 'SMSala',
+        description:
+            'SMSala is a global business messaging platform providing reliable SMS, Voice, WhatsApp, and communication solutions for businesses worldwide.',
+        categories: ['Marketing'],
+        url: 'https://smsala.com/en/',
     },
     {
         name: 'snappify',
@@ -870,6 +885,14 @@ export const resources: Resource[] = [
         categories: ['Marketing'],
         url: 'https://sparqo.ai/',
         keywords: ['marketing'],
+    },
+    {
+        name: 'SpecQuill',
+        description:
+            'Chrome and Edge side-panel UI inspector that extracts OKLCH design tokens, checks WCAG 2.1 contrast, and exports clean Tailwind CSS v4 and React JSX.',
+        categories: ['Extension', 'UI', 'Tooling'],
+        url: 'https://apps.orzi.me/specquill/',
+        keywords: ['chrome extension', 'edge extension', 'css inspector', 'tailwind css', 'design tokens', 'oklch'],
     },
     {
         name: 'SpeedUp AI',

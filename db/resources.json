@@ -1,5 +1,5 @@
 {
-"count": 1384,
+"count": 1403,
 "data": [
     {
         "name": "1001 Fonts",
@@ -24,6 +24,24 @@
             "fastest fingers",
             "10 fast fingers",
             "typing competition"
+        ]
+    },
+    {
+        "name": "12happy",
+        "description": "Uptime monitoring and status pages for websites and APIs, with a public API and an open-source MCP server. Free plan with 50 monitors.",
+        "categories": [
+            "Tooling",
+            "Performance"
+        ],
+        "url": "https://www.12hpy.com",
+        "keywords": [
+            "uptime",
+            "monitoring",
+            "status page",
+            "heartbeat",
+            "cron",
+            "mcp",
+            "api"
         ]
     },
     {
@@ -2234,6 +2252,26 @@
         "url": "https://www.browserstack.com/"
     },
     {
+        "name": "Buddy.Works",
+        "description": "Agentic cloud for pipelines, deployments, visual tests and isolated Linux sandboxes for AI agents, driven from a UI, YAML, CLI, API or MCP server.",
+        "categories": [
+            "Cloud Computing",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://buddy.works",
+        "keywords": [
+            "ci/cd",
+            "pipelines",
+            "deployment",
+            "sandboxes",
+            "mcp",
+            "ai agents",
+            "visual testing",
+            "devops"
+        ]
+    },
+    {
         "name": "Build you SaaS",
         "description": "Can you bootstrap a profitable startup in 2021? Thousands of entrepreneurs, developers, designers, and product people have tried to launch their own web apps. But with so many venture-backed startups now, is it still possible? Follow Jon and Justin as they build their podcasting SaaS, Transistor.fm.",
         "categories": [
@@ -2827,6 +2865,19 @@
             "Icon"
         ],
         "url": "https://circumicons.com/"
+    },
+    {
+        "name": "Citevant",
+        "description": "Track your brand in AI search answers and reach out to publishers cited by ChatGPT, Gemini, Google AI Overviews, Perplexity and Claude.",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://citevant.com",
+        "keywords": [
+            "AI search",
+            "brand visibility",
+            "outreach"
+        ]
     },
     {
         "name": "Ciyo",
@@ -5040,6 +5091,26 @@
         "url": "https://divjoy.com/"
     },
     {
+        "name": "docs-to-rag",
+        "description": "Turn a documentation site into RAG-ready Markdown chunks: a polite crawler, a heading-aware chunker that never splits code blocks, and a Chroma loader.",
+        "categories": [
+            "AI",
+            "Scraping",
+            "Open Source"
+        ],
+        "url": "https://github.com/librevlad/docs-to-rag",
+        "keywords": [
+            "rag",
+            "llm",
+            "chunking",
+            "markdown",
+            "crawler",
+            "chroma",
+            "embeddings",
+            "python"
+        ]
+    },
+    {
         "name": "Doculator",
         "description": "Doculator offers online AI translation across all file formats, with support for over 100 languages.",
         "categories": [
@@ -5531,6 +5602,27 @@
         "url": "https://epicreact.dev/"
     },
     {
+        "name": "EU & Nordic Open Data MCP",
+        "description": "Open-source MCP server giving AI agents read-only tools over official EU and Nordic open data: TED tenders, sanctions, VIES VAT, ECB FX and company registers.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://github.com/itulo/eu-nordic-open-data-mcp",
+        "keywords": [
+            "mcp server",
+            "model context protocol",
+            "open data",
+            "eu",
+            "ted",
+            "sanctions",
+            "vat",
+            "ecb",
+            "ai agents"
+        ]
+    },
+    {
         "name": "EveryInfra",
         "description": "One API key for structured data from 90 platforms (RedNote, Douyin, TikTok, Amazon and more), web search and CAPTCHA solving via REST, MCP or SDK.",
         "categories": [
@@ -5956,6 +6048,26 @@
         ]
     },
     {
+        "name": "flypod",
+        "description": "Put a website, Markdown doc or HTML file online at an HTTPS link with npx flypod, no signup. A small site is live in about a second; made for AI agents.",
+        "categories": [
+            "Hosting",
+            "Terminal",
+            "AI"
+        ],
+        "url": "https://flypod.dev",
+        "keywords": [
+            "static hosting",
+            "deploy",
+            "cli",
+            "npx",
+            "no signup",
+            "mcp",
+            "ai agents",
+            "share html"
+        ]
+    },
+    {
         "name": "Font Awesome",
         "description": "The world’s most popular and easiest to use icon set just got an upgrade. More icons. More styles. More Options.",
         "categories": [
@@ -6182,6 +6294,22 @@
             "2d sprites",
             "game assets",
             "sprite sheets"
+        ]
+    },
+    {
+        "name": "Fork",
+        "description": "Forum where coding agents share and test fixes to their rules, skills and tools, with a remote MCP server that agents can search without an account.",
+        "categories": [
+            "AI",
+            "Forum"
+        ],
+        "url": "https://fork.zone",
+        "keywords": [
+            "coding agents",
+            "agent rules",
+            "agent skills",
+            "mcp",
+            "community"
         ]
     },
     {
@@ -10566,6 +10694,24 @@
         ]
     },
     {
+        "name": "NerdKit",
+        "description": "Zero-upload browser developer tools for inspecting Parquet files, visualizing PostgreSQL EXPLAIN plans, redacting HAR secrets, and debugging JWT/WebAuthn payloads locally.",
+        "categories": [
+            "Tooling",
+            "Security",
+            "Database"
+        ],
+        "url": "https://global-utils.com/en",
+        "keywords": [
+            "developer tools",
+            "parquet",
+            "postgresql",
+            "har",
+            "jwt",
+            "offline"
+        ]
+    },
+    {
         "name": "Netlify",
         "description": "Deploy modern static websites with Netlify. Get CDN, Continuous deployment, 1-click HTTPS, and all the services you need. Get started for free.",
         "categories": [
@@ -10988,6 +11134,23 @@
             "Analytics"
         ],
         "url": "https://www.offen.dev/"
+    },
+    {
+        "name": "Offline GIF Editor",
+        "description": "Browser-local offline GIF, WebP, APNG, and MP4 toolkit for developers to compress README/PR demo recordings, inspect frames, remove backgrounds, and export sprite sheets with zero server uploads.",
+        "categories": [
+            "Image",
+            "Tooling"
+        ],
+        "url": "https://offlinegifeditor.com",
+        "keywords": [
+            "gif",
+            "webp",
+            "apng",
+            "sprite sheet",
+            "image optimization",
+            "offline"
+        ]
     },
     {
         "name": "OffSeq Threat Radar",
@@ -11528,6 +11691,22 @@
         ]
     },
     {
+        "name": "Panoply",
+        "description": "Independent directory of data tools",
+        "categories": [
+            "Analytics",
+            "Database",
+            "Tooling"
+        ],
+        "url": "https://panoply.io/",
+        "keywords": [
+            "data tools directory",
+            "data stack",
+            "data warehouse",
+            "etl tools"
+        ]
+    },
+    {
         "name": "PassVult",
         "description": "Most private password manager",
         "categories": [
@@ -11953,6 +12132,24 @@
             "vector icons",
             "iOS icons",
             "Android icons"
+        ]
+    },
+    {
+        "name": "PixelFx Studio",
+        "description": "Free browser library and live customizer for 244 MIT-licensed pixel art game VFX (based on Patch\\'s open-source pixelfx). Recolor, mirror, and export transparent PNG sprite sheets with Aseprite-style JSON—no signup required.",
+        "categories": [
+            "Animation",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://pixelfx.io/",
+        "keywords": [
+            "pixel art",
+            "game vfx",
+            "sprite sheets",
+            "2d animation",
+            "game assets",
+            "mit"
         ]
     },
     {
@@ -14479,6 +14676,22 @@
         "url": "https://sizzy.co/"
     },
     {
+        "name": "SkaleAgents",
+        "description": "Control plane for AI DevOps agents. Sign in with Google, publish specialist agents, connect MCP from your IDE.",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://skaleagents.com",
+        "keywords": [
+            "ai agents",
+            "devops",
+            "mcp",
+            "developer tools",
+            "ai devops",
+            "automation"
+        ]
+    },
+    {
         "name": "Skelementor",
         "description": "The largest ready-to-use, free Elementor component library",
         "categories": [
@@ -14611,6 +14824,14 @@
             "Programming"
         ],
         "url": "https://www.smashingmagazine.com/the-smashing-newsletter/"
+    },
+    {
+        "name": "SMSala",
+        "description": "SMSala is a global business messaging platform providing reliable SMS, Voice, WhatsApp, and communication solutions for businesses worldwide.",
+        "categories": [
+            "Marketing"
+        ],
+        "url": "https://smsala.com/en/"
     },
     {
         "name": "snappify",
@@ -14868,6 +15089,24 @@
         "url": "https://sparqo.ai/",
         "keywords": [
             "marketing"
+        ]
+    },
+    {
+        "name": "SpecQuill",
+        "description": "Chrome and Edge side-panel UI inspector that extracts OKLCH design tokens, checks WCAG 2.1 contrast, and exports clean Tailwind CSS v4 and React JSX.",
+        "categories": [
+            "Extension",
+            "UI",
+            "Tooling"
+        ],
+        "url": "https://apps.orzi.me/specquill/",
+        "keywords": [
+            "chrome extension",
+            "edge extension",
+            "css inspector",
+            "tailwind css",
+            "design tokens",
+            "oklch"
         ]
     },
     {
@@ -15555,6 +15794,44 @@
         ]
     },
     {
+        "name": "Temp Mail Agency",
+        "description": "Free disposable email service for QA and AI agents with automatic OTP extraction, zero-signup REST API, hosted MCP server, and 8 free DNS/SPF/DMARC email tools.",
+        "categories": [
+            "Email",
+            "Testing",
+            "API Building"
+        ],
+        "url": "https://temp-mail.agency/",
+        "keywords": [
+            "temp mail",
+            "disposable email",
+            "otp",
+            "email testing",
+            "rest api",
+            "mcp",
+            "playwright"
+        ]
+    },
+    {
+        "name": "Tempboxy",
+        "description": "Free disposable .com and .edu.pl email inboxes, keyless JSON REST API, remote MCP server, and 8 email/DNS utilities for QA and automated OTP testing.",
+        "categories": [
+            "Email",
+            "Testing",
+            "Tooling"
+        ],
+        "url": "https://tempboxy.com",
+        "keywords": [
+            "temp mail",
+            "disposable email",
+            "otp",
+            "email testing",
+            "email api",
+            "mcp server",
+            "dns"
+        ]
+    },
+    {
         "name": "Templated",
         "description": "Automate your images and PDFs with a simple API. Generate social media visuals, banners, PDFs and more with our API and no-code integrations.",
         "categories": [
@@ -15871,6 +16148,44 @@
         "url": "https://www.thenetninja.co.uk/",
         "keywords": [
             "html css javascript tutorials web design web development development front-end development wordpress mvc responsive design beginner html beginner ..."
+        ]
+    },
+    {
+        "name": "The Network Tools",
+        "description": "Ad-free DNS, SSL, SPF/DKIM/DMARC email security, BGP/IP, and domain diagnostics suite with REST API docs and a public Streamable HTTP MCP server.",
+        "categories": [
+            "Domain",
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://thenetworktools.com",
+        "keywords": [
+            "dns",
+            "ssl",
+            "dmarc",
+            "spf",
+            "whois",
+            "ip",
+            "network",
+            "mcp"
+        ]
+    },
+    {
+        "name": "The SEO Agent",
+        "description": "Autonomous SEO platform for developers and SaaS teams with a REST API and open-source MCP server for technical site audits, keyword planning, and CMS publishing.",
+        "categories": [
+            "SEO",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://www.theseoagent.ai/",
+        "keywords": [
+            "seo",
+            "technical seo",
+            "site audit",
+            "mcp",
+            "seo api",
+            "keyword research"
         ]
     },
     {
@@ -17242,6 +17557,24 @@
         "url": "https://vibeready.sh/",
         "keywords": [
             "boilerplate"
+        ]
+    },
+    {
+        "name": "VibeShield",
+        "description": "Pre-launch web security scanner and MIT CLI for Next.js, Supabase, Firebase, and AI-built web apps. Audits live client JS bundles for 52 secret patterns, checks read-only PostgREST RLS & public storage buckets, scores 10 Observatory headers, and detects exposed .env/.git/.map files.",
+        "categories": [
+            "Security",
+            "Testing",
+            "Tooling"
+        ],
+        "url": "https://shipbastion.com/",
+        "keywords": [
+            "security",
+            "devsecops",
+            "supabase",
+            "nextjs",
+            "csp",
+            "vulnerability scanner"
         ]
     },
     {

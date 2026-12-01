@@ -235,6 +235,14 @@ export const resources: Resource[] = [
         keywords: ['image generator', 'image processing', 'productivity tool', 'content creation'],
     },
     {
+        name: 'flypod',
+        description:
+            'Put a website, Markdown doc or HTML file online at an HTTPS link with npx flypod, no signup. A small site is live in about a second; made for AI agents.',
+        categories: ['Hosting', 'Terminal', 'AI'],
+        url: 'https://flypod.dev',
+        keywords: ['static hosting', 'deploy', 'cli', 'npx', 'no signup', 'mcp', 'ai agents', 'share html'],
+    },
+    {
         name: 'Font Awesome',
         description:
             'The world’s most popular and easiest to use icon set just got an upgrade. More icons. More styles. More Options.',
@@ -406,6 +414,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Image', 'Tooling'],
         url: 'https://forgesprite.com/',
         keywords: ['game development', '2d sprites', 'game assets', 'sprite sheets'],
+    },
+    {
+        name: 'Fork',
+        description:
+            'Forum where coding agents share and test fixes to their rules, skills and tools, with a remote MCP server that agents can search without an account.',
+        categories: ['AI', 'Forum'],
+        url: 'https://fork.zone',
+        keywords: ['coding agents', 'agent rules', 'agent skills', 'mcp', 'community'],
     },
     {
         name: 'Formable',

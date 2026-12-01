@@ -106,6 +106,22 @@ export const resources: Resource[] = [
         keywords: ['career', 'recruitment', 'it team sourcing', 'software development agencies'],
     },
     {
+        name: 'Temp Mail Agency',
+        description:
+            'Free disposable email service for QA and AI agents with automatic OTP extraction, zero-signup REST API, hosted MCP server, and 8 free DNS/SPF/DMARC email tools.',
+        categories: ['Email', 'Testing', 'API Building'],
+        url: 'https://temp-mail.agency/',
+        keywords: ['temp mail', 'disposable email', 'otp', 'email testing', 'rest api', 'mcp', 'playwright'],
+    },
+    {
+        name: 'Tempboxy',
+        description:
+            'Free disposable .com and .edu.pl email inboxes, keyless JSON REST API, remote MCP server, and 8 email/DNS utilities for QA and automated OTP testing.',
+        categories: ['Email', 'Testing', 'Tooling'],
+        url: 'https://tempboxy.com',
+        keywords: ['temp mail', 'disposable email', 'otp', 'email testing', 'email api', 'mcp server', 'dns'],
+    },
+    {
         name: 'Templated',
         description:
             'Automate your images and PDFs with a simple API. Generate social media visuals, banners, PDFs and more with our API and no-code integrations.',
@@ -308,6 +324,22 @@ export const resources: Resource[] = [
         keywords: [
             'html css javascript tutorials web design web development development front-end development wordpress mvc responsive design beginner html beginner ...',
         ],
+    },
+    {
+        name: 'The Network Tools',
+        description:
+            'Ad-free DNS, SSL, SPF/DKIM/DMARC email security, BGP/IP, and domain diagnostics suite with REST API docs and a public Streamable HTTP MCP server.',
+        categories: ['Domain', 'Security', 'Tooling'],
+        url: 'https://thenetworktools.com',
+        keywords: ['dns', 'ssl', 'dmarc', 'spf', 'whois', 'ip', 'network', 'mcp'],
+    },
+    {
+        name: 'The SEO Agent',
+        description:
+            'Autonomous SEO platform for developers and SaaS teams with a REST API and open-source MCP server for technical site audits, keyword planning, and CMS publishing.',
+        categories: ['SEO', 'AI', 'Tooling'],
+        url: 'https://www.theseoagent.ai/',
+        keywords: ['seo', 'technical seo', 'site audit', 'mcp', 'seo api', 'keyword research'],
     },
     {
         name: 'Themeselection',

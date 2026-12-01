@@ -52,6 +52,13 @@ export const resources: Resource[] = [
         keywords: ['cro', 'conversion rate optimization', 'landing pages', 'cro audit'],
     },
     {
+        name: 'Panoply',
+        description: 'Independent directory of data tools',
+        categories: ['Analytics', 'Database', 'Tooling'],
+        url: 'https://panoply.io/',
+        keywords: ['data tools directory', 'data stack', 'data warehouse', 'etl tools'],
+    },
+    {
         name: 'PassVult',
         description: 'Most private password manager',
         categories: ['Productivity', 'Security', 'Startup'],
@@ -305,6 +312,14 @@ export const resources: Resource[] = [
         categories: ['Icon'],
         url: 'https://www.pixellove.com/',
         keywords: ['icons', 'line icons', 'vector icons', 'iOS icons', 'Android icons'],
+    },
+    {
+        name: 'PixelFx Studio',
+        description:
+            "Free browser library and live customizer for 244 MIT-licensed pixel art game VFX (based on Patch\\'s open-source pixelfx). Recolor, mirror, and export transparent PNG sprite sheets with Aseprite-style JSON—no signup required.",
+        categories: ['Animation', 'Open Source', 'Tooling'],
+        url: 'https://pixelfx.io/',
+        keywords: ['pixel art', 'game vfx', 'sprite sheets', '2d animation', 'game assets', 'mit'],
     },
     {
         name: 'PixelVault',
