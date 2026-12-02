@@ -1,5 +1,5 @@
 {
-"count": 1403,
+"count": 1409,
 "data": [
     {
         "name": "1001 Fonts",
@@ -776,6 +776,22 @@
             "free apis",
             "api directory",
             "api list"
+        ]
+    },
+    {
+        "name": "Akii: SEO & AI Search Optimizer",
+        "description": "Audit a website in Claude Code. Find broken links, check SEO and create structured data for search engines.",
+        "categories": [
+            "SEO",
+            "AI"
+        ],
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "keywords": [
+            "claude code",
+            "technical seo",
+            "ai search",
+            "structured data",
+            "open source"
         ]
     },
     {
@@ -1918,6 +1934,23 @@
             "ai",
             "article",
             "marketing"
+        ]
+    },
+    {
+        "name": "Blokbay",
+        "description": "Non-custodial crypto payment API and open source store plugins. Buyers pay in USDT, USDC, BTC, ETH or SOL straight to the merchant's wallet, 1% per payment.",
+        "categories": [
+            "Web3"
+        ],
+        "url": "https://blokbay.com/crypto-payment-gateway",
+        "keywords": [
+            "crypto payments",
+            "payment gateway",
+            "stablecoin",
+            "usdc",
+            "usdt",
+            "webhooks",
+            "woocommerce"
         ]
     },
     {
@@ -5405,6 +5438,25 @@
         ]
     },
     {
+        "name": "Easypanel",
+        "description": "Self-hosted app and database deployment dashboard: run Docker and Compose, connect Git, manage SSL, backups and logs on servers you control.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://easypanel.io",
+        "keywords": [
+            "self-hosting",
+            "Docker",
+            "deployment",
+            "Compose",
+            "databases",
+            "SSL",
+            "DevOps",
+            "Git",
+            "backups"
+        ]
+    },
+    {
         "name": "Eclipse",
         "description": "The Eclipse Foundation - home to a global community, the Eclipse IDE, Jakarta EE and over 375 open source projects, including runtimes, tools and frameworks.",
         "categories": [
@@ -6065,6 +6117,21 @@
             "mcp",
             "ai agents",
             "share html"
+        ]
+    },
+    {
+        "name": "Folioroute",
+        "description": "Compare system design books by prerequisites, overlap, and goals, then build a free personalized reading route. Optional one-time $9 human review.",
+        "categories": [
+            "Book",
+            "Interview",
+            "Learn"
+        ],
+        "url": "https://folioroute.com/",
+        "keywords": [
+            "system design",
+            "reading list",
+            "interview prep"
         ]
     },
     {
@@ -7792,6 +7859,24 @@
             "sse",
             "graphql",
             "socketio"
+        ]
+    },
+    {
+        "name": "HorizonX",
+        "description": "Premium UI and code library for vibe coders, designers, and developers, with Figma assets, components, coded templates, and interactive tools.",
+        "categories": [
+            "Library",
+            "UI",
+            "Design"
+        ],
+        "url": "https://horizonx.so",
+        "keywords": [
+            "ui components",
+            "design system",
+            "figma",
+            "react",
+            "tailwind css",
+            "vibe coding"
         ]
     },
     {
@@ -11612,6 +11697,23 @@
             "design to code",
             "productivity tool",
             "compare design"
+        ]
+    },
+    {
+        "name": "PackDemo",
+        "description": "Chrome extension for recording interactive click-through product demos with local PII masking and self-hosted HTML, MP4, WebM, and Markdown exports.",
+        "categories": [
+            "Extension",
+            "Documentation",
+            "Tooling"
+        ],
+        "url": "https://packdemo.com",
+        "keywords": [
+            "chrome extension",
+            "product demo",
+            "interactive demo",
+            "documentation",
+            "self-hosted"
         ]
     },
     {
@@ -15743,6 +15845,22 @@
         ]
     },
     {
+        "name": "Teapot Router",
+        "description": "Paid Anthropic- and OpenAI-compatible API gateway for coding agents, with prepaid billing and per-request cost records.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Programming"
+        ],
+        "url": "https://teapotrouter.com",
+        "keywords": [
+            "claude code",
+            "api gateway",
+            "openai-compatible",
+            "anthropic-compatible"
+        ]
+    },
+    {
         "name": "Tech Blogs",
         "description": "This is a list of Awesome Tech Blogs. Add yourself.",
         "categories": [
@@ -18569,25 +18687,6 @@
             "on-device",
             "cli",
             "local-first"
-        ]
-    },
-    {
-        "name": "YYLO",
-        "description": "Command-line orchestrator for coding agents with repeatable workflows, receipt-backed repository changes, and typed task, validation, and merge boundaries.",
-        "categories": [
-            "AI",
-            "Terminal",
-            "Open Source"
-        ],
-        "url": "https://github.com/yylo-dev/yylo",
-        "keywords": [
-            "ai",
-            "coding agents",
-            "cli",
-            "orchestration",
-            "terminal",
-            "workflows",
-            "developer tools"
         ]
     },
     {
