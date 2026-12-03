@@ -138,6 +138,14 @@ export const resources: Resource[] = [
         url: 'https://www.artify.co/illustrations-figma',
     },
     {
+        name: 'iLoveDevTool',
+        description:
+            'Free online developer tools: code playgrounds for Python, PHP, Java, C++, and Go, plus JSON/XML converters, formatters, text diff, and regex testing.',
+        categories: ['Tooling', 'Programming', 'Editor'],
+        url: 'https://www.ilovedevtool.com/en-US',
+        keywords: ['developer tools', 'playground', 'online compiler', 'json', 'formatter', 'diff', 'regex'],
+    },
+    {
         name: 'Image to ASCII',
         description:
             'Convert images locally into ASCII art for READMEs and terminals. Copy text or Markdown; export TXT, PNG, SVG, HTML, or ANSI. Free, no signup.',
@@ -174,6 +182,14 @@ export const resources: Resource[] = [
         description: 'Upscale and enhance your image by using the latest AI technology. Support batch process.',
         categories: ['AI', 'Image'],
         url: 'https://imgupscaler.com',
+    },
+    {
+        name: 'InboxIt DevOps',
+        description:
+            'Create temporary inboxes for automated email tests and send transactional email through an API or SMTP.',
+        categories: ['Email', 'Testing'],
+        url: 'https://inboxit.wtf/devops/',
+        keywords: ['email testing', 'sandbox', 'smtp', 'transactional email'],
     },
     {
         name: 'inboxsink',

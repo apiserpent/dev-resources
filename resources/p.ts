@@ -261,6 +261,14 @@ export const resources: Resource[] = [
         keywords: ['Productivity', 'Copilot', 'easy snippet search'],
     },
     {
+        name: 'Pik',
+        description:
+            'Native macOS menu bar color picker to sample any pixel on screen, save palettes, check contrast, and copy CSS/HEX/RGB/OKLCH values.',
+        categories: ['Color', 'Design'],
+        url: 'https://actnow.dev/pik',
+        keywords: ['color picker', 'macos', 'palette', 'hex', 'oklch', 'css', 'contrast'],
+    },
+    {
         name: 'Pilot Protocol',
         description:
             'Overlay network for AI agents: permanent virtual addresses, encrypted UDP tunnels, NAT traversal, and a trust model — plus an app store of agent-native apps.',
@@ -452,6 +460,14 @@ export const resources: Resource[] = [
         categories: ['Interview', 'Learn', 'Code Challenge'],
         url: 'https://prachub.com',
         keywords: ['interview', 'coding interview', 'leetcode alternative', 'system design', 'sql', 'machine learning'],
+    },
+    {
+        name: 'PreviewShip',
+        description:
+            'Instant frontend preview hosting for HTML, Markdown, PDF, and static build folders (dist/build/out) with fixed shareable HTTPS URLs, version rollback, CLI, and MCP server.',
+        categories: ['Hosting', 'Tooling', 'Prototyping'],
+        url: 'https://previewship.com',
+        keywords: ['static hosting', 'html preview', 'mcp', 'cli', 'prototyping', 'frontend'],
     },
     {
         name: 'Prime',

@@ -1,5 +1,5 @@
 {
-"count": 1409,
+"count": 1417,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3280,6 +3280,21 @@
             "Freelance"
         ],
         "url": "https://www.codementor.io/"
+    },
+    {
+        "name": "Codemia",
+        "description": "Practice system design, object-oriented design and coding interviews with AI feedback, an AI mock interviewer and courses.",
+        "categories": [
+            "Interview",
+            "Learn"
+        ],
+        "url": "https://codemia.io",
+        "keywords": [
+            "system design",
+            "interview prep",
+            "mock interview",
+            "ai interviewer"
+        ]
     },
     {
         "name": "CodeMyUI",
@@ -8198,6 +8213,25 @@
         "url": "https://www.artify.co/illustrations-figma"
     },
     {
+        "name": "iLoveDevTool",
+        "description": "Free online developer tools: code playgrounds for Python, PHP, Java, C++, and Go, plus JSON/XML converters, formatters, text diff, and regex testing.",
+        "categories": [
+            "Tooling",
+            "Programming",
+            "Editor"
+        ],
+        "url": "https://www.ilovedevtool.com/en-US",
+        "keywords": [
+            "developer tools",
+            "playground",
+            "online compiler",
+            "json",
+            "formatter",
+            "diff",
+            "regex"
+        ]
+    },
+    {
         "name": "Image to ASCII",
         "description": "Convert images locally into ASCII art for READMEs and terminals. Copy text or Markdown; export TXT, PNG, SVG, HTML, or ANSI. Free, no signup.",
         "categories": [
@@ -8260,6 +8294,21 @@
             "Image"
         ],
         "url": "https://imgupscaler.com"
+    },
+    {
+        "name": "InboxIt DevOps",
+        "description": "Create temporary inboxes for automated email tests and send transactional email through an API or SMTP.",
+        "categories": [
+            "Email",
+            "Testing"
+        ],
+        "url": "https://inboxit.wtf/devops/",
+        "keywords": [
+            "email testing",
+            "sandbox",
+            "smtp",
+            "transactional email"
+        ]
     },
     {
         "name": "inboxsink",
@@ -10390,6 +10439,28 @@
         "url": "https://www.microsoft.com/en-us/sql-server"
     },
     {
+        "name": "MinifyAssets",
+        "description": "Free browser-based tools to minify, format, and validate CSS, JavaScript, HTML, JSON, and more — nothing leaves your browser.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://minifyassets.com/",
+        "keywords": [
+            "css minifier",
+            "js minifier",
+            "html minifier",
+            "json formatter",
+            "code validator",
+            "developer tools",
+            "web development",
+            "base64 encoder",
+            "regex tester",
+            "uuid generator",
+            "online tools",
+            "free tools"
+        ]
+    },
+    {
         "name": "Minimal Gallery",
         "description": "Hand-picked website inspiration, tools, domains and more.",
         "categories": [
@@ -10629,6 +10700,30 @@
             "manufacturer",
             "logo",
             "cdn"
+        ]
+    },
+    {
+        "name": "MoveKit",
+        "description": "588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps, with a keyless sample API, MCP server, and TypeScript SDK.",
+        "categories": [
+            "Video",
+            "Animation",
+            "Library"
+        ],
+        "url": "https://movekit.com",
+        "keywords": [
+            "exercise",
+            "fitness",
+            "workout",
+            "3d",
+            "animations",
+            "videos",
+            "api",
+            "mcp",
+            "metadata",
+            "react-native",
+            "expo",
+            "flutter"
         ]
     },
     {
@@ -12140,6 +12235,24 @@
         ]
     },
     {
+        "name": "Pik",
+        "description": "Native macOS menu bar color picker to sample any pixel on screen, save palettes, check contrast, and copy CSS/HEX/RGB/OKLCH values.",
+        "categories": [
+            "Color",
+            "Design"
+        ],
+        "url": "https://actnow.dev/pik",
+        "keywords": [
+            "color picker",
+            "macos",
+            "palette",
+            "hex",
+            "oklch",
+            "css",
+            "contrast"
+        ]
+    },
+    {
         "name": "Pilot Protocol",
         "description": "Overlay network for AI agents: permanent virtual addresses, encrypted UDP tunnels, NAT traversal, and a trust model — plus an app store of agent-native apps.",
         "categories": [
@@ -12468,6 +12581,24 @@
             "system design",
             "sql",
             "machine learning"
+        ]
+    },
+    {
+        "name": "PreviewShip",
+        "description": "Instant frontend preview hosting for HTML, Markdown, PDF, and static build folders (dist/build/out) with fixed shareable HTTPS URLs, version rollback, CLI, and MCP server.",
+        "categories": [
+            "Hosting",
+            "Tooling",
+            "Prototyping"
+        ],
+        "url": "https://previewship.com",
+        "keywords": [
+            "static hosting",
+            "html preview",
+            "mcp",
+            "cli",
+            "prototyping",
+            "frontend"
         ]
     },
     {
@@ -15090,6 +15221,21 @@
             "CSS",
             "JavaScript",
             "C#"
+        ]
+    },
+    {
+        "name": "SOMA AI Emission Factors",
+        "description": "Python package and MCP server that estimate the carbon, energy and water of AI API calls from token counts, with integrations for LiteLLM, LangChain, LlamaIndex, Haystack, OpenTelemetry, Langfuse and Helicone. Free for non-commercial use.",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://somaai.earth/ai-footprint/developers",
+        "keywords": [
+            "ai carbon footprint",
+            "llm emissions",
+            "token carbon",
+            "mcp server",
+            "emission factors"
         ]
     },
     {
