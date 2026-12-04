@@ -152,6 +152,14 @@ export const resources: Resource[] = [
         url: 'https://templatemo.com/',
     },
     {
+        name: 'TempMailo API',
+        description:
+            'REST API for temporary receive-only email addresses: create one, then read the mail it gets as JSON. For sign-up and end-to-end tests, with a free tier.',
+        categories: ['Email', 'Testing'],
+        url: 'https://tempmailo.co/api/',
+        keywords: ['temp mail', 'disposable email', 'email testing', 'e2e', 'rest api', 'webhooks'],
+    },
+    {
         name: 'Tenon',
         description: 'Accessibility as a Service.',
         categories: ['Accessibility'],
@@ -680,6 +688,14 @@ export const resources: Resource[] = [
         categories: ['Email', 'Marketing', 'Productivity'],
         url: 'https://truelist.io/',
         keywords: ['developer tool', 'email validation', 'sales prospecting', 'email deliverability'],
+    },
+    {
+        name: 'TrustCaptcha',
+        description:
+            'Hosted CAPTCHA for forms and sign-ins with a proof-of-work widget and server-side token verification.',
+        categories: ['Security'],
+        url: 'https://www.trustcomponent.com/en/products/captcha',
+        keywords: ['captcha', 'forms', 'bot detection'],
     },
     {
         name: 'Tura',
