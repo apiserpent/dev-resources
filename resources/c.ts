@@ -24,6 +24,14 @@ export const resources: Resource[] = [
         url: 'https://www.cakeresume.com/',
     },
     {
+        name: 'CallMeMCP',
+        description:
+            'Let your agent call their human: Claude Code, Codex and other coding agents ring your phone for a decision and you answer by voice. iPhone and Android.',
+        categories: ['AI', 'Tooling', 'Productivity'],
+        url: 'https://callmemcp.com',
+        keywords: ['claude code', 'codex', 'mcp', 'ai agents', 'human in the loop', 'notifications', 'phone call'],
+    },
+    {
         name: 'CandyIcons',
         description:
             'CandyIcons offers thousands of unique and amazing app icons that have not yet appeared elsewhere, saving you time in spotting the perfect icon for your product.',
@@ -135,6 +143,14 @@ export const resources: Resource[] = [
         keywords: ['frontend', 'Javascript', 'Vue', 'React', 'Angular', 'Certification', 'coding challenge'],
         categories: ['Programming', 'Resume', 'Code Challenge'],
         url: 'https://certificates.dev/',
+    },
+    {
+        name: 'Chain Casebook',
+        description:
+            'Sourced Solidity security cases and a free upgrade approval worksheet for recording storage layouts, initialization evidence, and administrator assignments.',
+        categories: ['Web3', 'Security'],
+        url: 'https://neatkitlab.com',
+        keywords: ['solidity', 'contract upgrades', 'release reviews'],
     },
     {
         name: 'Chain.Love',
@@ -1321,6 +1337,14 @@ export const resources: Resource[] = [
             'startup',
             'pay-as-you-go',
         ],
+    },
+    {
+        name: 'Crontinel',
+        description:
+            'Laravel schedule and queue monitoring. Catch silent cron, queue, and agent failures before users do.',
+        categories: ['Tooling'],
+        url: 'https://crontinel.com',
+        keywords: ['Laravel', 'cron', 'queue', 'monitoring', 'developer tools'],
     },
     {
         name: 'Cruip',
