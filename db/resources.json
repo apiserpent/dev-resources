@@ -1,5 +1,5 @@
 {
-"count": 1428,
+"count": 1438,
 "data": [
     {
         "name": "1001 Fonts",
@@ -958,6 +958,25 @@
             "design tool",
             "developer tool",
             "background"
+        ]
+    },
+    {
+        "name": "Apex Flow Web Scraper",
+        "description": "Firecrawl-compatible web scraping API and MCP server: scrape pages to clean Markdown, crawl and map sites, search the web with page content and track page changes.",
+        "categories": [
+            "Scraping",
+            "AI"
+        ],
+        "url": "https://webscraper.apexflowlabs.com",
+        "keywords": [
+            "web scraping",
+            "scraping api",
+            "crawler",
+            "markdown",
+            "mcp",
+            "firecrawl",
+            "ai agents",
+            "rag"
         ]
     },
     {
@@ -2886,6 +2905,21 @@
             "UI"
         ],
         "url": "https://www.checklist.design/"
+    },
+    {
+        "name": "Chert",
+        "description": "Connect an agent to iMessage or give it a FaceTime line. Developers can use a hosted audio agent or route calls to their own LiveKit room.",
+        "categories": [
+            "AI",
+            "Audio",
+            "Video"
+        ],
+        "url": "https://chert.dev",
+        "keywords": [
+            "facetime",
+            "imessage",
+            "livekit"
+        ]
     },
     {
         "name": "Choc UI",
@@ -5104,6 +5138,21 @@
         ]
     },
     {
+        "name": "Dezigma",
+        "description": "Find brand logos, interface icons and emoji for websites and apps. Download available SVG or PNG assets, or use the public API to look up assets and get direct file URLs.",
+        "categories": [
+            "Icon"
+        ],
+        "url": "https://dezigma.com/en/",
+        "keywords": [
+            "svg",
+            "brand logos",
+            "icons",
+            "emoji",
+            "frontend"
+        ]
+    },
+    {
         "name": "Dhiwise",
         "description": "Build React and Flutter Apps at blazing fast speed without compromising on code-quality and developer-experience.",
         "categories": [
@@ -5119,6 +5168,23 @@
             "sql",
             "no-sql",
             "design to code"
+        ]
+    },
+    {
+        "name": "DidItReset",
+        "description": "Free web tracker of verified OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.",
+        "categories": [
+            "AI",
+            "Productivity",
+            "Tooling"
+        ],
+        "url": "https://diditreset.com",
+        "keywords": [
+            "codex",
+            "openai",
+            "usage limits",
+            "rate limits",
+            "reset tracker"
         ]
     },
     {
@@ -7870,6 +7936,27 @@
         ]
     },
     {
+        "name": "HiCellTek",
+        "description": "Cellular protocol debugging, 3GPP Release 19 RRC/NAS ASN.1 hex decoder, and IMEI/TAC radio capability REST API for mobile and telecom developers.",
+        "categories": [
+            "Testing",
+            "Tooling",
+            "Logging"
+        ],
+        "url": "https://hicelltek.com/",
+        "keywords": [
+            "3gpp",
+            "5g",
+            "lte",
+            "asn1",
+            "rrc",
+            "nas",
+            "imei api",
+            "tac lookup",
+            "android debugging"
+        ]
+    },
+    {
         "name": "High Compress",
         "description": "HighCompress is an incredibly powerful tool that can compress images upto 95%. Make your website load faster, optimize your images and boost SEO.",
         "categories": [
@@ -8136,6 +8223,14 @@
             "localization",
             "internationalization"
         ]
+    },
+    {
+        "name": "IconAI.art",
+        "description": "Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.",
+        "categories": [
+            "Icon"
+        ],
+        "url": "https://iconai.art/"
     },
     {
         "name": "Iconbuddy",
@@ -12118,6 +12213,25 @@
         "url": "https://www.pcloudy.com/"
     },
     {
+        "name": "PDFCraft",
+        "description": "Open-source (MIT) Python OCR library, REST API, and Remote MCP server that converts scanned PDFs into clean Markdown or EPUB and translates books across 22 languages while preserving tables, LaTeX math, and reading order.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://pdfcraft.ai",
+        "keywords": [
+            "pdf ocr",
+            "pdf to markdown",
+            "mcp server",
+            "rag",
+            "document parsing",
+            "python",
+            "open source"
+        ]
+    },
+    {
         "name": "pdforge",
         "description": "The new way to generate PDF documents for your SaaS. Use our no-code PDF builder and our easy-to-use API to generate modern PDF reports at scale without relying on your development team.",
         "categories": [
@@ -14140,6 +14254,23 @@
         "url": "https://developer.apple.com/safari/technology-preview/"
     },
     {
+        "name": "Saqr",
+        "description": "AI security testing for live web apps: agents run a penetration test from the outside and return each finding with proof and a fix prompt for your coding tool.",
+        "categories": [
+            "Security",
+            "Testing",
+            "AI"
+        ],
+        "url": "https://usesaqr.com",
+        "keywords": [
+            "ai security testing",
+            "penetration testing",
+            "pentest",
+            "web app security",
+            "vibe coding"
+        ]
+    },
+    {
         "name": "Say About Us",
         "description": "Collect unlimited video and text testimonials",
         "categories": [
@@ -14974,6 +15105,25 @@
             "browser extension",
             "web design",
             "website cloner"
+        ]
+    },
+    {
+        "name": "SiteReady AI",
+        "description": "Stateless web scanner that runs automated WCAG 2.2 AA DOM checks, generates spec-compliant llms.txt v2.1 files, and builds public scorecards.",
+        "categories": [
+            "Accessibility",
+            "SEO",
+            "Testing"
+        ],
+        "url": "https://siteready.agiscorecard.com",
+        "keywords": [
+            "accessibility",
+            "a11y",
+            "wcag",
+            "llms.txt",
+            "ai agents",
+            "mcp",
+            "seo checker"
         ]
     },
     {
@@ -18120,6 +18270,23 @@
             "Podcast"
         ],
         "url": "https://virtualcoffee.io/podcast/"
+    },
+    {
+        "name": "VisaPath",
+        "description": "Free zero-login search across 8.77M+ direct-ATS remote and visa-sponsored software engineering jobs cross-matched against official 10-country government sponsor registers.",
+        "categories": [
+            "Job",
+            "Remote"
+        ],
+        "url": "https://visaspaths.com/visa-jobs/",
+        "keywords": [
+            "visa sponsorship",
+            "jobs",
+            "remote",
+            "relocation",
+            "h1b",
+            "skilled worker"
+        ]
     },
     {
         "name": "Visily",
