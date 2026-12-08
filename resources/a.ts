@@ -202,6 +202,14 @@ export const resources: Resource[] = [
         keywords: ['ai', 'artificial intelligence', 'developer', 'ai agent', 'marketplace', 'store', 'news', 'blogs'],
     },
     {
+        name: 'AI Apps That Work',
+        description:
+            'Paid Next.js starter for AI apps. Review outputs against your own examples, track model costs, and retest prompt changes.',
+        categories: ['AI', 'Template', 'Testing'],
+        url: 'https://aiappsthatwork.com',
+        keywords: ['next.js', 'starter kit', 'ai evals', 'model costs', 'claude code'],
+    },
+    {
         name: 'AI Best Tools',
         description: 'Discover the best AI tools in AIBest.tools',
         categories: ['AI', 'Tooling'],
@@ -662,6 +670,23 @@ export const resources: Resource[] = [
         categories: ['AI', 'Productivity'],
         url: 'https://chromewebstore.google.com/detail/asktube-ai-youtube-video/kkdhnobdacfnbdageilfchkhcjdbkhgf',
         keywords: ['youtube summarizer', 'youtube video summarizer', 'youtube ai summary', 'youtube video summary ai'],
+    },
+    {
+        name: 'ASOScan',
+        description:
+            'Complete App Store Optimization platform for App Store and Google Play: keywords, ranks, competitors, ASO recommendations, in a web dashboard or AI assistant.',
+        categories: ['AI', 'Analytics', 'Marketing'],
+        url: 'https://asoscan.com',
+        keywords: [
+            'aso',
+            'app store optimization',
+            'keyword rankings',
+            'app store',
+            'google play',
+            'mcp',
+            'agent skills',
+            'api',
+        ],
     },
     {
         name: 'ATemplate',
