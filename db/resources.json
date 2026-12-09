@@ -1,5 +1,5 @@
 {
-"count": 1444,
+"count": 1453,
 "data": [
     {
         "name": "1001 Fonts",
@@ -447,6 +447,25 @@
             "prompt library",
             "gpt image",
             "seedance"
+        ]
+    },
+    {
+        "name": "AgentDo",
+        "description": "Native Rust desktop AI workspace for Windows and macOS with a side-by-side Context Deck, 1-click repair for 22 local AI tools (Claude Code, OpenClaw, Cherry Studio, Cursor), 1-second SHA-256 config rollback, and offline AI Coding Wrapped.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Productivity"
+        ],
+        "url": "https://ad9.ai/en/",
+        "keywords": [
+            "ai workspace",
+            "claude code",
+            "coding agents",
+            "local ai",
+            "config rollback",
+            "developer tools",
+            "rust desktop app"
         ]
     },
     {
@@ -1364,6 +1383,14 @@
             "Job"
         ],
         "url": "https://authenticjobs.com/"
+    },
+    {
+        "name": "AutoCoder.cc",
+        "description": "Turn ideas into full-stack apps with AI",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://autocoder.cc"
     },
     {
         "name": "AUTOMATER.ai",
@@ -6044,6 +6071,23 @@
         "url": "https://famewall.io/"
     },
     {
+        "name": "FastAgent",
+        "description": "Durable TypeScript AI agent runtime with built-in HITL approvals, isolated sandboxes, MCP, AG-UI/A2A protocols, and $0-idle scale to zero.",
+        "categories": [
+            "AI",
+            "Library",
+            "Open Source"
+        ],
+        "url": "https://fastagent.sh",
+        "keywords": [
+            "ai-agent",
+            "typescript",
+            "mcp",
+            "human-in-the-loop",
+            "sandbox"
+        ]
+    },
+    {
         "name": "Fathom",
         "description": "Fathom Analytics is simple, GDPR + CCPA + PECR compliant website analytics tool, no cookie notice required. No tracking or storing personal data of your users.",
         "categories": [
@@ -8052,6 +8096,22 @@
             "pie charts",
             "javascript plots",
             "ajax plots"
+        ]
+    },
+    {
+        "name": "Highseat",
+        "description": "Cookieless web analytics with revenue on every breakdown, a typed npm package, a REST API with an OpenAPI file and an MCP server.",
+        "categories": [
+            "Analytics"
+        ],
+        "url": "https://highseat.com",
+        "keywords": [
+            "analytics",
+            "cookieless",
+            "privacy",
+            "revenue",
+            "funnels",
+            "mcp"
         ]
     },
     {
@@ -10765,6 +10825,25 @@
         ]
     },
     {
+        "name": "Mint",
+        "description": "AI 3D model generator, CC0 1.0 GLB model library (8,573+ free downloadable models), REST API, and hosted MCP server for Three.js, Blender, and game developers.",
+        "categories": [
+            "AI",
+            "Design",
+            "Tooling"
+        ],
+        "url": "https://mint.gg/",
+        "keywords": [
+            "3d",
+            "glb",
+            "mcp",
+            "cc0",
+            "threejs",
+            "gamedev",
+            "ai"
+        ]
+    },
+    {
         "name": "Mirage Cloud IA",
         "description": "Mirage Cloud is an AI platform with 12 specialised agents that automate accounting, HR, finance and sales for French SMEs.",
         "categories": [
@@ -11763,6 +11842,23 @@
             "Programming"
         ],
         "url": "https://onsen.io/"
+    },
+    {
+        "name": "Onyxcine PDF API",
+        "description": "HTML, Markdown, and JSON-to-PDF and OG card API on Chromium, with 50 free renders monthly.",
+        "categories": [
+            "API Building",
+            "Screenshot",
+            "Tooling"
+        ],
+        "url": "https://onyxcine.com/pdf",
+        "keywords": [
+            "pdf",
+            "html-to-pdf",
+            "screenshot",
+            "og-image",
+            "markdown"
+        ]
     },
     {
         "name": "Open Doodles",
@@ -13901,6 +13997,26 @@
         ]
     },
     {
+        "name": "Reqode",
+        "description": "Reqode gives AI coding agents connected requirements and architecture context to build whole features, then helps teams verify implementation against specs.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://reqode.com",
+        "keywords": [
+            "requirements management",
+            "AI coding agents",
+            "specifications",
+            "software architecture",
+            "MCP",
+            "traceability",
+            "code verification",
+            "test management",
+            "change requests",
+            "software engineering"
+        ]
+    },
+    {
         "name": "Requestly",
         "categories": [
             "API Building",
@@ -15441,22 +15557,31 @@
         "url": "https://smsala.com/en/"
     },
     {
+        "name": "SnapApp",
+        "description": "Native macOS screenshot, annotation, PII redaction, and offline OCR app for bug reports and docs, installable via Homebrew Cask or Mac App Store.",
+        "categories": [
+            "Screenshot",
+            "Tooling",
+            "Productivity"
+        ],
+        "url": "https://snapapp.im",
+        "keywords": [
+            "screenshot",
+            "macos",
+            "redaction",
+            "annotation",
+            "ocr",
+            "bug report",
+            "homebrew"
+        ]
+    },
+    {
         "name": "snappify",
         "description": "Snappify helps you to create beautiful code snippets with ease.",
         "categories": [
             "Code Snippet"
         ],
         "url": "https://snappify.io/"
-    },
-    {
-        "name": "SnappyKit",
-        "description": "40+ free browser-based image tools with a developer focus: favicon/ICO generation, image-to-Base64, image-to-PDF, plus 40+ conversion pairs (incl. HEIC), compression, resizing and EXIF cleanup. All processing runs client-side; files never leave the device.",
-        "categories": [
-            "Image",
-            "Design",
-            "Productivity"
-        ],
-        "url": "https://snappykit.site"
     },
     {
         "name": "Snipit",
@@ -16861,6 +16986,22 @@
         ]
     },
     {
+        "name": "The Social Scheduler",
+        "description": "AI Social Media Dashboard",
+        "categories": [
+            "Social Media",
+            "Marketing",
+            "AI"
+        ],
+        "url": "https://thesocialscheduler.com/",
+        "keywords": [
+            "social",
+            "social media scheduler",
+            "ai social media",
+            "marketing automation"
+        ]
+    },
+    {
         "name": "Themeselection",
         "description": "Selected high quality, modern design, professional and easy-to-use Free Admin Dashboard Template, HTML Themes and UI Kits to create your applications faster.",
         "categories": [
@@ -16942,6 +17083,25 @@
             "Startup"
         ],
         "url": "https://tinyseed.com/"
+    },
+    {
+        "name": "Tivrin",
+        "description": "Tech job platform with 520,000+ live roles across 28 markets, 10,800+ remote jobs, ATS autofill extension, interview prep, and zero-auth MCP/OpenAPI.",
+        "categories": [
+            "Job",
+            "Remote",
+            "Interview"
+        ],
+        "url": "https://tivrin.com/",
+        "keywords": [
+            "jobs",
+            "remote",
+            "interview prep",
+            "visa sponsorship",
+            "salary",
+            "mcp",
+            "chrome extension"
+        ]
     },
     {
         "name": "tl;dr Marketing",
@@ -18438,9 +18598,9 @@
     },
     {
         "name": "Vitest",
-        "description": "VitePress is a Vite-powered static site generator. It provides fast, modern, and lightweight documentation sites with native ESM support and instant hot reload.",
+        "description": "Vitest is a Vite-native testing framework. It runs unit tests fast, supports ESM, TypeScript and JSX out of the box, and offers a Jest-compatible API.",
         "categories": [
-            "Documentation"
+            "Testing"
         ],
         "url": "https://vitest.dev/",
         "keywords": [
