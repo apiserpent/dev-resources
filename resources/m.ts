@@ -81,6 +81,14 @@ export const resources: Resource[] = [
         keywords: ['ai tools', 'ai tools navigation', 'ai tools directory'],
     },
     {
+        name: 'MailCheck',
+        description:
+            'Disposable email, alias and MX domain verification tool and public JSON API covering 95,000+ domains with OpenAPI spec and a free no-key tier.',
+        categories: ['Email', 'Security', 'API Building'],
+        url: 'https://mailcheck.moersbergerit.de',
+        keywords: ['disposable email', 'email validation', 'mx', 'anti-spam', 'api', 'openapi'],
+    },
+    {
         name: 'Mailchimp',
         description:
             'Mailchimp helps small businesses do big things, with the right tools and guidance every step of the way.',
@@ -99,6 +107,14 @@ export const resources: Resource[] = [
             'Powerful Transactional Email APIs that enable you to send, receive, and track emails, built with developers in mind.',
         categories: ['Email', 'Marketing'],
         url: 'https://www.mailgun.com/',
+    },
+    {
+        name: 'Mailtrap',
+        description:
+            'Email API and SMTP for transactional and bulk email, with official SDKs, webhooks, email logs and inbound email.',
+        categories: ['Email'],
+        url: 'https://mailtrap.io/',
+        keywords: ['email api', 'smtp', 'transactional email', 'bulk email', 'webhooks', 'sdk'],
     },
     {
         name: 'MailVeri',

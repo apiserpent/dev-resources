@@ -1,5 +1,5 @@
 {
-"count": 1453,
+"count": 1461,
 "data": [
     {
         "name": "1001 Fonts",
@@ -171,6 +171,23 @@
             "Newsletter"
         ],
         "url": "https://a11yweekly.com/"
+    },
+    {
+        "name": "A7s",
+        "description": "Lightweight (<2 KB) Rust + ClickHouse web analytics for the AI agent era, separating human visitors from AI crawlers with revenue attribution, GSC SEO radars, and a 41-tool MCP server.",
+        "categories": [
+            "Analytics",
+            "AI",
+            "SEO"
+        ],
+        "url": "https://a7s.ai",
+        "keywords": [
+            "analytics",
+            "ai crawlers",
+            "mcp",
+            "seo",
+            "revenue attribution"
+        ]
     },
     {
         "name": "aaask",
@@ -1383,6 +1400,26 @@
             "Job"
         ],
         "url": "https://authenticjobs.com/"
+    },
+    {
+        "name": "AutoCat Developer Tools",
+        "description": "Developer-only view of the AutoCat tool set: eleven single-file browser tools for the work of building and debugging software — JSON formatter and validator, regex tester, JWT decoder, Base64 and URL encoder, five-field cron parser, CSV to JSON converter, SQL formatter, UUID and SHA hash tool, Unix timestamp converter, text diff checker and Markdown preview. Each tool is one HTML file that runs in the tab and uploads nothing; no account, no usage limit, and every page states its own limits.",
+        "categories": [
+            "Tooling",
+            "Productivity",
+            "Open Source"
+        ],
+        "url": "https://autocatsol.com/dev-tools/",
+        "keywords": [
+            "json formatter",
+            "regex tester",
+            "jwt decoder",
+            "cron parser",
+            "csv to json",
+            "sql formatter",
+            "unix timestamp",
+            "diff checker"
+        ]
     },
     {
         "name": "AutoCoder.cc",
@@ -3093,6 +3130,24 @@
             "Icon"
         ],
         "url": "https://circumicons.com/"
+    },
+    {
+        "name": "CitedPulse",
+        "description": "AI search visibility and technical GEO audit tool for developers and SaaS teams, with a free AI crawler robots.txt and llms.txt checker across GPTBot, OAI-SearchBot, PerplexityBot, and ClaudeBot.",
+        "categories": [
+            "SEO",
+            "Analytics",
+            "Tooling"
+        ],
+        "url": "https://citedpulse.com",
+        "keywords": [
+            "geo",
+            "ai search",
+            "robots.txt",
+            "llms.txt",
+            "ai crawler",
+            "seo"
+        ]
     },
     {
         "name": "Citevant",
@@ -10383,6 +10438,24 @@
         ]
     },
     {
+        "name": "MailCheck",
+        "description": "Disposable email, alias and MX domain verification tool and public JSON API covering 95,000+ domains with OpenAPI spec and a free no-key tier.",
+        "categories": [
+            "Email",
+            "Security",
+            "API Building"
+        ],
+        "url": "https://mailcheck.moersbergerit.de",
+        "keywords": [
+            "disposable email",
+            "email validation",
+            "mx",
+            "anti-spam",
+            "api",
+            "openapi"
+        ]
+    },
+    {
         "name": "Mailchimp",
         "description": "Mailchimp helps small businesses do big things, with the right tools and guidance every step of the way.",
         "categories": [
@@ -10408,6 +10481,22 @@
             "Marketing"
         ],
         "url": "https://www.mailgun.com/"
+    },
+    {
+        "name": "Mailtrap",
+        "description": "Email API and SMTP for transactional and bulk email, with official SDKs, webhooks, email logs and inbound email.",
+        "categories": [
+            "Email"
+        ],
+        "url": "https://mailtrap.io/",
+        "keywords": [
+            "email api",
+            "smtp",
+            "transactional email",
+            "bulk email",
+            "webhooks",
+            "sdk"
+        ]
     },
     {
         "name": "MailVeri",
@@ -11467,6 +11556,28 @@
         ]
     },
     {
+        "name": "NiuProxy",
+        "description": "NiuProxy provides reliable residential, ISP, mobile, and datacenter proxies for web scraping, AI agents, automation, SEO, and data collection.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://niuproxy.com",
+        "keywords": [
+            "proxy",
+            "proxies",
+            "residential proxy",
+            "web scraping",
+            "AI agents",
+            "automation",
+            "data collection",
+            "SEO",
+            "ISP proxy",
+            "mobile proxy",
+            "datacenter proxy",
+            "API"
+        ]
+    },
+    {
         "name": "No Code Website Builder",
         "description": "A marketplace for premium no-code website, web app, and mobile app templates built on platforms like Webflow, Framer, Bubble, Lovable, Replit and more.",
         "categories": [
@@ -11735,6 +11846,26 @@
             "layout inspector",
             "talkback",
             "rtl"
+        ]
+    },
+    {
+        "name": "OLEG x402 Tools",
+        "description": "Pay-per-call Base USDC (x402 v2) developer verification API and remote MCP server for DNS/TLS, webhook security, JSON Schema, SEO, x402 compliance probing, and GitHub repo health audits.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Security"
+        ],
+        "url": "https://x402.fored.id/",
+        "keywords": [
+            "x402",
+            "mcp",
+            "security",
+            "dns",
+            "tls",
+            "seo",
+            "webhook",
+            "api"
         ]
     },
     {
@@ -14260,6 +14391,25 @@
             "Programming"
         ],
         "url": "https://www.jetbrains.com/rider/"
+    },
+    {
+        "name": "Rixl",
+        "description": "Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs.",
+        "categories": [
+            "Video",
+            "Image",
+            "Storage"
+        ],
+        "url": "https://rixl.com",
+        "keywords": [
+            "video",
+            "image",
+            "hls",
+            "transcoding",
+            "media api",
+            "cdn",
+            "sdk"
+        ]
     },
     {
         "name": "Roadmap SH",
