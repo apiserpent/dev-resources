@@ -438,6 +438,14 @@ export const resources: Resource[] = [
         url: 'https://toastlog.com/',
     },
     {
+        name: 'TokenBar',
+        description:
+            'Our Mac menu bar app shows supported AI usage signals, reset times and coding-agent activity. Coverage varies by provider; cost estimates are not invoices.',
+        categories: ['Tooling'],
+        url: 'https://tokenbar.site/',
+        keywords: ['macOS', 'AI usage', 'coding agents', 'menu bar', 'token usage'],
+    },
+    {
         name: 'TokenCalc AI',
         description:
             'Free cross-provider LLM API token cost calculator, $20/mo subscription vs API break-even checker, live latency radar, and GitHub SVG price badges.',
@@ -536,6 +544,13 @@ export const resources: Resource[] = [
         categories: ['Analytics', 'Marketing', 'Tooling'],
         url: 'https://trackingcoder.com/',
         keywords: ['website tracking', 'conversion tracking', 'ads tracking', 'google analytics'],
+    },
+    {
+        name: 'Trackr',
+        description:
+            'Our Mac activity tracker shows local active/idle history from keyboard and pointer activity. No screenshots or typed-content capture. Requires macOS 11+.',
+        categories: ['Productivity'],
+        url: 'https://trackr.bar/',
     },
     {
         name: 'Trails',

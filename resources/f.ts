@@ -96,6 +96,14 @@ export const resources: Resource[] = [
         url: 'https://www.figmacrush.com/',
     },
     {
+        name: 'FilesOkay',
+        description:
+            'FilesOkay is a free online toolkit to convert, compress and edit files, with a Cloud workspace, REST API and MCP server for bigger workloads.',
+        categories: ['Productivity', 'Tooling', 'Video'],
+        url: 'https://filesokay.com/en',
+        keywords: ['file conversion', 'file compression', 'pdf', 'video compression', 'rest api', 'mcp server'],
+    },
+    {
         name: 'FinetuneFast',
         description: 'Finetune ML models in days, not weeks',
         categories: ['AI', 'Productivity', 'Programming'],
@@ -507,6 +515,14 @@ export const resources: Resource[] = [
             'Start your website with AI and design on a familiar canvas. Add animations, interactions and a CMS. Optimize for every breakpoint — no code needed and publish for free.',
         categories: ['Prototyping', 'UI', 'Website Builder'],
         url: 'https://www.framer.com',
+    },
+    {
+        name: 'FrameSprite',
+        description:
+            'Create 2D game sprites with AI or animate one character image. Export transparent PNG frames, GIFs, or sprite sheets for Unity, Godot, and Cocos.',
+        categories: ['AI', 'Animation', 'Image'],
+        url: 'https://www.framesprite.com/',
+        keywords: ['sprite', '2d game', 'sprite sheet', 'animation', 'pixel art', 'unity', 'godot'],
     },
     {
         name: 'Free Faces',

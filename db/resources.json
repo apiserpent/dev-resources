@@ -1,5 +1,5 @@
 {
-"count": 1461,
+"count": 1472,
 "data": [
     {
         "name": "1001 Fonts",
@@ -86,6 +86,24 @@
             "Job"
         ],
         "url": "https://4dayweek.io/"
+    },
+    {
+        "name": "500Toolbox",
+        "description": "500+ free online tools: PDF, image, converters, calculators and developer utilities. 467 run on your device, 51 on the server. No signup.",
+        "categories": [
+            "Tooling",
+            "Productivity"
+        ],
+        "url": "https://www.500toolbox.com/",
+        "keywords": [
+            "tools",
+            "developer tools",
+            "pdf",
+            "image",
+            "converters",
+            "calculators",
+            "utilities"
+        ]
     },
     {
         "name": "5dive",
@@ -899,6 +917,21 @@
             "wordpress",
             "plugins",
             "accessibility"
+        ]
+    },
+    {
+        "name": "AMZ Downloader",
+        "description": "Add Amazon listing images, grouped variant images, and videos to developer workflows through REST extraction jobs and hosted MCP.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://amzdownloader.com/",
+        "keywords": [
+            "amazon",
+            "product media",
+            "image extraction",
+            "rest api",
+            "mcp"
         ]
     },
     {
@@ -3385,6 +3418,28 @@
             "codex",
             "gemini cli",
             "ai coding"
+        ]
+    },
+    {
+        "name": "Code Specimen",
+        "description": "Free browser extension for Chrome and Firefox. Hover over any element to see and copy its font, colours, spacing and CSS. No account, no tracking.",
+        "categories": [
+            "Browser"
+        ],
+        "url": "https://codespecimen.com/",
+        "keywords": [
+            "browser extension",
+            "css inspector",
+            "font finder",
+            "color picker",
+            "eyedropper",
+            "typography",
+            "color palette",
+            "contrast checker",
+            "design tokens",
+            "tailwind css",
+            "web design",
+            "devtools alternative"
         ]
     },
     {
@@ -6243,6 +6298,24 @@
         "url": "https://www.figmacrush.com/"
     },
     {
+        "name": "FilesOkay",
+        "description": "FilesOkay is a free online toolkit to convert, compress and edit files, with a Cloud workspace, REST API and MCP server for bigger workloads.",
+        "categories": [
+            "Productivity",
+            "Tooling",
+            "Video"
+        ],
+        "url": "https://filesokay.com/en",
+        "keywords": [
+            "file conversion",
+            "file compression",
+            "pdf",
+            "video compression",
+            "rest api",
+            "mcp server"
+        ]
+    },
+    {
         "name": "FinetuneFast",
         "description": "Finetune ML models in days, not weeks",
         "categories": [
@@ -6840,6 +6913,25 @@
             "Website Builder"
         ],
         "url": "https://www.framer.com"
+    },
+    {
+        "name": "FrameSprite",
+        "description": "Create 2D game sprites with AI or animate one character image. Export transparent PNG frames, GIFs, or sprite sheets for Unity, Godot, and Cocos.",
+        "categories": [
+            "AI",
+            "Animation",
+            "Image"
+        ],
+        "url": "https://www.framesprite.com/",
+        "keywords": [
+            "sprite",
+            "2d game",
+            "sprite sheet",
+            "animation",
+            "pixel art",
+            "unity",
+            "godot"
+        ]
     },
     {
         "name": "Free Faces",
@@ -8307,6 +8399,22 @@
             "Cheatsheet"
         ],
         "url": "https://htmlreference.io/"
+    },
+    {
+        "name": "HTML Viewer",
+        "description": "Preview HTML in the browser. Paste HTML code or open an .html file and see the rendered page side by side with syntax-highlighted source code.",
+        "categories": [
+            "Editor",
+            "Tooling"
+        ],
+        "url": "https://htmlviewer.tools/",
+        "keywords": [
+            "html",
+            "html preview",
+            "html viewer",
+            "live preview",
+            "online editor"
+        ]
     },
     {
         "name": "HTML5 Accessibility",
@@ -11330,6 +11438,21 @@
         ]
     },
     {
+        "name": "NeoMundi",
+        "description": "Measure AI behavior during instrumented runs and generate verifiable evidence for technical reviews and audits.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://neomundi.io/",
+        "keywords": [
+            "llm observability",
+            "ai measurement",
+            "evidence packs",
+            "ai governance"
+        ]
+    },
+    {
         "name": "NerdKit",
         "description": "Zero-upload browser developer tools for inspecting Parquet files, visualizing PostgreSQL EXPLAIN plans, redacting HAR secrets, and debugging JWT/WebAuthn payloads locally.",
         "categories": [
@@ -14069,6 +14192,23 @@
         "url": "https://www.remove.bg/"
     },
     {
+        "name": "RemoveZero",
+        "description": "Server-side AI background removal API and free web editor with e-commerce/ID presets, edge defringe, 2D EDT sticker outlines, and 4x6 print sheets.",
+        "categories": [
+            "Image",
+            "AI",
+            "API Building"
+        ],
+        "url": "https://removezero.com",
+        "keywords": [
+            "background removal",
+            "image processing",
+            "cutout",
+            "ecommerce",
+            "api"
+        ]
+    },
+    {
         "name": "Render",
         "description": "Render is a unified platform to build and run all your apps and websites with free SSL, global CDN, private networks and auto deploys from Git.",
         "categories": [
@@ -15392,6 +15532,23 @@
             "Analytics"
         ],
         "url": "https://simpleanalytics.com/"
+    },
+    {
+        "name": "Simple But How",
+        "description": "Ad-free typography reference and web toolkit featuring open-licence alternatives to 112 commercial typefaces with glyph specimens, live CSS font testers, and a 1,011-symbol Unicode/HTML/CSS copy table.",
+        "categories": [
+            "Font",
+            "Design",
+            "Tooling"
+        ],
+        "url": "https://www.simplebuthow.com/",
+        "keywords": [
+            "fonts",
+            "typography",
+            "open source fonts",
+            "unicode",
+            "css"
+        ]
     },
     {
         "name": "Simple Icons",
@@ -17272,6 +17429,21 @@
         "url": "https://toastlog.com/"
     },
     {
+        "name": "TokenBar",
+        "description": "Our Mac menu bar app shows supported AI usage signals, reset times and coding-agent activity. Coverage varies by provider; cost estimates are not invoices.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://tokenbar.site/",
+        "keywords": [
+            "macOS",
+            "AI usage",
+            "coding agents",
+            "menu bar",
+            "token usage"
+        ]
+    },
+    {
         "name": "TokenCalc AI",
         "description": "Free cross-provider LLM API token cost calculator, $20/mo subscription vs API break-even checker, live latency radar, and GitHub SVG price badges.",
         "categories": [
@@ -17443,6 +17615,14 @@
             "ads tracking",
             "google analytics"
         ]
+    },
+    {
+        "name": "Trackr",
+        "description": "Our Mac activity tracker shows local active/idle history from keyboard and pointer activity. No screenshots or typed-content capture. Requires macOS 11+.",
+        "categories": [
+            "Productivity"
+        ],
+        "url": "https://trackr.bar/"
     },
     {
         "name": "Trails",
