@@ -964,6 +964,14 @@ export const resources: Resource[] = [
         url: 'https://colormind.io/',
     },
     {
+        name: 'ColorQueue',
+        description:
+            'Free zero-signup browser color studio with 183+ tools: palette generator, WCAG + APCA contrast checker with OKLCH Auto-Fix, 4K gradients, and WebGPU shaders.',
+        categories: ['Color', 'Accessibility', 'Design'],
+        url: 'https://colorqueue.com/',
+        keywords: ['color', 'palette', 'oklch', 'apca', 'wcag', 'contrast', 'gradients', 'shaders'],
+    },
+    {
         name: 'colors.lol',
         description: 'A fun way to discover interesting color combinations.',
         categories: ['Color'],
@@ -1066,6 +1074,14 @@ export const resources: Resource[] = [
         description: 'List of Computer Science courses with video lectures.',
         categories: ['Learn', 'Programming'],
         url: 'https://github.com/Developer-Y/cs-video-courses',
+    },
+    {
+        name: 'computer-use-mini',
+        description:
+            'Single zero-unsafe Rust MCP binary (~8 MB RAM, 21 tools) giving AI agents local desktop and signed-in Chrome control on Windows, Linux, and macOS.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/joenayer/computer-use-mini',
+        keywords: ['mcp', 'rust', 'computer use', 'desktop automation', 'chrome', 'ai agents'],
     },
     {
         name: 'Confetti Trigger',
@@ -1548,6 +1564,23 @@ export const resources: Resource[] = [
             'Graph theory / network library for analysis and visualisation - compatible with CommonJS/Node.js/Browserify/Webpack, AMD/Require.js, npm, Bower, jspm, Meteor/Atmosphere, jQuery, and plain JS/JavaScript.',
         categories: ['Library', 'Programming'],
         url: 'https://js.cytoscape.org/',
+    },
+    {
+        name: 'CZC Tools',
+        description:
+            '15 free browser-local developer, image, and PDF tools: JSON tree/JSONPath, unified diff, SVG/PNG QR, multi-size ICO, EXIF strip, and PDF utilities. No signup.',
+        categories: ['Tooling', 'Productivity'],
+        url: 'https://czcai.cc/tools/en/',
+        keywords: [
+            'developer tools',
+            'json formatter',
+            'text diff',
+            'qr generator',
+            'pdf tools',
+            'image tools',
+            'privacy',
+            'browser utilities',
+        ],
     },
     {
         name: 'Código ao Ponto',

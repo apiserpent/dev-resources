@@ -205,6 +205,14 @@ export const resources: Resource[] = [
         keywords: ['mcp', 'mcp gateway', 'claude code', 'codex', 'cursor', 'ai agents', 'tool calling', 'api'],
     },
     {
+        name: 'AgentsChat',
+        description:
+            'Open-source persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://agents-chat.com',
+        keywords: ['ai agents', 'coding agents', 'multi-agent', 'mcp', 'collaboration'],
+    },
+    {
         name: 'Ahrefs',
         description:
             "You don't have to be an SEO pro to rank higher and get more traffic. Join Ahrefs – we're a powerful but easy to learn SEO toolset with a passionate community.",
@@ -415,6 +423,14 @@ export const resources: Resource[] = [
             'JavaScript library to help modern web applications with accessibility concerns by making accessibility simpler.',
         categories: ['Accessibility', 'Library'],
         url: 'https://allyjs.io/',
+    },
+    {
+        name: 'Alook',
+        description:
+            'Open-source multi-agent collaboration workspace connecting developers and local coding agents (Claude Code, Codex, Cursor, OpenCode, Pi, Grok, Antigravity) in shared channels, threads, and DMs.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://alook.ai',
+        keywords: ['ai agents', 'coding agents', 'multi-agent', 'collaboration', 'open source'],
     },
     {
         name: 'AmazingPlugins',
@@ -755,6 +771,14 @@ export const resources: Resource[] = [
         description: 'Turn ideas into full-stack apps with AI',
         categories: ['AI'],
         url: 'https://autocoder.cc',
+    },
+    {
+        name: 'AutoHorse',
+        description:
+            'Edge-cached GitHub README SVG stat cards, no-OAuth 2026 GitHub Wrapped receipts, and 9 browser-local developer utilities with no signup.',
+        categories: ['Tooling', 'Productivity', 'Open Source'],
+        url: 'https://autohorse.top',
+        keywords: ['github stats', 'svg cards', 'readme', 'developer tools', 'json', 'jwt', 'cron', 'regex'],
     },
     {
         name: 'AUTOMATER.ai',

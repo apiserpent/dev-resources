@@ -442,6 +442,14 @@ export const resources: Resource[] = [
         url: 'https://shipped.club',
     },
     {
+        name: 'ShipReady Metrics',
+        description:
+            'Read-only readiness scanner that checks AI-built and vibe-coded apps for security and vulnerability gaps and ranks the top fixes to make next.',
+        categories: ['Security', 'AI'],
+        url: 'https://shipreadymetrics.com',
+        keywords: ['security', 'vulnerability', 'code-scanning', 'devsecops', 'readiness'],
+    },
+    {
         name: 'Shipvela',
         description:
             'Host static websites and React/Vite frontends from GitHub or the CLI, with custom domains and managed HTTPS.',
@@ -687,6 +695,14 @@ export const resources: Resource[] = [
             'autoamtic label',
             'smart inbox',
         ],
+    },
+    {
+        name: 'Slashtype',
+        description:
+            'Native Swift macOS menu-bar text expander with multi-Mac cloud snippet sync and one-click import from TextExpander, Alfred, Espanso, and Raycast.',
+        categories: ['Productivity', 'Tooling'],
+        url: 'https://slashtype.co',
+        keywords: ['macos', 'text expander', 'snippets', 'productivity', 'alfred', 'raycast', 'espanso'],
     },
     {
         name: 'Slate',
@@ -1151,6 +1167,22 @@ export const resources: Resource[] = [
             "Sublime Text is a sophisticated text editor for code, markup and prose. You'll love the slick user interface, extraordinary features and amazing performance.",
         categories: ['Editor', 'Programming'],
         url: 'https://www.sublimetext.com/',
+    },
+    {
+        name: 'SubmitMyStartup',
+        description:
+            'An MCP server, planner and API that find where to submit your startup: free startup directories, launch sites and Product Hunt alternatives.',
+        categories: ['Startup'],
+        url: 'https://submitmystartup.com/',
+        keywords: [
+            'mcp server',
+            'startup directories',
+            'launch directories',
+            'product hunt alternatives',
+            'saas directories',
+            'submit your startup',
+            'ai tools for founders',
+        ],
     },
     {
         name: 'Supabase',

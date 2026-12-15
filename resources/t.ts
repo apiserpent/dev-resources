@@ -167,6 +167,23 @@ export const resources: Resource[] = [
         keywords: ['accessibility', 'a11y', 'testing'],
     },
     {
+        name: 'TermiGram',
+        description:
+            'SSH terminal and SFTP inside Telegram. Save servers, switch workspaces and manage remote files from your phone.',
+        categories: ['Terminal'],
+        url: 'https://termigram.com',
+        keywords: [
+            'ssh',
+            'sftp',
+            'telegram',
+            'terminal',
+            'server management',
+            'remote files',
+            'saved servers',
+            'workspaces',
+        ],
+    },
+    {
         name: 'Test API',
         description:
             'Use Test API for RESTful API testing. This Postman alternative tests REST APIs online with support for all HTTP methods, custom headers, and real-time response visualization.',
@@ -532,6 +549,14 @@ export const resources: Resource[] = [
         url: 'https://www.toptal.com/',
     },
     {
+        name: 'TovaHub',
+        description:
+            'Provision Linux VPS instances via API for apps and background jobs. Fund a USD balance with USDC or USDT on supported networks before ordering.',
+        categories: ['Cloud Computing', 'Hosting'],
+        url: 'https://tovahub.com/',
+        keywords: ['vps', 'linux', 'api', 'usdc', 'usdt'],
+    },
+    {
         name: 'Trackee',
         description: 'SEO & AI visibility, in one API',
         categories: ['SEO', 'Marketing', 'Analytics'],
@@ -574,8 +599,7 @@ export const resources: Resource[] = [
     },
     {
         name: 'TranscriptFetch',
-        description:
-            'The transcript API for social media video. Get transcripts at scale from YouTube, TikTok or Instagram.',
+        description: 'One transcript API for YouTube, TikTok and Instagram',
         categories: ['Video'],
         url: 'https://transcriptfetch.com',
         keywords: [
@@ -813,6 +837,14 @@ export const resources: Resource[] = [
             'free typing website',
             'words per minute',
         ],
+    },
+    {
+        name: 'Typescriptz',
+        description:
+            'Free browser-based technical SEO diagnostics: Google SERP pixel previewer, robots.txt & AI crawler tester, JSON-LD validator, and sitemap checker.',
+        categories: ['SEO', 'Tooling', 'Performance'],
+        url: 'https://typescriptz.com',
+        keywords: ['seo', 'robots.txt', 'json-ld', 'schema', 'serp', 'sitemap', 'developer tools'],
     },
     {
         name: 'Typing Words GIF',

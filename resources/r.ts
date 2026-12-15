@@ -43,6 +43,14 @@ export const resources: Resource[] = [
         keywords: ['random color', 'color generator'],
     },
     {
+        name: 'RandomPalette',
+        description:
+            'Free browser-local 2-10 color palette generator with WCAG contrast, image color picker, and CSS/Tailwind v4 OKLCH export.',
+        categories: ['Color', 'Design', 'Accessibility'],
+        url: 'https://randompalette.com/',
+        keywords: ['color palette', 'tailwind', 'oklch', 'wcag', 'css', 'contrast'],
+    },
+    {
         name: 'RankWizard',
         description:
             'RankWizard is a programmatic SEO writer that writes your content for you. All you need is keywords and we will deliver your content in minutes.',
@@ -547,6 +555,14 @@ export const resources: Resource[] = [
         description: 'Develop .NET, ASP.NET, .NET Core, Xamarin or Unity applications on Windows, Mac, Linux.',
         categories: ['Editor', 'Programming'],
         url: 'https://www.jetbrains.com/rider/',
+    },
+    {
+        name: 'Rival Ads',
+        description:
+            'Tracks competitor ads across Meta, Google, TikTok and LinkedIn, archives every creative, and diffs weekly changes with an AI strategy read.',
+        categories: ['Marketing'],
+        url: 'https://rivalads.io',
+        keywords: ['competitor ads', 'ad intelligence', 'ad spy', 'Meta ads', 'Google ads'],
     },
     {
         name: 'Rixl',

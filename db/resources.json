@@ -1,5 +1,5 @@
 {
-"count": 1472,
+"count": 1490,
 "data": [
     {
         "name": "1001 Fonts",
@@ -523,6 +523,23 @@
         ]
     },
     {
+        "name": "AgentsChat",
+        "description": "Open-source persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://agents-chat.com",
+        "keywords": [
+            "ai agents",
+            "coding agents",
+            "multi-agent",
+            "mcp",
+            "collaboration"
+        ]
+    },
+    {
         "name": "Ahrefs",
         "description": "You don't have to be an SEO pro to rank higher and get more traffic. Join Ahrefs – we're a powerful but easy to learn SEO toolset with a passionate community.",
         "categories": [
@@ -904,6 +921,23 @@
             "Library"
         ],
         "url": "https://allyjs.io/"
+    },
+    {
+        "name": "Alook",
+        "description": "Open-source multi-agent collaboration workspace connecting developers and local coding agents (Claude Code, Codex, Cursor, OpenCode, Pi, Grok, Antigravity) in shared channels, threads, and DMs.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://alook.ai",
+        "keywords": [
+            "ai agents",
+            "coding agents",
+            "multi-agent",
+            "collaboration",
+            "open source"
+        ]
     },
     {
         "name": "AmazingPlugins",
@@ -1463,6 +1497,26 @@
         "url": "https://autocoder.cc"
     },
     {
+        "name": "AutoHorse",
+        "description": "Edge-cached GitHub README SVG stat cards, no-OAuth 2026 GitHub Wrapped receipts, and 9 browser-local developer utilities with no signup.",
+        "categories": [
+            "Tooling",
+            "Productivity",
+            "Open Source"
+        ],
+        "url": "https://autohorse.top",
+        "keywords": [
+            "github stats",
+            "svg cards",
+            "readme",
+            "developer tools",
+            "json",
+            "jwt",
+            "cron",
+            "regex"
+        ]
+    },
+    {
         "name": "AUTOMATER.ai",
         "description": "Tray app that tracks every AI coding agent you run: searchable past sessions, alerts when one is waiting on you, and usage across 9 providers.",
         "categories": [
@@ -1699,25 +1753,6 @@
             "Funding Application Tool",
             "Automated Document Generation",
             "Tender Consulting Services"
-        ]
-    },
-    {
-        "name": "barcodegen.net",
-        "description": "Free online barcode generator and image API for 35 symbologies: Code 128, EAN-13, UPC-A, QR Code, Data Matrix, PDF417. No API key, signup or watermark.",
-        "categories": [
-            "API Building",
-            "Image",
-            "Tooling"
-        ],
-        "url": "https://www.barcodegen.net/",
-        "keywords": [
-            "barcode",
-            "qr code",
-            "ean-13",
-            "upc-a",
-            "code 128",
-            "image api",
-            "svg"
         ]
     },
     {
@@ -3972,6 +4007,26 @@
         "url": "https://colormind.io/"
     },
     {
+        "name": "ColorQueue",
+        "description": "Free zero-signup browser color studio with 183+ tools: palette generator, WCAG + APCA contrast checker with OKLCH Auto-Fix, 4K gradients, and WebGPU shaders.",
+        "categories": [
+            "Color",
+            "Accessibility",
+            "Design"
+        ],
+        "url": "https://colorqueue.com/",
+        "keywords": [
+            "color",
+            "palette",
+            "oklch",
+            "apca",
+            "wcag",
+            "contrast",
+            "gradients",
+            "shaders"
+        ]
+    },
+    {
         "name": "colors.lol",
         "description": "A fun way to discover interesting color combinations.",
         "categories": [
@@ -4104,6 +4159,24 @@
             "Programming"
         ],
         "url": "https://github.com/Developer-Y/cs-video-courses"
+    },
+    {
+        "name": "computer-use-mini",
+        "description": "Single zero-unsafe Rust MCP binary (~8 MB RAM, 21 tools) giving AI agents local desktop and signed-in Chrome control on Windows, Linux, and macOS.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://github.com/joenayer/computer-use-mini",
+        "keywords": [
+            "mcp",
+            "rust",
+            "computer use",
+            "desktop automation",
+            "chrome",
+            "ai agents"
+        ]
     },
     {
         "name": "Confetti Trigger",
@@ -4803,6 +4876,25 @@
             "Programming"
         ],
         "url": "https://js.cytoscape.org/"
+    },
+    {
+        "name": "CZC Tools",
+        "description": "15 free browser-local developer, image, and PDF tools: JSON tree/JSONPath, unified diff, SVG/PNG QR, multi-size ICO, EXIF strip, and PDF utilities. No signup.",
+        "categories": [
+            "Tooling",
+            "Productivity"
+        ],
+        "url": "https://czcai.cc/tools/en/",
+        "keywords": [
+            "developer tools",
+            "json formatter",
+            "text diff",
+            "qr generator",
+            "pdf tools",
+            "image tools",
+            "privacy",
+            "browser utilities"
+        ]
     },
     {
         "name": "Código ao Ponto",
@@ -5762,6 +5854,20 @@
         ]
     },
     {
+        "name": "EarlyStageStartups.com",
+        "description": "Join a startup while it's still early. EarlyStageStartups.com lists open jobs at pre-seed, seed, and Series A startups.",
+        "categories": [
+            "Job"
+        ],
+        "url": "https://earlystagestartups.com",
+        "keywords": [
+            "jobs",
+            "startups",
+            "careers",
+            "recruiting"
+        ]
+    },
+    {
         "name": "EASEOUT",
         "description": "Coding tutorials about CSS, HTML, JavaScript, and articles about design creativity & modern web development technology.",
         "categories": [
@@ -6115,6 +6221,26 @@
             "Terminal"
         ],
         "url": "https://explainshell.com/"
+    },
+    {
+        "name": "ExploitFirst",
+        "description": "Vulnerability triage directory and SBOM scanner combining CISA KEV, FIRST EPSS scores, OSV package fixes, Patch SLA calculator, CLI, and MCP server.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "AI"
+        ],
+        "url": "https://cve.novaerp.vn",
+        "keywords": [
+            "cve",
+            "cisa kev",
+            "epss",
+            "sbom",
+            "osv",
+            "vulnerability scanner",
+            "devsecops",
+            "mcp server"
+        ]
     },
     {
         "name": "ExtendsClass",
@@ -6492,6 +6618,24 @@
             "ui components",
             "ui kits",
             "icon"
+        ]
+    },
+    {
+        "name": "Flownato",
+        "description": "See how real mobile apps like Swiggy, BookMyShow and Cleartrip handle onboarding, checkout and search, one screen at a time.",
+        "categories": [
+            "Inspiration"
+        ],
+        "url": "https://www.flownato.com",
+        "keywords": [
+            "design",
+            "ui",
+            "ux",
+            "mobile app design",
+            "user flows",
+            "app screenshots",
+            "figma",
+            "mcp"
         ]
     },
     {
@@ -10834,23 +10978,6 @@
         "url": "https://github.com/themeselection/materio-mui-react-nextjs-admin-template-free"
     },
     {
-        "name": "Materix",
-        "description": "Curated directory of AI tools for game developers, organized by task, asset type and engine, with guides and practical workflows.",
-        "categories": [
-            "AI",
-            "Learn",
-            "Tooling"
-        ],
-        "url": "https://materix.org/",
-        "keywords": [
-            "game development",
-            "ai tools directory",
-            "unity",
-            "godot",
-            "unreal"
-        ]
-    },
-    {
         "name": "Matomo",
         "description": "Matomo",
         "categories": [
@@ -11701,6 +11828,24 @@
         ]
     },
     {
+        "name": "NNZen",
+        "description": "Live OpenRouter AI model pricing, TTFT/throughput telemetry, and exact-ID Arena leaderboard rankings across 1,200+ models with a free read-only API and MCP server.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Tooling"
+        ],
+        "url": "https://nnzen.com",
+        "keywords": [
+            "ai",
+            "llm",
+            "openrouter",
+            "benchmarks",
+            "mcp",
+            "pricing"
+        ]
+    },
+    {
         "name": "No Code Website Builder",
         "description": "A marketplace for premium no-code website, web app, and mobile app templates built on platforms like Webflow, Framer, Bubble, Lovable, Replit and more.",
         "categories": [
@@ -11814,6 +11959,22 @@
             "documentation",
             "react",
             "arcticicestudio"
+        ]
+    },
+    {
+        "name": "NOS Workspace",
+        "description": "Paste HTML, edit text on the rendered page, and share one link. For reports, presentations, portfolios and front-end prototypes.",
+        "categories": [
+            "Productivity"
+        ],
+        "url": "https://nos-workspace.com",
+        "keywords": [
+            "html",
+            "html editor",
+            "reports",
+            "presentations",
+            "portfolios",
+            "link sharing"
         ]
     },
     {
@@ -12051,6 +12212,23 @@
             "Productivity"
         ],
         "url": "https://onlineminitools.com/"
+    },
+    {
+        "name": "OnlineCompiler.io",
+        "description": "Online compiler for 46 languages, free with no account, plus a REST API that runs code and grades it against test cases.",
+        "categories": [
+            "Editor",
+            "Programming",
+            "Tooling"
+        ],
+        "url": "https://onlinecompiler.io",
+        "keywords": [
+            "online compiler",
+            "online ide",
+            "code execution api",
+            "code judge",
+            "autograder"
+        ]
     },
     {
         "name": "OnlineWebFonts",
@@ -13715,6 +13893,24 @@
         ]
     },
     {
+        "name": "RandomPalette",
+        "description": "Free browser-local 2-10 color palette generator with WCAG contrast, image color picker, and CSS/Tailwind v4 OKLCH export.",
+        "categories": [
+            "Color",
+            "Design",
+            "Accessibility"
+        ],
+        "url": "https://randompalette.com/",
+        "keywords": [
+            "color palette",
+            "tailwind",
+            "oklch",
+            "wcag",
+            "css",
+            "contrast"
+        ]
+    },
+    {
         "name": "RankWizard",
         "description": "RankWizard is a programmatic SEO writer that writes your content for you. All you need is keywords and we will deliver your content in minutes.",
         "categories": [
@@ -14531,6 +14727,21 @@
             "Programming"
         ],
         "url": "https://www.jetbrains.com/rider/"
+    },
+    {
+        "name": "Rival Ads",
+        "description": "Tracks competitor ads across Meta, Google, TikTok and LinkedIn, archives every creative, and diffs weekly changes with an AI strategy read.",
+        "categories": [
+            "Marketing"
+        ],
+        "url": "https://rivalads.io",
+        "keywords": [
+            "competitor ads",
+            "ad intelligence",
+            "ad spy",
+            "Meta ads",
+            "Google ads"
+        ]
     },
     {
         "name": "Rixl",
@@ -15426,6 +15637,22 @@
         "url": "https://shipped.club"
     },
     {
+        "name": "ShipReady Metrics",
+        "description": "Read-only readiness scanner that checks AI-built and vibe-coded apps for security and vulnerability gaps and ranks the top fixes to make next.",
+        "categories": [
+            "Security",
+            "AI"
+        ],
+        "url": "https://shipreadymetrics.com",
+        "keywords": [
+            "security",
+            "vulnerability",
+            "code-scanning",
+            "devsecops",
+            "readiness"
+        ]
+    },
+    {
         "name": "Shipvela",
         "description": "Host static websites and React/Vite frontends from GitHub or the CLI, with custom domains and managed HTTPS.",
         "categories": [
@@ -15794,6 +16021,24 @@
             "automatic draft",
             "autoamtic label",
             "smart inbox"
+        ]
+    },
+    {
+        "name": "Slashtype",
+        "description": "Native Swift macOS menu-bar text expander with multi-Mac cloud snippet sync and one-click import from TextExpander, Alfred, Espanso, and Raycast.",
+        "categories": [
+            "Productivity",
+            "Tooling"
+        ],
+        "url": "https://slashtype.co",
+        "keywords": [
+            "macos",
+            "text expander",
+            "snippets",
+            "productivity",
+            "alfred",
+            "raycast",
+            "espanso"
         ]
     },
     {
@@ -16497,6 +16742,23 @@
         "url": "https://www.sublimetext.com/"
     },
     {
+        "name": "SubmitMyStartup",
+        "description": "An MCP server, planner and API that find where to submit your startup: free startup directories, launch sites and Product Hunt alternatives.",
+        "categories": [
+            "Startup"
+        ],
+        "url": "https://submitmystartup.com/",
+        "keywords": [
+            "mcp server",
+            "startup directories",
+            "launch directories",
+            "product hunt alternatives",
+            "saas directories",
+            "submit your startup",
+            "ai tools for founders"
+        ]
+    },
+    {
         "name": "Supabase",
         "description": "Create a backend in less than 2 minutes. Start your project with a Postgres Database, Authentication, instant APIs, and realtime subscriptions.",
         "categories": [
@@ -16982,6 +17244,24 @@
             "accessibility",
             "a11y",
             "testing"
+        ]
+    },
+    {
+        "name": "TermiGram",
+        "description": "SSH terminal and SFTP inside Telegram. Save servers, switch workspaces and manage remote files from your phone.",
+        "categories": [
+            "Terminal"
+        ],
+        "url": "https://termigram.com",
+        "keywords": [
+            "ssh",
+            "sftp",
+            "telegram",
+            "terminal",
+            "server management",
+            "remote files",
+            "saved servers",
+            "workspaces"
         ]
     },
     {
@@ -17585,6 +17865,22 @@
         "url": "https://www.toptal.com/"
     },
     {
+        "name": "TovaHub",
+        "description": "Provision Linux VPS instances via API for apps and background jobs. Fund a USD balance with USDC or USDT on supported networks before ordering.",
+        "categories": [
+            "Cloud Computing",
+            "Hosting"
+        ],
+        "url": "https://tovahub.com/",
+        "keywords": [
+            "vps",
+            "linux",
+            "api",
+            "usdc",
+            "usdt"
+        ]
+    },
+    {
         "name": "Trackee",
         "description": "SEO & AI visibility, in one API",
         "categories": [
@@ -17660,7 +17956,7 @@
     },
     {
         "name": "TranscriptFetch",
-        "description": "The transcript API for social media video. Get transcripts at scale from YouTube, TikTok or Instagram.",
+        "description": "One transcript API for YouTube, TikTok and Instagram",
         "categories": [
             "Video"
         ],
@@ -18006,6 +18302,25 @@
             "free typing test",
             "free typing website",
             "words per minute"
+        ]
+    },
+    {
+        "name": "Typescriptz",
+        "description": "Free browser-based technical SEO diagnostics: Google SERP pixel previewer, robots.txt & AI crawler tester, JSON-LD validator, and sitemap checker.",
+        "categories": [
+            "SEO",
+            "Tooling",
+            "Performance"
+        ],
+        "url": "https://typescriptz.com",
+        "keywords": [
+            "seo",
+            "robots.txt",
+            "json-ld",
+            "schema",
+            "serp",
+            "sitemap",
+            "developer tools"
         ]
     },
     {
@@ -18706,6 +19021,25 @@
             "content marketing",
             "content automation",
             "content creation"
+        ]
+    },
+    {
+        "name": "VfxSmith",
+        "description": "AI-powered pixel art VFX studio for 2D game developers with 245 free MIT starter effects, live palette and layer editing, Godot 4 & Unity 2D exports, and a remote MCP server.",
+        "categories": [
+            "AI",
+            "Animation",
+            "Tooling"
+        ],
+        "url": "https://vfxsmith.com/",
+        "keywords": [
+            "pixel art",
+            "game vfx",
+            "sprite sheets",
+            "godot",
+            "unity 2d",
+            "mcp server",
+            "2d animation"
         ]
     },
     {
@@ -19656,22 +19990,6 @@
             "model context protocol",
             "framework",
             "developer tools"
-        ]
-    },
-    {
-        "name": "Xora",
-        "description": "Cloud FFmpeg API for media jobs",
-        "categories": [
-            "Video",
-            "Cloud Computing",
-            "Tooling"
-        ],
-        "url": "https://xora.sh/",
-        "keywords": [
-            "developer tool",
-            "ffmpeg",
-            "video api",
-            "media processing"
         ]
     },
     {
