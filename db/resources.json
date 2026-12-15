@@ -1,5 +1,5 @@
 {
-"count": 1490,
+"count": 1497,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3192,6 +3192,24 @@
         ]
     },
     {
+        "name": "Chrome Secret Menus",
+        "description": "Guide to the hidden chrome:// pages in Chrome and Chromium browsers, what each one does, and which ones help with debugging.",
+        "categories": [
+            "Browser",
+            "Cheatsheet",
+            "Tooling"
+        ],
+        "url": "https://github.com/sparkyrider/chrome-secret-menus",
+        "keywords": [
+            "chrome",
+            "chromium",
+            "chrome urls",
+            "chrome flags",
+            "net-internals",
+            "debugging"
+        ]
+    },
+    {
         "name": "Circum Icons",
         "description": "Consistent open source icons as SVG for React, Vue and Svelte.",
         "categories": [
@@ -6083,6 +6101,25 @@
         "url": "https://emberwork.com/"
     },
     {
+        "name": "EmpirioLabs AI",
+        "description": "Specialized AI model hosting for open, proprietary, and custom stacks, with an OpenAI-compatible API, GPU Cloud instances, MCP, and hosted agents.",
+        "categories": [
+            "AI",
+            "Cloud Computing",
+            "API Building"
+        ],
+        "url": "https://empiriolabs.ai",
+        "keywords": [
+            "ai api",
+            "model hosting",
+            "openai-compatible",
+            "gpu cloud",
+            "mcp",
+            "hosted agents",
+            "multimodal"
+        ]
+    },
+    {
         "name": "Encore",
         "description": "The end-to-end backend development platform that automatically provisions all your cloud infrastructure, based on your business logic.",
         "categories": [
@@ -7000,6 +7037,15 @@
         ]
     },
     {
+        "name": "FormGuard",
+        "description": "Free script and API that checks email, phone and URL fields in web forms, plus free email and DNS tools (SPF, DMARC, blacklist, MX lookup).",
+        "categories": [
+            "Email",
+            "Tooling"
+        ],
+        "url": "https://formguard.org/"
+    },
+    {
         "name": "FoundRole",
         "description": "AI-powered job search platform for developers: an AI job search engine, a built-in Kanban application tracker, and an open-source MCP server to search live listings from Claude and ChatGPT.",
         "categories": [
@@ -7057,6 +7103,24 @@
             "Website Builder"
         ],
         "url": "https://www.framer.com"
+    },
+    {
+        "name": "FramesField",
+        "description": "Verified API pricing, commercial licensing, browser-local studio calculators, zero-auth JSON API, and MCP server covering 107 AI video, image, audio, and 3D models.",
+        "categories": [
+            "AI",
+            "Documentation",
+            "Tooling"
+        ],
+        "url": "https://framesfield.com",
+        "keywords": [
+            "ai",
+            "api pricing",
+            "ai video",
+            "licensing",
+            "mcp",
+            "json api"
+        ]
     },
     {
         "name": "FrameSprite",
@@ -8581,6 +8645,23 @@
             "responsive",
             "site template",
             "website template"
+        ]
+    },
+    {
+        "name": "HtmlDrag",
+        "description": "Browser-based visual HTML and email editor for existing or AI-generated code, with canvas editing, targeted AI refinement, and 100+ free web tools.",
+        "categories": [
+            "Editor",
+            "Email",
+            "Tooling"
+        ],
+        "url": "https://htmldrag.com/",
+        "keywords": [
+            "html editor",
+            "visual html editor",
+            "email html",
+            "ai html",
+            "web tools"
         ]
     },
     {
@@ -10472,6 +10553,20 @@
             "Testing"
         ],
         "url": "https://logrocket.com/"
+    },
+    {
+        "name": "LokiProxy",
+        "description": "LokiProxy offers free trials, Residential Proxies from $0.48/GB, and Unlimited Proxies at $10/hour for flexible, reliable data scraping.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://www.lokiproxy.com/",
+        "keywords": [
+            "lokiproxy",
+            "residential proxies",
+            "unlimited proxies",
+            "data scraping"
+        ]
     },
     {
         "name": "Looka",
@@ -14923,6 +15018,24 @@
             "figma",
             "free-figma-templates",
             "uiKitsAndLibraries"
+        ]
+    },
+    {
+        "name": "SaaSCity",
+        "description": "Gamified directory of 1,700+ SaaS, startups and AI tools on a live city map. List free, launch every Monday, get a DR 66 dofollow backlink.",
+        "categories": [
+            "Marketing"
+        ],
+        "url": "https://saascity.io",
+        "keywords": [
+            "saas directory",
+            "startup directory",
+            "ai tools directory",
+            "product launch",
+            "launch platform",
+            "backlinks",
+            "indie hackers",
+            "marketing"
         ]
     },
     {

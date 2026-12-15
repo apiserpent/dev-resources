@@ -495,6 +495,13 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'FormGuard',
+        description:
+            'Free script and API that checks email, phone and URL fields in web forms, plus free email and DNS tools (SPF, DMARC, blacklist, MX lookup).',
+        categories: ['Email', 'Tooling'],
+        url: 'https://formguard.org/',
+    },
+    {
         name: 'FoundRole',
         description:
             'AI-powered job search platform for developers: an AI job search engine, a built-in Kanban application tracker, and an open-source MCP server to search live listings from Claude and ChatGPT.',
@@ -523,6 +530,14 @@ export const resources: Resource[] = [
             'Start your website with AI and design on a familiar canvas. Add animations, interactions and a CMS. Optimize for every breakpoint — no code needed and publish for free.',
         categories: ['Prototyping', 'UI', 'Website Builder'],
         url: 'https://www.framer.com',
+    },
+    {
+        name: 'FramesField',
+        description:
+            'Verified API pricing, commercial licensing, browser-local studio calculators, zero-auth JSON API, and MCP server covering 107 AI video, image, audio, and 3D models.',
+        categories: ['AI', 'Documentation', 'Tooling'],
+        url: 'https://framesfield.com',
+        keywords: ['ai', 'api pricing', 'ai video', 'licensing', 'mcp', 'json api'],
     },
     {
         name: 'FrameSprite',
