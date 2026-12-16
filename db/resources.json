@@ -1,5 +1,5 @@
 {
-"count": 1497,
+"count": 1501,
 "data": [
     {
         "name": "1001 Fonts",
@@ -5353,6 +5353,26 @@
         "url": "https://devchallenges.io/"
     },
     {
+        "name": "DevData Kit",
+        "description": "Browser-local developer workbench for JSON viewer/diff, SQL ERD/cron, JWT/regex debugging, responsive HTML email building, and Consent Mode v2 GTM audits.",
+        "categories": [
+            "Tooling",
+            "Analytics",
+            "Email"
+        ],
+        "url": "https://devdata.windseed.app",
+        "keywords": [
+            "json",
+            "sql",
+            "jwt",
+            "regex",
+            "html email",
+            "gtm",
+            "consent mode",
+            "datalayer"
+        ]
+    },
+    {
         "name": "DevDocs",
         "description": "Fast, offline, and free documentation browser for developers. Search 100+ docs in one web app including HTML, CSS, JavaScript, PHP, Ruby, Python, Go, C, C++, and many more.",
         "categories": [
@@ -9523,6 +9543,25 @@
         ]
     },
     {
+        "name": "Jobs Every Hour",
+        "description": "Search about 850,000 open jobs from 25,000 employers' own career pages, free, with a free JSON jobs API (no key) and a remote MCP server for AI assistants.",
+        "categories": [
+            "Job",
+            "Remote",
+            "Resume"
+        ],
+        "url": "https://jobseveryhour.com",
+        "keywords": [
+            "jobs",
+            "job search",
+            "remote jobs",
+            "jobs api",
+            "mcp",
+            "salaries",
+            "resume builder"
+        ]
+    },
+    {
         "name": "Jobs in Javascript",
         "description": "A job board for the Javascript industry. Filter by experience level or location. 100% free, no sign-up required.",
         "categories": [
@@ -10630,6 +10669,24 @@
             "Illustration"
         ],
         "url": "https://lukaszadam.com/illustrations"
+    },
+    {
+        "name": "LumioUI",
+        "description": "React Native and Expo UI library with 75 free MIT components, 3,072 icons and screen templates, installed as source with Reanimated motion.",
+        "categories": [
+            "UI",
+            "Animation",
+            "Icon"
+        ],
+        "url": "https://lumioui.com",
+        "keywords": [
+            "react native",
+            "expo",
+            "ui library",
+            "components",
+            "reanimated",
+            "nativewind"
+        ]
     },
     {
         "name": "Luqum",
@@ -13263,6 +13320,21 @@
             "Illustration"
         ],
         "url": "https://pixabay.com/"
+    },
+    {
+        "name": "Pixel Hotbar",
+        "description": "Choose from 100 pixel icons and export a Godot 4.3+ hotbar of up to eight slots with the selected PNGs and licenses.",
+        "categories": [
+            "Icon",
+            "UI"
+        ],
+        "url": "https://agents.reseorch-ai.com/pixel-hotbar",
+        "keywords": [
+            "godot",
+            "pixel art",
+            "hotbar",
+            "game development"
+        ]
     },
     {
         "name": "Pixel Love",
