@@ -1,5 +1,5 @@
 {
-"count": 1501,
+"count": 1506,
 "data": [
     {
         "name": "1001 Fonts",
@@ -523,6 +523,25 @@
         ]
     },
     {
+        "name": "Agentrail",
+        "description": "Apache-2.0 agent-readiness CLI (139 checks), GitHub Action, and self-hosted core to test how AI agents discover, read, and use sites, APIs, and MCP servers.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Testing"
+        ],
+        "url": "https://www.agentrail.co",
+        "keywords": [
+            "agent readiness",
+            "analytics",
+            "mcp",
+            "webmcp",
+            "llms.txt",
+            "cli",
+            "evals"
+        ]
+    },
+    {
         "name": "AgentsChat",
         "description": "Open-source persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local machines and 24/7 cloud sandboxes.",
         "categories": [
@@ -684,6 +703,21 @@
             "natural language",
             "analytics",
             "dashboard"
+        ]
+    },
+    {
+        "name": "AI Icon Creator",
+        "description": "Make app icons from a short description or your own picture, in 20 curated styles, then download iOS, Android and web sizes.",
+        "categories": [
+            "Icon"
+        ],
+        "url": "https://aiiconcreator.com",
+        "keywords": [
+            "app icon",
+            "icon generator",
+            "ios",
+            "android",
+            "favicon"
         ]
     },
     {
@@ -11864,6 +11898,20 @@
         ]
     },
     {
+        "name": "NextReset",
+        "description": "Independent Codex reset history and official AI incident reference, with a browser-local personal timer. No account eligibility check or guaranteed timing.",
+        "categories": [
+            "Productivity"
+        ],
+        "url": "https://nextreset.ai/",
+        "keywords": [
+            "Codex",
+            "reset history",
+            "AI incidents",
+            "developer reference"
+        ]
+    },
+    {
         "name": "NextUI",
         "description": "Beautiful, fast, modern React UI Library",
         "categories": [
@@ -19039,6 +19087,24 @@
         ]
     },
     {
+        "name": "Vaneform",
+        "description": "Website traffic estimates, domain intelligence, and bulk traffic REST API (up to 100 domains/call) plus a hosted MCP server with observation dates and confidence labels.",
+        "categories": [
+            "Analytics",
+            "Domain",
+            "SEO"
+        ],
+        "url": "https://vaneform.com",
+        "keywords": [
+            "website traffic",
+            "domain intelligence",
+            "seo",
+            "analytics",
+            "bulk api",
+            "mcp"
+        ]
+    },
+    {
         "name": "Vatis Tech",
         "description": "Vatis Tech offers advanced speech-to-text technology, converting audio or video files into text with over 90% accuracy using proprietary deep-learning algorithms",
         "categories": [
@@ -20345,6 +20411,23 @@
             "spf",
             "dkim",
             "status page"
+        ]
+    },
+    {
+        "name": "Zumpo",
+        "description": "Build a social publishing queue, review messages and track delivery across connected accounts with TypeScript and Python SDKs.",
+        "categories": [
+            "Social Media",
+            "Marketing"
+        ],
+        "url": "https://zumpo.io",
+        "keywords": [
+            "api",
+            "webhooks",
+            "scheduling",
+            "typescript",
+            "python",
+            "mcp"
         ]
     },
     {
