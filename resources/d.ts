@@ -357,6 +357,27 @@ export const resources: Resource[] = [
         keywords: ['android', 'kotlin', 'node.js', 'sql', 'no-sql', 'design to code'],
     },
     {
+        name: 'DHTMLX Planning Engine',
+        description:
+            'Headless scheduling and resource planning SDK for developers, with automatic scheduling, resource leveling, critical path analysis, and what-if scenarios.',
+        categories: ['Library'],
+        url: 'https://dhtmlx.com/docs/products/planning-engine/',
+        keywords: [
+            'scheduling engine',
+            'resource planning',
+            'resource leveling',
+            'project scheduling',
+            'SDK',
+            'headless library',
+            'JavaScript',
+            'TypeScript',
+            'Rust',
+            '.NET',
+            'Java',
+            'WebAssembly',
+        ],
+    },
+    {
         name: 'DidItReset',
         description:
             'Free web tracker of verified OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.',
@@ -562,6 +583,21 @@ export const resources: Resource[] = [
         categories: ['AI', 'Open Source', 'Programming'],
         url: 'https://dshplugins.com/',
         keywords: ['DeepSeek Harness', 'plugins', 'plugin directory', 'AI agents', 'developer tools'],
+    },
+    {
+        name: 'dstz',
+        description:
+            'Python library for Dempster-Shafer evidence theory, belief functions, random permutation and graph sets, and evidential deep learning.',
+        categories: ['Library', 'AI', 'Open Source'],
+        url: 'https://github.com/ztxtech/dstz',
+        keywords: [
+            'python',
+            'evidence theory',
+            'belief functions',
+            'dempster-shafer',
+            'uncertainty',
+            'information fusion',
+        ],
     },
     {
         name: 'dygraphs',

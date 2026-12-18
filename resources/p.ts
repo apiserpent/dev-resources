@@ -10,6 +10,14 @@ export const resources: Resource[] = [
         keywords: ['chrome extension', 'product demo', 'interactive demo', 'documentation', 'self-hosted'],
     },
     {
+        name: 'PackOpt',
+        description:
+            'Deterministic pure-Rust 3D cartonization, 2027 carrier DIM-weight (UPS, FedEx, USPS, DHL, DPD, InPost, Nova Poshta), Pallet Ti-Hi, Zebra ZPL slip, and EU PPWR Art. 24 API and Remote MCP server with OpenAPI 3.1 spec and free developer tier.',
+        categories: ['API Building', 'Tooling'],
+        url: 'https://packopt.xyz',
+        keywords: ['api', 'mcp', 'rust', '3d-bin-packing', 'cartonization', 'shipping', 'logistics', 'openapi', 'zpl'],
+    },
+    {
         name: 'PageGuard',
         description:
             'Free all-in-one website health scanner. Checks SEO, ADA/WCAG accessibility, Core Web Vitals performance, and best practices in one scan. Paid plans add automated monitoring and alerts.',
@@ -118,6 +126,14 @@ export const resources: Resource[] = [
         categories: ['CMS', 'Programming', 'Tooling'],
         url: 'https://www.payload-components.xyz/',
         keywords: ['payload cms', 'next.js', 'typescript', 'shadcn', 'component registry', 'open source'],
+    },
+    {
+        name: 'PCI DSS Script Inventory MCP',
+        description:
+            'Open-source MIT MCP server auditing PCI DSS v4.0.1 Req 6.4.3 checkout scripts, CSP headers, and EOL packages.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/pci-dss-script-inventory-mcp',
+        keywords: ['pci dss', 'csp', 'sri', 'script inventory', 'mcp', 'open source'],
     },
     {
         name: 'pCloudy',
@@ -516,6 +532,14 @@ export const resources: Resource[] = [
         keywords: ['ai status', 'mcp servers', 'ai news', 'uptime monitoring', 'openai status', 'anthropic status'],
     },
     {
+        name: 'PrivateByte',
+        description:
+            'Developer cloud uniting unmetered KVM VPS ($1.99/mo), multi-model LLM inference, 48 pay-as-you-go data APIs, and static ISP proxies.',
+        categories: ['Cloud Computing', 'Hosting', 'AI'],
+        url: 'https://privatebyte.com',
+        keywords: ['vps', 'kvm', 'llm api', 'scraping api', 'proxies', 'unmetered'],
+    },
+    {
         name: 'Product Hunt',
         description:
             'Product Hunt is a curation of the best new products, every day. Discover the latest mobile apps, websites, and technology products that everyone',
@@ -583,6 +607,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Security', 'Authentication'],
         url: 'https://proxed.ai/',
         keywords: ['ai api security', 'ios api protection', 'secure ai integration', 'api key management'],
+    },
+    {
+        name: 'proxy.monster',
+        description:
+            'Residential, ISP, datacenter and IPv6 proxies for scraping and testing, with a REST API and an MCP server to buy and manage them from code or AI agents.',
+        categories: ['Scraping', 'Tooling', 'Testing'],
+        url: 'https://proxy.monster/',
+        keywords: ['proxy', 'residential proxies', 'socks5', 'web scraping', 'api', 'mcp'],
     },
     {
         name: 'Pttrns',

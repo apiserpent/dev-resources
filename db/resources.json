@@ -1,5 +1,5 @@
 {
-"count": 1506,
+"count": 1526,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3356,6 +3356,26 @@
         ]
     },
     {
+        "name": "ClickHouse Loom",
+        "description": "Self-hosted, open-source server where a team\\'s coding agents share memory, a code index and document search, with lessons flagged when linked code changes.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://loom.clickhouse.com",
+        "keywords": [
+            "MCP",
+            "coding agents",
+            "agent memory",
+            "code index",
+            "Claude Code",
+            "Codex",
+            "Cursor",
+            "self-hosted",
+            "ClickHouse"
+        ]
+    },
+    {
         "name": "Clideo",
         "description": "Make a video by combining photos, videos, GIFs and music together — it",
         "categories": [
@@ -5524,6 +5544,28 @@
         ]
     },
     {
+        "name": "DHTMLX Planning Engine",
+        "description": "Headless scheduling and resource planning SDK for developers, with automatic scheduling, resource leveling, critical path analysis, and what-if scenarios.",
+        "categories": [
+            "Library"
+        ],
+        "url": "https://dhtmlx.com/docs/products/planning-engine/",
+        "keywords": [
+            "scheduling engine",
+            "resource planning",
+            "resource leveling",
+            "project scheduling",
+            "SDK",
+            "headless library",
+            "JavaScript",
+            "TypeScript",
+            "Rust",
+            ".NET",
+            "Java",
+            "WebAssembly"
+        ]
+    },
+    {
         "name": "DidItReset",
         "description": "Free web tracker of verified OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.",
         "categories": [
@@ -5884,6 +5926,24 @@
         ]
     },
     {
+        "name": "dstz",
+        "description": "Python library for Dempster-Shafer evidence theory, belief functions, random permutation and graph sets, and evidential deep learning.",
+        "categories": [
+            "Library",
+            "AI",
+            "Open Source"
+        ],
+        "url": "https://github.com/ztxtech/dstz",
+        "keywords": [
+            "python",
+            "evidence theory",
+            "belief functions",
+            "dempster-shafer",
+            "uncertainty",
+            "information fusion"
+        ]
+    },
+    {
         "name": "dygraphs",
         "description": "dygraphs is a fast, flexible open source JavaScript charting library. It allows users to explore and interpret dense data sets.",
         "categories": [
@@ -5907,6 +5967,24 @@
             "Database"
         ],
         "url": "https://aws.amazon.com/dynamodb/"
+    },
+    {
+        "name": "EAA WCAG Source Linter",
+        "description": "Open-source MIT linter catching EU EAA & WCAG 2.2 defects in HTML, JSX, TSX, Vue, Svelte, and CSS locally.",
+        "categories": [
+            "Accessibility",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eaa-wcag-source-linter",
+        "keywords": [
+            "accessibility",
+            "wcag",
+            "eaa",
+            "linter",
+            "vscode",
+            "open source"
+        ]
     },
     {
         "name": "Eagle App",
@@ -5980,6 +6058,22 @@
             "gpt",
             "audio transcription",
             "templates"
+        ]
+    },
+    {
+        "name": "Easykerb",
+        "description": "Website accessibility checks in a real browser, with each problem marked on a screenshot, a fix, and a ready prompt for coding agents.",
+        "categories": [
+            "Accessibility",
+            "Testing"
+        ],
+        "url": "https://easykerb.com",
+        "keywords": [
+            "accessibility",
+            "a11y",
+            "wcag",
+            "axe-core",
+            "web testing"
         ]
     },
     {
@@ -6081,6 +6175,24 @@
             "Browser"
         ],
         "url": "https://www.microsoftedgeinsider.com/en-us/welcome?channel=dev"
+    },
+    {
+        "name": "Edge Storefront WCAG Auditor",
+        "description": "Open-source MIT Edge MV3 add-on auditing live storefront DOM WCAG 2.2 issues and orphan ScriptTag bloat.",
+        "categories": [
+            "Accessibility",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor",
+        "keywords": [
+            "accessibility",
+            "wcag",
+            "edge extension",
+            "shopify",
+            "audit",
+            "open source"
+        ]
     },
     {
         "name": "Eggradients",
@@ -6236,6 +6348,42 @@
             "vat",
             "ecb",
             "ai agents"
+        ]
+    },
+    {
+        "name": "EU DORA RoI Validator MCP",
+        "description": "Open-source MIT MCP server validating EU DORA RoI xBRL-CSV reporting packages against EBA rejection codes 103-809.",
+        "categories": [
+            "Legal",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp",
+        "keywords": [
+            "dora",
+            "eba",
+            "xbrl-csv",
+            "compliance",
+            "mcp",
+            "open source"
+        ]
+    },
+    {
+        "name": "EU Trade Preflight API",
+        "description": "Open-source MIT validator for German XRechnung EN 16931 XML, EUDR GeoJSON polygons, and EU Battery DPP GS1 links.",
+        "categories": [
+            "API Building",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eu-trade-preflight-api",
+        "keywords": [
+            "xrechnung",
+            "en16931",
+            "eudr",
+            "battery passport",
+            "openapi",
+            "mcp"
         ]
     },
     {
@@ -6396,6 +6544,24 @@
             "Marketing"
         ],
         "url": "https://famewall.io/"
+    },
+    {
+        "name": "fast-gif89a-lut",
+        "description": "Zero-dependency TypeScript GIF89a encoder for browsers and Node.js using an exact 5-bit RGB LUT and async frame slicing.",
+        "categories": [
+            "Library",
+            "Open Source",
+            "Image"
+        ],
+        "url": "https://github.com/localhost-7890/fast-gif89a-lut",
+        "keywords": [
+            "gif",
+            "gif-encoder",
+            "canvas",
+            "typescript",
+            "zero-dependency",
+            "npm"
+        ]
     },
     {
         "name": "FastAgent",
@@ -7886,6 +8052,28 @@
             "terminal",
             "commit",
             "golang"
+        ]
+    },
+    {
+        "name": "Glide",
+        "description": "Open-source local visual editor for Vite and Next.js that writes verified AST diffs back to JSX, Vue, Svelte, Astro, and HTML, with an 18-tool MCP server.",
+        "categories": [
+            "Editor",
+            "UI",
+            "Open Source"
+        ],
+        "url": "https://www.glidesrc.com",
+        "keywords": [
+            "visual editor",
+            "ast",
+            "vite",
+            "nextjs",
+            "react",
+            "vue",
+            "svelte",
+            "astro",
+            "tailwind",
+            "mcp"
         ]
     },
     {
@@ -10756,6 +10944,26 @@
         ]
     },
     {
+        "name": "Maatha Khulo",
+        "description": "Learn to code in a browser game: fix machines with Python, SQL, Rust or MATLAB-compatible code. Tests check every task. Free to start, paid after that.",
+        "categories": [
+            "Learn",
+            "Programming",
+            "Code Challenge"
+        ],
+        "url": "https://maathakhulo.com",
+        "keywords": [
+            "python",
+            "sql",
+            "rust",
+            "matlab",
+            "octave",
+            "digital logic",
+            "exercises",
+            "game"
+        ]
+    },
+    {
         "name": "MacMD Viewer",
         "description": "Read-only Markdown viewer for macOS 14+ for READMEs, docs and agent-written plans, with Mermaid, syntax highlighting, live reload and Quick Look.",
         "categories": [
@@ -11170,6 +11378,24 @@
             "Analytics"
         ],
         "url": "https://matomo.org/"
+    },
+    {
+        "name": "MCP Security Token Auditor",
+        "description": "Zero-dependency MIT MCP server auditing agent MCP configs for least privilege, leaked secrets, and token waste.",
+        "categories": [
+            "AI",
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
+        "keywords": [
+            "mcp",
+            "security",
+            "claude code",
+            "cursor",
+            "secret scanning",
+            "open source"
+        ]
     },
     {
         "name": "MDN Web Docs",
@@ -12565,6 +12791,24 @@
         "url": "https://openvim.com/"
     },
     {
+        "name": "OpenAPI MCP Optimizer",
+        "description": "Open-source MIT MCP server compressing OpenAPI 3.0/3.1 specs into minimal MCP tool schemas to reduce token bloat.",
+        "categories": [
+            "API Building",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://github.com/xiaomo945/openapi-mcp-optimizer",
+        "keywords": [
+            "openapi",
+            "swagger",
+            "mcp",
+            "ai agents",
+            "token optimization",
+            "open source"
+        ]
+    },
+    {
         "name": "OpenChakra",
         "description": "React JSX visual editor for Chakra UI.",
         "categories": [
@@ -12828,6 +13072,26 @@
         ]
     },
     {
+        "name": "PackOpt",
+        "description": "Deterministic pure-Rust 3D cartonization, 2027 carrier DIM-weight (UPS, FedEx, USPS, DHL, DPD, InPost, Nova Poshta), Pallet Ti-Hi, Zebra ZPL slip, and EU PPWR Art. 24 API and Remote MCP server with OpenAPI 3.1 spec and free developer tier.",
+        "categories": [
+            "API Building",
+            "Tooling"
+        ],
+        "url": "https://packopt.xyz",
+        "keywords": [
+            "api",
+            "mcp",
+            "rust",
+            "3d-bin-packing",
+            "cartonization",
+            "shipping",
+            "logistics",
+            "openapi",
+            "zpl"
+        ]
+    },
+    {
         "name": "PageGuard",
         "description": "Free all-in-one website health scanner. Checks SEO, ADA/WCAG accessibility, Core Web Vitals performance, and best practices in one scan. Paid plans add automated monitoring and alerts.",
         "categories": [
@@ -13016,6 +13280,24 @@
             "typescript",
             "shadcn",
             "component registry",
+            "open source"
+        ]
+    },
+    {
+        "name": "PCI DSS Script Inventory MCP",
+        "description": "Open-source MIT MCP server auditing PCI DSS v4.0.1 Req 6.4.3 checkout scripts, CSP headers, and EOL packages.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/pci-dss-script-inventory-mcp",
+        "keywords": [
+            "pci dss",
+            "csp",
+            "sri",
+            "script inventory",
+            "mcp",
             "open source"
         ]
     },
@@ -13712,6 +13994,24 @@
         ]
     },
     {
+        "name": "PrivateByte",
+        "description": "Developer cloud uniting unmetered KVM VPS ($1.99/mo), multi-model LLM inference, 48 pay-as-you-go data APIs, and static ISP proxies.",
+        "categories": [
+            "Cloud Computing",
+            "Hosting",
+            "AI"
+        ],
+        "url": "https://privatebyte.com",
+        "keywords": [
+            "vps",
+            "kvm",
+            "llm api",
+            "scraping api",
+            "proxies",
+            "unmetered"
+        ]
+    },
+    {
         "name": "Product Hunt",
         "description": "Product Hunt is a curation of the best new products, every day. Discover the latest mobile apps, websites, and technology products that everyone",
         "categories": [
@@ -13819,6 +14119,24 @@
             "ios api protection",
             "secure ai integration",
             "api key management"
+        ]
+    },
+    {
+        "name": "proxy.monster",
+        "description": "Residential, ISP, datacenter and IPv6 proxies for scraping and testing, with a REST API and an MCP server to buy and manage them from code or AI agents.",
+        "categories": [
+            "Scraping",
+            "Tooling",
+            "Testing"
+        ],
+        "url": "https://proxy.monster/",
+        "keywords": [
+            "proxy",
+            "residential proxies",
+            "socks5",
+            "web scraping",
+            "api",
+            "mcp"
         ]
     },
     {
@@ -14643,6 +14961,23 @@
             "Personal Website"
         ],
         "url": "https://renerehme.dev/"
+    },
+    {
+        "name": "RepoDrop",
+        "description": "Trending GitHub repos explained in plain words, with tested setup guides, tech news, learning paths and a blog for developers.",
+        "categories": [
+            "Open Source",
+            "Learn",
+            "Blog"
+        ],
+        "url": "https://repodrop.app",
+        "keywords": [
+            "github trending",
+            "open source",
+            "setup guides",
+            "tech news",
+            "learning paths"
+        ]
     },
     {
         "name": "Repohistory",
@@ -15904,6 +16239,24 @@
         ]
     },
     {
+        "name": "Shopify XRechnung & ScriptTag Guard",
+        "description": "MIT-licensed Shopify Embedded App (zero storefront JS injection) generating German XRechnung 3.0 EN 16931 UBL XML and auditing March-2027 deprecated ScriptTags.",
+        "categories": [
+            "Legal",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/shopify-xrechnung-scripttag-app",
+        "keywords": [
+            "shopify",
+            "xrechnung",
+            "en-16931",
+            "scripttag",
+            "e-invoicing",
+            "gdpr"
+        ]
+    },
+    {
         "name": "ShopTalkShow",
         "description": "A weekly podcast about just building websites from Dave Rupert and Chris Coyier.",
         "categories": [
@@ -16999,6 +17352,24 @@
             "Database"
         ],
         "url": "https://supabase.io/"
+    },
+    {
+        "name": "Supabase Postgres RLS Linter MCP",
+        "description": "Open-source MIT MCP server linting PostgreSQL & Supabase SQL migrations for missing RLS and policy leaks offline.",
+        "categories": [
+            "Database",
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp",
+        "keywords": [
+            "supabase",
+            "postgresql",
+            "rls",
+            "sql linter",
+            "mcp",
+            "database security"
+        ]
     },
     {
         "name": "Supabase UI",

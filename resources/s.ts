@@ -475,6 +475,14 @@ export const resources: Resource[] = [
         keywords: ['static hosting', 'react', 'vite', 'github', 'cli', 'deployment', 'https'],
     },
     {
+        name: 'Shopify XRechnung & ScriptTag Guard',
+        description:
+            'MIT-licensed Shopify Embedded App (zero storefront JS injection) generating German XRechnung 3.0 EN 16931 UBL XML and auditing March-2027 deprecated ScriptTags.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/shopify-xrechnung-scripttag-app',
+        keywords: ['shopify', 'xrechnung', 'en-16931', 'scripttag', 'e-invoicing', 'gdpr'],
+    },
+    {
         name: 'ShopTalkShow',
         description: 'A weekly podcast about just building websites from Dave Rupert and Chris Coyier.',
         categories: ['Podcast', 'Programming'],
@@ -1207,6 +1215,14 @@ export const resources: Resource[] = [
             'Create a backend in less than 2 minutes. Start your project with a Postgres Database, Authentication, instant APIs, and realtime subscriptions.',
         categories: ['Serverless', 'Database'],
         url: 'https://supabase.io/',
+    },
+    {
+        name: 'Supabase Postgres RLS Linter MCP',
+        description:
+            'Open-source MIT MCP server linting PostgreSQL & Supabase SQL migrations for missing RLS and policy leaks offline.',
+        categories: ['Database', 'Security', 'Tooling'],
+        url: 'https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp',
+        keywords: ['supabase', 'postgresql', 'rls', 'sql linter', 'mcp', 'database security'],
     },
     {
         name: 'Supabase UI',

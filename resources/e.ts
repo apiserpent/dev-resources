@@ -2,6 +2,14 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
+        name: 'EAA WCAG Source Linter',
+        description:
+            'Open-source MIT linter catching EU EAA & WCAG 2.2 defects in HTML, JSX, TSX, Vue, Svelte, and CSS locally.',
+        categories: ['Accessibility', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eaa-wcag-source-linter',
+        keywords: ['accessibility', 'wcag', 'eaa', 'linter', 'vscode', 'open source'],
+    },
+    {
         name: 'Eagle App',
         description:
             'Unify your creative inspiration in one place. Store anything – inspiring images, design mockups, illustrations, screenshots and more.',
@@ -37,6 +45,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Writing'],
         url: 'https://easy-peasy.ai/',
         keywords: ['ai', 'chat', 'image generator', 'gpt', 'audio transcription', 'templates'],
+    },
+    {
+        name: 'Easykerb',
+        description:
+            'Website accessibility checks in a real browser, with each problem marked on a screenshot, a fix, and a ready prompt for coding agents.',
+        categories: ['Accessibility', 'Testing'],
+        url: 'https://easykerb.com',
+        keywords: ['accessibility', 'a11y', 'wcag', 'axe-core', 'web testing'],
     },
     {
         name: 'Easypanel',
@@ -113,6 +129,14 @@ export const resources: Resource[] = [
             'Our dev builds are the best representation of our improvements in the past week. They have been tested by the Microsoft Edge team, and are generally more stable than Canary.',
         categories: ['Browser'],
         url: 'https://www.microsoftedgeinsider.com/en-us/welcome?channel=dev',
+    },
+    {
+        name: 'Edge Storefront WCAG Auditor',
+        description:
+            'Open-source MIT Edge MV3 add-on auditing live storefront DOM WCAG 2.2 issues and orphan ScriptTag bloat.',
+        categories: ['Accessibility', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor',
+        keywords: ['accessibility', 'wcag', 'edge extension', 'shopify', 'audit', 'open source'],
     },
     {
         name: 'Eggradients',
@@ -214,6 +238,22 @@ export const resources: Resource[] = [
             'ecb',
             'ai agents',
         ],
+    },
+    {
+        name: 'EU DORA RoI Validator MCP',
+        description:
+            'Open-source MIT MCP server validating EU DORA RoI xBRL-CSV reporting packages against EBA rejection codes 103-809.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp',
+        keywords: ['dora', 'eba', 'xbrl-csv', 'compliance', 'mcp', 'open source'],
+    },
+    {
+        name: 'EU Trade Preflight API',
+        description:
+            'Open-source MIT validator for German XRechnung EN 16931 XML, EUDR GeoJSON polygons, and EU Battery DPP GS1 links.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-trade-preflight-api',
+        keywords: ['xrechnung', 'en16931', 'eudr', 'battery passport', 'openapi', 'mcp'],
     },
     {
         name: 'EveryInfra',
