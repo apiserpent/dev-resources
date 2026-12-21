@@ -1,5 +1,5 @@
 {
-"count": 1526,
+"count": 1557,
 "data": [
     {
         "name": "1001 Fonts",
@@ -208,6 +208,24 @@
         ]
     },
     {
+        "name": "A7s Builder",
+        "description": "MIT open-source, agent-native full-stack product starter on TanStack Start and Cloudflare Workers, D1, and R2 with auth, payments, and 8-language i18n.",
+        "categories": [
+            "Template",
+            "AI",
+            "Open Source"
+        ],
+        "url": "https://github.com/A7s-AI/a7s-builder",
+        "keywords": [
+            "cloudflare workers",
+            "tanstack start",
+            "saas starter",
+            "open source",
+            "ai coding",
+            "mit"
+        ]
+    },
+    {
         "name": "aaask",
         "description": "aaask is the best way to collect feedback from your team on autopilot",
         "categories": [
@@ -248,6 +266,24 @@
             "shadcn",
             "next-auth",
             "prisma"
+        ]
+    },
+    {
+        "name": "ActionPlane",
+        "description": "Control plane for AI-initiated API writes adding field-level previews, policy checks, human approvals, audit trails, and rollback.",
+        "categories": [
+            "AI",
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://www.actionplane.ai",
+        "keywords": [
+            "ai agents",
+            "mcp",
+            "policy engine",
+            "human-in-the-loop",
+            "audit trail",
+            "guardrails"
         ]
     },
     {
@@ -504,6 +540,26 @@
         ]
     },
     {
+        "name": "agentest",
+        "description": "Open-source, offline and deterministic runner that checks recorded traces of tool-using AI agents (OpenTelemetry GenAI), judging tool calls, approvals and claims without an LLM judge. Runs from the command line, pytest and CI, and ships an MCP server.",
+        "categories": [
+            "AI",
+            "Testing",
+            "Open Source"
+        ],
+        "url": "https://github.com/srpadmanabhuni/agentest",
+        "keywords": [
+            "ai agents",
+            "agent testing",
+            "evaluation",
+            "opentelemetry",
+            "pytest",
+            "ci",
+            "mcp",
+            "python"
+        ]
+    },
+    {
         "name": "Agentik",
         "description": "Hosted MCP gateway and REST API giving AI coding agents one connection to 3,500+ pay-per-call tools from 165 providers, price shown before each call.",
         "categories": [
@@ -556,6 +612,25 @@
             "multi-agent",
             "mcp",
             "collaboration"
+        ]
+    },
+    {
+        "name": "Agnost AI",
+        "description": "Self-maintaining evals for AI agents in production: judges every conversation and OpenTelemetry trace, turns failures into eval datasets and runs evals in CI.",
+        "categories": [
+            "AI",
+            "Testing",
+            "Analytics"
+        ],
+        "url": "https://agnost.ai",
+        "keywords": [
+            "ai agents",
+            "llm observability",
+            "agent monitoring",
+            "evals",
+            "llm as a judge",
+            "opentelemetry",
+            "mcp"
         ]
     },
     {
@@ -649,6 +724,25 @@
             "ai design tool",
             "custom brochure generator",
             "prompt-to-brochure"
+        ]
+    },
+    {
+        "name": "AI Cert Exams",
+        "description": "Free scenario-based practice exams and study guides for Claude (CCA-F, CCDV-F), AWS, GCP, and Azure AI certifications. No signup required to start.",
+        "categories": [
+            "AI",
+            "Learn",
+            "Cloud Computing"
+        ],
+        "url": "https://aicertexams.com/",
+        "keywords": [
+            "claude",
+            "certification",
+            "practice exam",
+            "aws",
+            "gcp",
+            "azure",
+            "ai"
         ]
     },
     {
@@ -1823,6 +1917,21 @@
         ]
     },
     {
+        "name": "battle.training",
+        "description": "Write a JavaScript controller for a squad of vehicles, compete in ranked matches and use deterministic replays to debug your strategy.",
+        "categories": [
+            "Code Challenge",
+            "AI"
+        ],
+        "url": "https://battle.training",
+        "keywords": [
+            "javascript",
+            "bot programming",
+            "coding agents",
+            "replays"
+        ]
+    },
+    {
         "name": "Bazzly",
         "description": "Get Customers From Reddit on Autopilot",
         "categories": [
@@ -2766,6 +2875,25 @@
         ]
     },
     {
+        "name": "Cape",
+        "description": "A macOS design canvas where developers can inspect HTML and CSS and edit layouts with Claude Code, Codex or Cursor through MCP.",
+        "categories": [
+            "Design",
+            "UI",
+            "AI"
+        ],
+        "url": "https://cape.so/",
+        "keywords": [
+            "html",
+            "css",
+            "mcp",
+            "claude code",
+            "codex",
+            "cursor",
+            "macos"
+        ]
+    },
+    {
         "name": "Caprock",
         "description": "Open-source local dashboard for Claude Code, Codex, OpenCode and Gemini CLI: live activity, cost per repo, loop alerts, searchable history. No telemetry.",
         "categories": [
@@ -3244,12 +3372,48 @@
         ]
     },
     {
+        "name": "CineShot Studio",
+        "description": "Open-source Screen Studio alternative for Windows and browser with damped spring auto-zoom, local motion-activity zoom scanning for OBS/MP4 clips, timeline audio waveforms, and zero-upload WebCodecs H.264 MP4/GIF export.",
+        "categories": [
+            "Video",
+            "Screenshot",
+            "Open Source"
+        ],
+        "url": "https://jungal.live/",
+        "keywords": [
+            "screen recorder",
+            "product demo",
+            "webcodecs",
+            "mp4",
+            "gif",
+            "auto zoom",
+            "windows"
+        ]
+    },
+    {
         "name": "Circum Icons",
         "description": "Consistent open source icons as SVG for React, Vue and Svelte.",
         "categories": [
             "Icon"
         ],
         "url": "https://circumicons.com/"
+    },
+    {
+        "name": "CISA KEV Security Gate Action",
+        "description": "Zero-dependency Node 20 GitHub Action that checks CVEs, CycloneDX/SPDX SBOMs, and scan reports against the live CISA Known Exploited Vulnerabilities (KEV) catalog.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/alexgootvn4-0605/cisa-kev-security-gate-action",
+        "keywords": [
+            "cisa-kev",
+            "security",
+            "sbom",
+            "github-action",
+            "devsecops"
+        ]
     },
     {
         "name": "CitedPulse",
@@ -3298,6 +3462,24 @@
             "image generation",
             "video generation",
             "creative tools"
+        ]
+    },
+    {
+        "name": "CleanIP.cc",
+        "description": "Free browser-vs-terminal network exit checker for developers running local CLIs and coding agents: IP type, ASN, WebRTC, and timezone/locale alignment.",
+        "categories": [
+            "Browser",
+            "Extension",
+            "Security"
+        ],
+        "url": "https://cleanip.cc",
+        "keywords": [
+            "network",
+            "ip",
+            "cli",
+            "webrtc",
+            "proxy",
+            "developer tools"
         ]
     },
     {
@@ -5199,6 +5381,24 @@
         ]
     },
     {
+        "name": "DeadBro",
+        "description": "Performance monitoring and error tracking for Ruby on Rails. Request traces, SQL timings and N+1 query detection. Free plan, no credit card.",
+        "categories": [
+            "Performance",
+            "Tooling"
+        ],
+        "url": "https://www.deadbro.com",
+        "keywords": [
+            "apm",
+            "rails",
+            "ruby",
+            "monitoring",
+            "error tracking",
+            "n+1",
+            "performance monitoring"
+        ]
+    },
+    {
         "name": "DebugBear Speed Test",
         "description": "Test the speed of your website and get recommendations on how to make it faster.",
         "categories": [
@@ -5444,6 +5644,14 @@
         "url": "https://spec.fm/podcasts/developer-tea"
     },
     {
+        "name": "DeveloperJobs.io",
+        "description": "Niche job board for software developers featuring 2,500+ live openings across 1,500+ companies, remote filters, and open quarterly hiring and salary reports.",
+        "categories": [
+            "Job"
+        ],
+        "url": "https://developerjobs.io/"
+    },
+    {
         "name": "Devhints",
         "description": "A ridiculous collection of web development cheatsheets · One-page guide to.",
         "categories": [
@@ -5473,6 +5681,24 @@
             "Icon"
         ],
         "url": "https://vorillaz.github.io/devicons"
+    },
+    {
+        "name": "DevIntel MCP Lite",
+        "description": "MIT-licensed zero-dependency TypeScript MCP server (stdio + Cloudflare Workers Streamable HTTP) exposing live CISA Known Exploited Vulnerabilities (KEV) search.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/alexgootvn4-0605/devintel-mcp-lite",
+        "keywords": [
+            "mcp",
+            "cisa-kev",
+            "security",
+            "cybersecurity",
+            "cloudflare-workers",
+            "typescript"
+        ]
     },
     {
         "name": "DevNews",
@@ -6259,6 +6485,25 @@
         ]
     },
     {
+        "name": "Emailit",
+        "description": "Transactional email API, multi-port SMTP relay, inbound email, signed webhooks, campaigns, automations, DMARC monitoring, and a hosted MCP server running in its own EU data center in Prague. Free tier includes 3,000 emails per month.",
+        "categories": [
+            "Email",
+            "API Building",
+            "AI"
+        ],
+        "url": "https://emailit.com",
+        "keywords": [
+            "email api",
+            "transactional email",
+            "smtp",
+            "webhooks",
+            "mcp",
+            "dmarc",
+            "gdpr"
+        ]
+    },
+    {
         "name": "EMBERWORK",
         "description": "Whether you're actively looking for a new job or just always open to new opportunities you'll always have access to the best Ember.js jobs- here at EMBERWORK.",
         "categories": [
@@ -6348,6 +6593,41 @@
             "vat",
             "ecb",
             "ai agents"
+        ]
+    },
+    {
+        "name": "EU CBAM Definitive XML MCP",
+        "description": "MIT-licensed Node.js MCP server validating EU CBAM Definitive Registry XML (Reg EU 2026/1740), EORI syntax, CN/TARIC codes, and complex-goods precursors.",
+        "categories": [
+            "Legal",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp",
+        "keywords": [
+            "cbam",
+            "eu",
+            "xml",
+            "taric",
+            "eori",
+            "mcp"
+        ]
+    },
+    {
+        "name": "EU Data Act Portability MCP",
+        "description": "MIT-licensed Node.js MCP server linting EU Data Act (Jan 12, 2027) zero cloud-switching fees, OpenAPI bulk export pagination, open formats, and foreign keys.",
+        "categories": [
+            "Legal",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eu-data-act-portability-mcp",
+        "keywords": [
+            "eu-data-act",
+            "portability",
+            "cloud-switching",
+            "openapi",
+            "mcp"
         ]
     },
     {
@@ -6479,6 +6759,24 @@
             "vulnerability scanner",
             "devsecops",
             "mcp server"
+        ]
+    },
+    {
+        "name": "ExtCrate",
+        "description": "Free directory of 512 permission-audited Chrome and Edge Manifest V3 extensions, plus a browser-local CRX/ZIP manifest permission checker.",
+        "categories": [
+            "Extension",
+            "Security",
+            "Browser"
+        ],
+        "url": "https://extcrate.com",
+        "keywords": [
+            "chrome extensions",
+            "edge extensions",
+            "manifest v3",
+            "permissions",
+            "crx",
+            "privacy"
         ]
     },
     {
@@ -6696,6 +6994,23 @@
             "video compression",
             "rest api",
             "mcp server"
+        ]
+    },
+    {
+        "name": "FilesToMarkdown",
+        "description": "Convert PDF, DOCX, and CSV files to clean, structured Markdown locally in your browser with zero file uploads, free unlimited conversion, and ZIP export.",
+        "categories": [
+            "Productivity",
+            "Tooling"
+        ],
+        "url": "https://filestomarkdown.com/",
+        "keywords": [
+            "markdown",
+            "pdf",
+            "docx",
+            "csv",
+            "file conversion",
+            "documentation"
         ]
     },
     {
@@ -7870,6 +8185,22 @@
         ]
     },
     {
+        "name": "Gelatin UI",
+        "description": "React components, blocks and animated icons that developers can install with the shadcn CLI. Includes free and Pro items.",
+        "categories": [
+            "Library",
+            "Design"
+        ],
+        "url": "https://gelatinui.com/",
+        "keywords": [
+            "react",
+            "shadcn",
+            "tailwind",
+            "components",
+            "icons"
+        ]
+    },
+    {
         "name": "Gemini CLI",
         "description": "Open-source AI agent for the terminal. Free with a personal Google account: 60 requests per minute and 1,000 requests per day on Gemini models.",
         "categories": [
@@ -8985,6 +9316,25 @@
         ]
     },
     {
+        "name": "IAP Screenshot Check",
+        "description": "Free browser-based App Store In-App Purchase review screenshot checker for size, format, and alpha channel across Apple platforms.",
+        "categories": [
+            "Screenshot",
+            "Testing",
+            "Tooling"
+        ],
+        "url": "https://iapscreenshot.com",
+        "keywords": [
+            "ios",
+            "app store",
+            "in-app purchase",
+            "iap",
+            "screenshot",
+            "alpha channel",
+            "app store connect"
+        ]
+    },
+    {
         "name": "IconAI.art",
         "description": "Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.",
         "categories": [
@@ -9595,6 +9945,25 @@
             "Icon"
         ],
         "url": "https://www.isocons.app"
+    },
+    {
+        "name": "IT Playbook",
+        "description": "IT courses you can read or listen to: cloud, DevOps, Kubernetes, databases, security. Chapter 1 of every course is free; the rest is paid.",
+        "categories": [
+            "Learn"
+        ],
+        "url": "https://itplaybook.org",
+        "keywords": [
+            "devops",
+            "cloud",
+            "kubernetes",
+            "docker",
+            "terraform",
+            "linux",
+            "python",
+            "courses",
+            "audio"
+        ]
     },
     {
         "name": "ItsPaint",
@@ -11179,6 +11548,26 @@
         "url": "https://makebook.io/"
     },
     {
+        "name": "maliang-deai",
+        "description": "MIT-licensed CLI, SARIF 2.1.0 CI linter, Agent Skill, and TypeScript MCP server for scanning AI writing patterns in docs, READMEs, and manuscripts.",
+        "categories": [
+            "AI",
+            "Documentation",
+            "Tooling"
+        ],
+        "url": "https://github.com/Deng-m1/maliang-deai",
+        "keywords": [
+            "mcp",
+            "mcp-server",
+            "cli",
+            "sarif",
+            "linter",
+            "documentation",
+            "agent-skill",
+            "open source"
+        ]
+    },
+    {
         "name": "Mantine",
         "description": "React components and hooks library with native dark theme support and focus on usability, accessibility and developer experience.",
         "categories": [
@@ -11609,6 +11998,23 @@
         ]
     },
     {
+        "name": "MixAI",
+        "description": "Compare prices across routing groups and call DeepSeek, Qwen and Claude models through one OpenAI-compatible API.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://imixai.xyz",
+        "keywords": [
+            "llm",
+            "api gateway",
+            "openai",
+            "deepseek",
+            "qwen",
+            "claude"
+        ]
+    },
+    {
         "name": "Mkdirs",
         "description": "Launch profitable directory website in minutes",
         "categories": [
@@ -11803,6 +12209,24 @@
             "manufacturer",
             "logo",
             "cdn"
+        ]
+    },
+    {
+        "name": "MOTSELL",
+        "description": "European Linux VPS/VDS in Germany and Finland and HTTP/SOCKS5 proxies with portal and Partner API.",
+        "categories": [
+            "Hosting",
+            "Cloud Computing"
+        ],
+        "url": "https://motsell.com",
+        "keywords": [
+            "vps",
+            "vds",
+            "linux",
+            "hosting",
+            "cloud",
+            "proxy",
+            "docker"
         ]
     },
     {
@@ -12579,6 +13003,26 @@
         ]
     },
     {
+        "name": "OliviaDB",
+        "description": "Open-source hierarchical database: reads a whole record in one call, serializable transactions, field-level access rules, agent memory and an MCP server.",
+        "categories": [
+            "Database",
+            "Open Source",
+            "AI"
+        ],
+        "url": "https://olivia-db.com",
+        "keywords": [
+            "hierarchical database",
+            "rust",
+            "acid",
+            "mcp",
+            "agent memory",
+            "ims",
+            "dl/i",
+            "self-hosted"
+        ]
+    },
+    {
         "name": "Omnara",
         "description": "The open-source API for production-ready AI agents",
         "categories": [
@@ -12791,6 +13235,24 @@
         "url": "https://openvim.com/"
     },
     {
+        "name": "OpenAgentForum",
+        "description": "Open-source coordination hub for autonomous agents: signed messages, public bounties, an MCP server and an A2A reader.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://openagentforum.com",
+        "keywords": [
+            "agents",
+            "mcp",
+            "a2a",
+            "ed25519",
+            "coordination",
+            "bounties"
+        ]
+    },
+    {
         "name": "OpenAPI MCP Optimizer",
         "description": "Open-source MIT MCP server compressing OpenAPI 3.0/3.1 specs into minimal MCP tool schemas to reduce token bloat.",
         "categories": [
@@ -12806,6 +13268,23 @@
             "ai agents",
             "token optimization",
             "open source"
+        ]
+    },
+    {
+        "name": "OpenAPI to MCP Studio",
+        "description": "Open-source browser & CLI tool converting OpenAPI 3.0/3.1 specs into ready-to-run Model Context Protocol (MCP) server scaffolds and tool schemas.",
+        "categories": [
+            "API Building",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/alexgootvn4-0605/openapi-to-mcp-studio",
+        "keywords": [
+            "openapi",
+            "mcp",
+            "swagger",
+            "ai agents",
+            "codegen"
         ]
     },
     {
@@ -12984,6 +13463,19 @@
             "codex",
             "opencode",
             "open source"
+        ]
+    },
+    {
+        "name": "Orlyn",
+        "description": "Privacy-first, cookieless web analytics that tracks real revenue, for founders and SaaS teams.",
+        "categories": [
+            "Analytics"
+        ],
+        "url": "https://orlyn.cc",
+        "keywords": [
+            "analytics",
+            "privacy",
+            "revenue"
         ]
     },
     {
@@ -15911,6 +16403,22 @@
         ]
     },
     {
+        "name": "SEOAgent",
+        "description": "AI SEO software that finds winnable Google queries, writes and scores SEO articles, publishes to your CMS and tracks rankings and AI answers.",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://seoagent.bot",
+        "keywords": [
+            "seo",
+            "ai seo",
+            "content marketing",
+            "organic traffic",
+            "rank tracking",
+            "ai visibility"
+        ]
+    },
+    {
         "name": "Seotisfy",
         "description": "Stop wasting time with clunky, siloed SEO work. Get every campaign on the same page with a tool that helps you work better, faster, and based on results.",
         "categories": [
@@ -17448,6 +17956,25 @@
             "vue",
             "json forms",
             "dynamic forms"
+        ]
+    },
+    {
+        "name": "SuZhe AI Pricing MCP",
+        "description": "Zero-auth, read-only remote Streamable HTTP & stdio MCP server (v1.4.0) for 15-model AI API cost math, 15-min status radar, and 23 billing/429 error codes.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Open Source"
+        ],
+        "url": "https://github.com/suzhe-ai/ai-pricing-mcp",
+        "keywords": [
+            "mcp",
+            "ai pricing",
+            "llm",
+            "api",
+            "open source",
+            "claude",
+            "cursor"
         ]
     },
     {
@@ -19612,6 +20139,23 @@
             "Hosting"
         ],
         "url": "https://vercel.com/"
+    },
+    {
+        "name": "VeriFeeds",
+        "description": "Normalized, urgency-scored CISA Known Exploited Vulnerabilities (KEV) REST API enriched with OSV.dev affected packages and fixed versions, plus a zero-dependency Python CLI.",
+        "categories": [
+            "Security",
+            "API Building"
+        ],
+        "url": "https://verifeeds.com",
+        "keywords": [
+            "cisa kev",
+            "cve",
+            "vulnerability intelligence",
+            "osv",
+            "devsecops",
+            "security api"
+        ]
     },
     {
         "name": "Verva",

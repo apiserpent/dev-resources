@@ -140,6 +140,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'DeadBro',
+        description:
+            'Performance monitoring and error tracking for Ruby on Rails. Request traces, SQL timings and N+1 query detection. Free plan, no credit card.',
+        categories: ['Performance', 'Tooling'],
+        url: 'https://www.deadbro.com',
+        keywords: ['apm', 'rails', 'ruby', 'monitoring', 'error tracking', 'n+1', 'performance monitoring'],
+    },
+    {
         name: 'DebugBear Speed Test',
         description: 'Test the speed of your website and get recommendations on how to make it faster.',
         categories: ['Performance', 'Tooling'],
@@ -299,6 +307,13 @@ export const resources: Resource[] = [
         url: 'https://spec.fm/podcasts/developer-tea',
     },
     {
+        name: 'DeveloperJobs.io',
+        description:
+            'Niche job board for software developers featuring 2,500+ live openings across 1,500+ companies, remote filters, and open quarterly hiring and salary reports.',
+        categories: ['Job'],
+        url: 'https://developerjobs.io/',
+    },
+    {
         name: 'Devhints',
         description: 'A ridiculous collection of web development cheatsheets · One-page guide to.',
         categories: ['Cheatsheet'],
@@ -317,6 +332,14 @@ export const resources: Resource[] = [
         description: 'An iconic font made for developers.',
         categories: ['Icon'],
         url: 'https://vorillaz.github.io/devicons',
+    },
+    {
+        name: 'DevIntel MCP Lite',
+        description:
+            'MIT-licensed zero-dependency TypeScript MCP server (stdio + Cloudflare Workers Streamable HTTP) exposing live CISA Known Exploited Vulnerabilities (KEV) search.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/alexgootvn4-0605/devintel-mcp-lite',
+        keywords: ['mcp', 'cisa-kev', 'security', 'cybersecurity', 'cloudflare-workers', 'typescript'],
     },
     {
         name: 'DevNews',

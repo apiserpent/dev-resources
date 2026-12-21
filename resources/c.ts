@@ -61,6 +61,14 @@ export const resources: Resource[] = [
         keywords: ['video editor'],
     },
     {
+        name: 'Cape',
+        description:
+            'A macOS design canvas where developers can inspect HTML and CSS and edit layouts with Claude Code, Codex or Cursor through MCP.',
+        categories: ['Design', 'UI', 'AI'],
+        url: 'https://cape.so/',
+        keywords: ['html', 'css', 'mcp', 'claude code', 'codex', 'cursor', 'macos'],
+    },
+    {
         name: 'Caprock',
         description:
             'Open-source local dashboard for Claude Code, Codex, OpenCode and Gemini CLI: live activity, cost per repo, loop alerts, searchable history. No telemetry.',
@@ -360,10 +368,26 @@ export const resources: Resource[] = [
         keywords: ['chrome', 'chromium', 'chrome urls', 'chrome flags', 'net-internals', 'debugging'],
     },
     {
+        name: 'CineShot Studio',
+        description:
+            'Open-source Screen Studio alternative for Windows and browser with damped spring auto-zoom, local motion-activity zoom scanning for OBS/MP4 clips, timeline audio waveforms, and zero-upload WebCodecs H.264 MP4/GIF export.',
+        categories: ['Video', 'Screenshot', 'Open Source'],
+        url: 'https://jungal.live/',
+        keywords: ['screen recorder', 'product demo', 'webcodecs', 'mp4', 'gif', 'auto zoom', 'windows'],
+    },
+    {
         name: 'Circum Icons',
         description: 'Consistent open source icons as SVG for React, Vue and Svelte.',
         categories: ['Icon'],
         url: 'https://circumicons.com/',
+    },
+    {
+        name: 'CISA KEV Security Gate Action',
+        description:
+            'Zero-dependency Node 20 GitHub Action that checks CVEs, CycloneDX/SPDX SBOMs, and scan reports against the live CISA Known Exploited Vulnerabilities (KEV) catalog.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/alexgootvn4-0605/cisa-kev-security-gate-action',
+        keywords: ['cisa-kev', 'security', 'sbom', 'github-action', 'devsecops'],
     },
     {
         name: 'CitedPulse',
@@ -395,6 +419,14 @@ export const resources: Resource[] = [
             'video generation',
             'creative tools',
         ],
+    },
+    {
+        name: 'CleanIP.cc',
+        description:
+            'Free browser-vs-terminal network exit checker for developers running local CLIs and coding agents: IP type, ASN, WebRTC, and timezone/locale alignment.',
+        categories: ['Browser', 'Extension', 'Security'],
+        url: 'https://cleanip.cc',
+        keywords: ['network', 'ip', 'cli', 'webrtc', 'proxy', 'developer tools'],
     },
     {
         name: 'CleanSnap',

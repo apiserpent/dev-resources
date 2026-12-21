@@ -181,6 +181,14 @@ export const resources: Resource[] = [
         keywords: ['email marketing', 'newsletters', 'automation', 'amazon ses'],
     },
     {
+        name: 'Emailit',
+        description:
+            'Transactional email API, multi-port SMTP relay, inbound email, signed webhooks, campaigns, automations, DMARC monitoring, and a hosted MCP server running in its own EU data center in Prague. Free tier includes 3,000 emails per month.',
+        categories: ['Email', 'API Building', 'AI'],
+        url: 'https://emailit.com',
+        keywords: ['email api', 'transactional email', 'smtp', 'webhooks', 'mcp', 'dmarc', 'gdpr'],
+    },
+    {
         name: 'EMBERWORK',
         description:
             "Whether you're actively looking for a new job or just always open to new opportunities you'll always have access to the best Ember.js jobs- here at EMBERWORK.",
@@ -238,6 +246,22 @@ export const resources: Resource[] = [
             'ecb',
             'ai agents',
         ],
+    },
+    {
+        name: 'EU CBAM Definitive XML MCP',
+        description:
+            'MIT-licensed Node.js MCP server validating EU CBAM Definitive Registry XML (Reg EU 2026/1740), EORI syntax, CN/TARIC codes, and complex-goods precursors.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp',
+        keywords: ['cbam', 'eu', 'xml', 'taric', 'eori', 'mcp'],
+    },
+    {
+        name: 'EU Data Act Portability MCP',
+        description:
+            'MIT-licensed Node.js MCP server linting EU Data Act (Jan 12, 2027) zero cloud-switching fees, OpenAPI bulk export pagination, open formats, and foreign keys.',
+        categories: ['Legal', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-data-act-portability-mcp',
+        keywords: ['eu-data-act', 'portability', 'cloud-switching', 'openapi', 'mcp'],
     },
     {
         name: 'EU DORA RoI Validator MCP',
@@ -326,6 +350,14 @@ export const resources: Resource[] = [
         categories: ['Security', 'Tooling', 'AI'],
         url: 'https://cve.novaerp.vn',
         keywords: ['cve', 'cisa kev', 'epss', 'sbom', 'osv', 'vulnerability scanner', 'devsecops', 'mcp server'],
+    },
+    {
+        name: 'ExtCrate',
+        description:
+            'Free directory of 512 permission-audited Chrome and Edge Manifest V3 extensions, plus a browser-local CRX/ZIP manifest permission checker.',
+        categories: ['Extension', 'Security', 'Browser'],
+        url: 'https://extcrate.com',
+        keywords: ['chrome extensions', 'edge extensions', 'manifest v3', 'permissions', 'crx', 'privacy'],
     },
     {
         name: 'ExtendsClass',

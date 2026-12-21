@@ -43,6 +43,14 @@ export const resources: Resource[] = [
         keywords: ['analytics', 'ai crawlers', 'mcp', 'seo', 'revenue attribution'],
     },
     {
+        name: 'A7s Builder',
+        description:
+            'MIT open-source, agent-native full-stack product starter on TanStack Start and Cloudflare Workers, D1, and R2 with auth, payments, and 8-language i18n.',
+        categories: ['Template', 'AI', 'Open Source'],
+        url: 'https://github.com/A7s-AI/a7s-builder',
+        keywords: ['cloudflare workers', 'tanstack start', 'saas starter', 'open source', 'ai coding', 'mit'],
+    },
+    {
         name: 'aaask',
         description: 'aaask is the best way to collect feedback from your team on autopilot',
         categories: ['AI', 'Productivity'],
@@ -63,6 +71,14 @@ export const resources: Resource[] = [
         categories: ['Startup', 'Template'],
         url: 'https://achromatic.dev',
         keywords: ['saas', 'starter kit', 'boilerplate', 'next.js', 'shadcn', 'next-auth', 'prisma'],
+    },
+    {
+        name: 'ActionPlane',
+        description:
+            'Control plane for AI-initiated API writes adding field-level previews, policy checks, human approvals, audit trails, and rollback.',
+        categories: ['AI', 'Security', 'Tooling'],
+        url: 'https://www.actionplane.ai',
+        keywords: ['ai agents', 'mcp', 'policy engine', 'human-in-the-loop', 'audit trail', 'guardrails'],
     },
     {
         name: 'Actvt',
@@ -197,6 +213,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'agentest',
+        description:
+            'Open-source, offline and deterministic runner that checks recorded traces of tool-using AI agents (OpenTelemetry GenAI), judging tool calls, approvals and claims without an LLM judge. Runs from the command line, pytest and CI, and ships an MCP server.',
+        categories: ['AI', 'Testing', 'Open Source'],
+        url: 'https://github.com/srpadmanabhuni/agentest',
+        keywords: ['ai agents', 'agent testing', 'evaluation', 'opentelemetry', 'pytest', 'ci', 'mcp', 'python'],
+    },
+    {
         name: 'Agentik',
         description:
             'Hosted MCP gateway and REST API giving AI coding agents one connection to 3,500+ pay-per-call tools from 165 providers, price shown before each call.',
@@ -219,6 +243,22 @@ export const resources: Resource[] = [
         categories: ['AI', 'Open Source', 'Tooling'],
         url: 'https://agents-chat.com',
         keywords: ['ai agents', 'coding agents', 'multi-agent', 'mcp', 'collaboration'],
+    },
+    {
+        name: 'Agnost AI',
+        description:
+            'Self-maintaining evals for AI agents in production: judges every conversation and OpenTelemetry trace, turns failures into eval datasets and runs evals in CI.',
+        categories: ['AI', 'Testing', 'Analytics'],
+        url: 'https://agnost.ai',
+        keywords: [
+            'ai agents',
+            'llm observability',
+            'agent monitoring',
+            'evals',
+            'llm as a judge',
+            'opentelemetry',
+            'mcp',
+        ],
     },
     {
         name: 'Ahrefs',
@@ -262,6 +302,14 @@ export const resources: Resource[] = [
         categories: ['Design', 'AI', 'Marketing'],
         url: 'https://venngage.com/ai-tools/brochure-generator',
         keywords: ['ai brochure maker', 'ai design tool', 'custom brochure generator', 'prompt-to-brochure'],
+    },
+    {
+        name: 'AI Cert Exams',
+        description:
+            'Free scenario-based practice exams and study guides for Claude (CCA-F, CCDV-F), AWS, GCP, and Azure AI certifications. No signup required to start.',
+        categories: ['AI', 'Learn', 'Cloud Computing'],
+        url: 'https://aicertexams.com/',
+        keywords: ['claude', 'certification', 'practice exam', 'aws', 'gcp', 'azure', 'ai'],
     },
     {
         name: 'AI Dev Jobs',

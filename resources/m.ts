@@ -154,6 +154,14 @@ export const resources: Resource[] = [
         url: 'https://makebook.io/',
     },
     {
+        name: 'maliang-deai',
+        description:
+            'MIT-licensed CLI, SARIF 2.1.0 CI linter, Agent Skill, and TypeScript MCP server for scanning AI writing patterns in docs, READMEs, and manuscripts.',
+        categories: ['AI', 'Documentation', 'Tooling'],
+        url: 'https://github.com/Deng-m1/maliang-deai',
+        keywords: ['mcp', 'mcp-server', 'cli', 'sarif', 'linter', 'documentation', 'agent-skill', 'open source'],
+    },
+    {
         name: 'Mantine',
         description:
             'React components and hooks library with native dark theme support and focus on usability, accessibility and developer experience.',
@@ -427,6 +435,14 @@ export const resources: Resource[] = [
         keywords: ['design tool', 'visual feedback', 'web development tools', 'website collaboration tools'],
     },
     {
+        name: 'MixAI',
+        description:
+            'Compare prices across routing groups and call DeepSeek, Qwen and Claude models through one OpenAI-compatible API.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://imixai.xyz',
+        keywords: ['llm', 'api gateway', 'openai', 'deepseek', 'qwen', 'claude'],
+    },
+    {
         name: 'Mkdirs',
         description: 'Launch profitable directory website in minutes',
         categories: ['Tooling', 'Code Generator', 'Productivity'],
@@ -565,6 +581,14 @@ export const resources: Resource[] = [
         categories: ['CDN', 'Logo', 'Image'],
         url: 'https://motomarks.io',
         keywords: ['automotive', 'car', 'manufacturer', 'logo', 'cdn'],
+    },
+    {
+        name: 'MOTSELL',
+        description:
+            'European Linux VPS/VDS in Germany and Finland and HTTP/SOCKS5 proxies with portal and Partner API.',
+        categories: ['Hosting', 'Cloud Computing'],
+        url: 'https://motsell.com',
+        keywords: ['vps', 'vds', 'linux', 'hosting', 'cloud', 'proxy', 'docker'],
     },
     {
         name: 'MoveKit',

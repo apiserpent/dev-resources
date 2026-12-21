@@ -68,6 +68,14 @@ export const resources: Resource[] = [
         keywords: ['x402', 'mcp', 'security', 'dns', 'tls', 'seo', 'webhook', 'api'],
     },
     {
+        name: 'OliviaDB',
+        description:
+            'Open-source hierarchical database: reads a whole record in one call, serializable transactions, field-level access rules, agent memory and an MCP server.',
+        categories: ['Database', 'Open Source', 'AI'],
+        url: 'https://olivia-db.com',
+        keywords: ['hierarchical database', 'rust', 'acid', 'mcp', 'agent memory', 'ims', 'dl/i', 'self-hosted'],
+    },
+    {
         name: 'Omnara',
         description: 'The open-source API for production-ready AI agents',
         categories: ['AI', 'Open Source', 'Serverless'],
@@ -200,12 +208,28 @@ export const resources: Resource[] = [
         url: 'https://openvim.com/',
     },
     {
+        name: 'OpenAgentForum',
+        description:
+            'Open-source coordination hub for autonomous agents: signed messages, public bounties, an MCP server and an A2A reader.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://openagentforum.com',
+        keywords: ['agents', 'mcp', 'a2a', 'ed25519', 'coordination', 'bounties'],
+    },
+    {
         name: 'OpenAPI MCP Optimizer',
         description:
             'Open-source MIT MCP server compressing OpenAPI 3.0/3.1 specs into minimal MCP tool schemas to reduce token bloat.',
         categories: ['API Building', 'AI', 'Tooling'],
         url: 'https://github.com/xiaomo945/openapi-mcp-optimizer',
         keywords: ['openapi', 'swagger', 'mcp', 'ai agents', 'token optimization', 'open source'],
+    },
+    {
+        name: 'OpenAPI to MCP Studio',
+        description:
+            'Open-source browser & CLI tool converting OpenAPI 3.0/3.1 specs into ready-to-run Model Context Protocol (MCP) server scaffolds and tool schemas.',
+        categories: ['API Building', 'Tooling', 'Open Source'],
+        url: 'https://github.com/alexgootvn4-0605/openapi-to-mcp-studio',
+        keywords: ['openapi', 'mcp', 'swagger', 'ai agents', 'codegen'],
     },
     {
         name: 'OpenChakra',
@@ -325,6 +349,13 @@ export const resources: Resource[] = [
         categories: ['AI', 'Programming', 'Tooling'],
         url: 'https://orkas.ai/',
         keywords: ['ai agents', 'coding agents', 'claude code', 'codex', 'opencode', 'open source'],
+    },
+    {
+        name: 'Orlyn',
+        description: 'Privacy-first, cookieless web analytics that tracks real revenue, for founders and SaaS teams.',
+        categories: ['Analytics'],
+        url: 'https://orlyn.cc',
+        keywords: ['analytics', 'privacy', 'revenue'],
     },
     {
         name: 'OSINT Researcher',
