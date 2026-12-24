@@ -1,5 +1,5 @@
 {
-"count": 1557,
+"count": 1591,
 "data": [
     {
         "name": "1001 Fonts",
@@ -284,6 +284,24 @@
             "human-in-the-loop",
             "audit trail",
             "guardrails"
+        ]
+    },
+    {
+        "name": "Actions CI/CD Security & Cost MCP",
+        "description": "MIT-licensed Node.js MCP server auditing GitHub Actions workflows for pull_request_target injection, unpinned SHAs, and runner cost leaks.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/actions-cicd-security-cost-mcp",
+        "keywords": [
+            "github-actions",
+            "cicd",
+            "security",
+            "mcp",
+            "devsecops",
+            "finops"
         ]
     },
     {
@@ -858,6 +876,24 @@
             "ai one pager generator",
             "create one pager",
             "one pager template"
+        ]
+    },
+    {
+        "name": "AI Slopsquat & OSV License Guard MCP",
+        "description": "MIT-licensed local stdio & hosted Streamable-HTTP MCP server blocking AI-hallucinated npm/PyPI packages, OSV.dev CVEs, and GPL/AGPL conflicts in CI/CD.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp",
+        "keywords": [
+            "slopsquatting",
+            "osv",
+            "cve",
+            "license",
+            "mcp",
+            "security"
         ]
     },
     {
@@ -1499,6 +1535,26 @@
         ]
     },
     {
+        "name": "ArabyHost",
+        "description": "Web hosting and domains for Egypt and the Arab world: cPanel on LiteSpeed, SSH, Node.js and Python plans, a domain API and an MCP server for your AI assistant.",
+        "categories": [
+            "Hosting",
+            "Domain"
+        ],
+        "url": "https://arabyhost.com/en/",
+        "keywords": [
+            "web hosting",
+            "domains",
+            "cpanel",
+            "litespeed",
+            "nodejs",
+            "python",
+            "mcp",
+            "arabic",
+            "egypt"
+        ]
+    },
+    {
         "name": "Archcore",
         "description": "Git-native context engineering and spec-driven development for AI coding agents.",
         "categories": [
@@ -2103,6 +2159,23 @@
         ]
     },
     {
+        "name": "BestMCPServers",
+        "description": "Open directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, VS Code, and other AI clients.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://bestmcpservers.ai",
+        "keywords": [
+            "mcp",
+            "model context protocol",
+            "ai agents",
+            "claude",
+            "cursor"
+        ]
+    },
+    {
         "name": "BestWebsiteTemplate.com",
         "description": "Free library of 1,000+ hand-reviewed Webflow, Framer and Shopify website templates, each scored for design and build quality.",
         "categories": [
@@ -2259,6 +2332,23 @@
             "blockchain",
             "cryptocurrency",
             "decentralized finance (defi)"
+        ]
+    },
+    {
+        "name": "Bklit UI",
+        "description": "Open-source (MIT) animated chart components for React, installed as source with the shadcn CLI.",
+        "categories": [
+            "UI",
+            "Library",
+            "Open Source"
+        ],
+        "url": "https://bklit.com",
+        "keywords": [
+            "react",
+            "charts",
+            "data visualization",
+            "shadcn",
+            "tailwind"
         ]
     },
     {
@@ -3914,6 +4004,24 @@
         ]
     },
     {
+        "name": "CodeNomad",
+        "description": "Open-source Rust desktop, web, and mobile workspace for OpenCode with parallel agent sessions, Git worktrees, built-in web previews, and missions.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://github.com/NeuralNomadsAI/CodeNomad",
+        "keywords": [
+            "opencode",
+            "coding agent",
+            "rust",
+            "desktop",
+            "git worktrees",
+            "multi-agent"
+        ]
+    },
+    {
         "name": "CodePen",
         "description": "An online code editor, learning environment, and community for front-end web development using HTML, CSS and JavaScript code snippets, projects, and web applications.",
         "categories": [
@@ -4811,6 +4919,26 @@
         ]
     },
     {
+        "name": "Crawler",
+        "description": "Code recon for AI coding agents: folder maps, methods with every call site and exact line ranges in one call. Native C++ MCP server and CLI for macOS.",
+        "categories": [
+            "AI",
+            "Tooling",
+            "Terminal"
+        ],
+        "url": "https://gitlab.com/YKupriyanov/Crawler",
+        "keywords": [
+            "mcp",
+            "mcp server",
+            "cli",
+            "ast",
+            "code search",
+            "claude code",
+            "ai agents",
+            "open source"
+        ]
+    },
+    {
         "name": "CrawlRaven",
         "description": "Professional SEO audits with 200+ checks and prioritized fixes",
         "categories": [
@@ -5034,6 +5162,26 @@
             "artificial intelligence",
             "code review",
             "ai code reviewer"
+        ]
+    },
+    {
+        "name": "Cublet",
+        "description": "Open-source (MIT) macOS disk space analyzer and cleaner built with Rust for Xcode, Docker, and AI tool caches, with a built-in local MCP server for coding agents.",
+        "categories": [
+            "Tooling",
+            "Storage",
+            "Open Source"
+        ],
+        "url": "https://cublet.cc",
+        "keywords": [
+            "macos",
+            "disk cleaner",
+            "storage",
+            "rust",
+            "mcp server",
+            "developer tools",
+            "xcode",
+            "docker"
         ]
     },
     {
@@ -6531,6 +6679,24 @@
         ]
     },
     {
+        "name": "Emuly",
+        "description": "Free, open source Android emulator in the cloud for AI coding agents. It runs in your own GitHub Codespaces, with a CLI, an API and browser access.",
+        "categories": [
+            "Testing",
+            "AI",
+            "Open Source"
+        ],
+        "url": "https://emuly.xyz",
+        "keywords": [
+            "android",
+            "android emulator",
+            "mobile testing",
+            "ai agents",
+            "github codespaces",
+            "cli"
+        ]
+    },
+    {
         "name": "Encore",
         "description": "The end-to-end backend development platform that automatically provisions all your cloud infrastructure, based on your business logic.",
         "categories": [
@@ -6610,6 +6776,24 @@
             "xml",
             "taric",
             "eori",
+            "mcp"
+        ]
+    },
+    {
+        "name": "EU CRA SBOM & ENISA MCP",
+        "description": "MIT-licensed Node.js MCP server linting EU CRA CycloneDX/SPDX SBOMs and computing Article 14 ENISA SRP 24h/72h/14d reporting deadlines.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp",
+        "keywords": [
+            "eu-cra",
+            "sbom",
+            "cyclonedx",
+            "spdx",
+            "enisa",
             "mcp"
         ]
     },
@@ -7236,6 +7420,24 @@
         ]
     },
     {
+        "name": "Fluye por la Web",
+        "description": "Spanish curated directory of free browser utilities, open-source repos, and AI/agent tools for developers and builders.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://fluyeporlaweb.com",
+        "keywords": [
+            "directory",
+            "spanish",
+            "open source",
+            "ai tools",
+            "web utilities",
+            "ai agents"
+        ]
+    },
+    {
         "name": "flypod",
         "description": "Put a website, Markdown doc or HTML file online at an HTTPS link with npx flypod, no signup. A small site is live in about a second; made for AI agents.",
         "categories": [
@@ -7739,6 +7941,28 @@
         ]
     },
     {
+        "name": "FreeAPIList",
+        "description": "Open-source directory of 1,600+ free APIs. See whether you need a key and, when the provider says so, the free limit and commercial-use terms.",
+        "categories": [
+            "API Building",
+            "Open Source",
+            "Programming"
+        ],
+        "url": "https://freeapilist.dev",
+        "keywords": [
+            "api",
+            "free",
+            "public api",
+            "rest",
+            "directory",
+            "rate limit",
+            "no api key",
+            "open data",
+            "json",
+            "mcp"
+        ]
+    },
+    {
         "name": "freeCodeCamp",
         "description": "Learn to code at home. Build projects. Earn certifications. Since 2014, more than 40,000 freeCodeCamp.org graduates have gotten jobs at tech companies including Google, Apple, Amazon, and Microsoft.",
         "categories": [
@@ -7768,6 +7992,24 @@
             "learn",
             "tutorial",
             "programming"
+        ]
+    },
+    {
+        "name": "FreeCompressJPG",
+        "description": "Compress images to an exact file size like 100KB, batch compress and resize, convert PNG, WebP and HEIC to JPG. Runs in the browser, nothing is uploaded.",
+        "categories": [
+            "Image"
+        ],
+        "url": "https://freecompressjpg.com",
+        "keywords": [
+            "image compression",
+            "compress jpg",
+            "target file size",
+            "resize image",
+            "heic to jpg",
+            "webp to jpg",
+            "client-side",
+            "web performance"
         ]
     },
     {
@@ -9498,6 +9740,25 @@
             "Icon"
         ],
         "url": "https://icones.netlify.app/"
+    },
+    {
+        "name": "iKawn Mirror SDK",
+        "description": "Browser, iOS and Android SDKs for adding live virtual try-on to apps and stores. An alternative to Decart and AnyWear.studio.",
+        "categories": [
+            "AI",
+            "Video",
+            "Image"
+        ],
+        "url": "https://platform.ikawn.com",
+        "keywords": [
+            "virtual try-on",
+            "sdk",
+            "javascript",
+            "swift",
+            "kotlin",
+            "react",
+            "ecommerce"
+        ]
     },
     {
         "name": "Illos",
@@ -11969,6 +12230,24 @@
         ]
     },
     {
+        "name": "Mirabase",
+        "description": "Open-source context system for AI agents with versioned files, search, and cited memory compiled into one context pack per task over MCP, REST, and SDKs.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://mirabase.io",
+        "keywords": [
+            "context engineering",
+            "agent memory",
+            "mcp",
+            "rag",
+            "semantic search",
+            "self-hosted"
+        ]
+    },
+    {
         "name": "Mirage Cloud IA",
         "description": "Mirage Cloud is an AI platform with 12 specialised agents that automate accounting, HR, finance and sales for French SMEs.",
         "categories": [
@@ -11995,6 +12274,24 @@
             "visual feedback",
             "web development tools",
             "website collaboration tools"
+        ]
+    },
+    {
+        "name": "MITNC.site",
+        "description": "Free browser-based MITNC-1.0 (MIT + No Claude) license generator for GitHub projects. Copy or download a LICENSE file without signup.",
+        "categories": [
+            "Legal",
+            "Code Generator",
+            "Tooling"
+        ],
+        "url": "https://mitnc.site",
+        "keywords": [
+            "license",
+            "mit",
+            "mitnc",
+            "license generator",
+            "github",
+            "no claude"
         ]
     },
     {
@@ -12230,6 +12527,25 @@
         ]
     },
     {
+        "name": "Mova UI",
+        "description": "Open-source (MIT) library of 220+ interactive React motion components, View Transitions, Liquid Glass controls, an offline CLI, and a coding-agent skill.",
+        "categories": [
+            "UI",
+            "Animation",
+            "Library"
+        ],
+        "url": "https://mova-ui.com",
+        "keywords": [
+            "react",
+            "motion",
+            "animation",
+            "components",
+            "ui library",
+            "view transitions",
+            "tailwind"
+        ]
+    },
+    {
         "name": "MoveKit",
         "description": "588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps, with a keyless sample API, MCP server, and TypeScript SDK.",
         "categories": [
@@ -12307,6 +12623,23 @@
             "dev tools",
             "AI",
             "CLI"
+        ]
+    },
+    {
+        "name": "NanoGPT",
+        "description": "OpenAI-compatible API for hundreds of text, image and video models, paid per request with no subscription; deposits in card, crypto or Nano (XNO).",
+        "categories": [
+            "AI",
+            "API Building"
+        ],
+        "url": "https://nano-gpt.com",
+        "keywords": [
+            "llm",
+            "openai compatible",
+            "pay per request",
+            "image generation",
+            "nano",
+            "xno"
         ]
     },
     {
@@ -12762,6 +13095,25 @@
         ]
     },
     {
+        "name": "NodeHelix",
+        "description": "OpenAI-compatible API for DeepSeek, GLM and Seed chat models, image and video generation, plus cloud servers and an MCP server. Prepaid, pay per use.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Cloud Computing"
+        ],
+        "url": "https://nodehelix.io",
+        "keywords": [
+            "llm",
+            "ai gateway",
+            "openai compatible",
+            "deepseek",
+            "video generation",
+            "mcp",
+            "vps"
+        ]
+    },
+    {
         "name": "Nomad List",
         "description": "Best places to live for a digital nomad",
         "categories": [
@@ -12960,6 +13312,25 @@
             "github action",
             "mcp",
             "devsecops"
+        ]
+    },
+    {
+        "name": "og-meta-checker",
+        "description": "Zero-dependency Node.js CLI to audit Open Graph, Twitter/X, Discord, Slack, and WhatsApp link preview tags against 2026 platform specs in CI or locally.",
+        "categories": [
+            "SEO",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/meet9400-boop/og-meta-checker",
+        "keywords": [
+            "open graph",
+            "seo",
+            "meta tags",
+            "cli",
+            "nodejs",
+            "twitter card",
+            "open source"
         ]
     },
     {
@@ -13250,6 +13621,24 @@
             "ed25519",
             "coordination",
             "bounties"
+        ]
+    },
+    {
+        "name": "OpenAPI MCP Minifier IDE",
+        "description": "Zero-telemetry VS Code and Open VSX extension minifying bloated OpenAPI 3.x and MCP tool manifests inline to cut coding-agent context token overhead.",
+        "categories": [
+            "API Building",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://github.com/xiaomo945/openapi-mcp-minifier-ide",
+        "keywords": [
+            "vscode",
+            "open-vsx",
+            "openapi",
+            "mcp",
+            "token-optimization",
+            "open source"
         ]
     },
     {
@@ -13954,6 +14343,26 @@
         "url": "https://phphub.net/"
     },
     {
+        "name": "PHPRunner",
+        "description": "Build database-driven PHP web apps with forms, search, dashboards, reports and user permissions. Design visually and deploy on your own infrastructure.",
+        "categories": [
+            "Code Generator"
+        ],
+        "url": "https://xlinesoft.com/",
+        "keywords": [
+            "PHP",
+            "low-code",
+            "database",
+            "web application builder",
+            "code generator",
+            "forms",
+            "reports",
+            "dashboards",
+            "user permissions",
+            "self-hosted"
+        ]
+    },
+    {
         "name": "PhpStorm",
         "description": "PhpStorm is a perfect PHP IDE for working with Symfony, Laravel, Drupal, WordPress, Laminas, Magento, Joomla!, CakePHP, Yii, and other frameworks.",
         "categories": [
@@ -13961,22 +14370,6 @@
             "Programming"
         ],
         "url": "https://www.jetbrains.com/phpstorm/"
-    },
-    {
-        "name": "pic2svg",
-        "description": "Hosted raster-to-vector converter that turns PNG/JPG images into editable SVG paths and exports PDF, EPS, AI, and DXF for design and CNC workflows.",
-        "categories": [
-            "Image",
-            "Design",
-            "Logo"
-        ],
-        "url": "https://pic2svg.com",
-        "keywords": [
-            "image to svg",
-            "raster to vector",
-            "png to svg",
-            "DXF export"
-        ]
     },
     {
         "name": "Pic2Vector",
@@ -14614,6 +15007,27 @@
         ]
     },
     {
+        "name": "Proxy Workbench",
+        "description": "Open-source app, CLI and local API that checks HTTP/SOCKS proxies against your own site and serves the working ones on one rotating local port.",
+        "categories": [
+            "Scraping",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/DavidVoitenko/proxy-workbench",
+        "keywords": [
+            "proxy",
+            "proxy checker",
+            "socks5",
+            "rotating proxy",
+            "web scraping",
+            "mcp",
+            "n8n",
+            "clash",
+            "sing-box"
+        ]
+    },
+    {
         "name": "proxy.monster",
         "description": "Residential, ISP, datacenter and IPv6 proxies for scraping and testing, with a REST API and an MCP server to buy and manage them from code or AI agents.",
         "categories": [
@@ -15198,6 +15612,22 @@
             "Design"
         ],
         "url": "https://www.realtimecolors.com"
+    },
+    {
+        "name": "RealUptime",
+        "description": "Uptime monitoring, server monitoring, status pages and error tracking on one plan. Free for 10 monitors.",
+        "categories": [
+            "Tooling"
+        ],
+        "url": "https://realuptime.io",
+        "keywords": [
+            "uptime",
+            "monitoring",
+            "status page",
+            "error tracking",
+            "heartbeat",
+            "mcp"
+        ]
     },
     {
         "name": "Recurse ML",
@@ -16202,6 +16632,25 @@
         ]
     },
     {
+        "name": "screenshot-mockup-specs",
+        "description": "Zero-dependency Node.js CLI and JSON spec registry to validate PNG screenshot dimensions and aspect ratios for Product Hunt, X, LinkedIn, GitHub, and App Store launches.",
+        "categories": [
+            "Screenshot",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/meet9400-boop/screenshot-mockup-specs",
+        "keywords": [
+            "screenshot",
+            "mockup",
+            "png",
+            "cli",
+            "nodejs",
+            "launch assets",
+            "open source"
+        ]
+    },
+    {
         "name": "ScreenSize",
         "description": "Check your screen size, viewport, resolution and device pixel ratio in real time, with device screen specs and Tailwind/Bootstrap breakpoint references.",
         "categories": [
@@ -16242,6 +16691,20 @@
             "Marketing"
         ],
         "url": "https://searchatlas.com"
+    },
+    {
+        "name": "Seele AI",
+        "description": "Generate game code and assets from prompts, test the gameplay in a browser, and publish a web build.",
+        "categories": [
+            "AI",
+            "Code Generator"
+        ],
+        "url": "https://www.seeles.ai/",
+        "keywords": [
+            "game development",
+            "three.js",
+            "game assets"
+        ]
     },
     {
         "name": "seenode",
@@ -17169,6 +17632,24 @@
         ]
     },
     {
+        "name": "Slopsquat CI/CD Guard",
+        "description": "Zero-telemetry VS Code and Open VSX extension blocking AI-hallucinated npm/PyPI packages, OSV CVEs, and GitHub Actions injection risks.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/slopsquat-cicd-guard",
+        "keywords": [
+            "vscode",
+            "open-vsx",
+            "slopsquatting",
+            "osv",
+            "github-actions",
+            "security"
+        ]
+    },
+    {
         "name": "Slow & Steady",
         "description": "Join us as we share what it's like to build and launch a bootstrapped startup while working for yourself full-time. Benedikt is working on Userlist with two other co-founders and Brian is running solo on a product to combat loneliness on remote teams.",
         "categories": [
@@ -17805,6 +18286,24 @@
         ]
     },
     {
+        "name": "Studid",
+        "description": "Verify students and university staff through their own university login (SAML, eduGAIN). Two REST calls, free, no account. Better Auth plugin available.",
+        "categories": [
+            "Authentication"
+        ],
+        "url": "https://studid.io",
+        "keywords": [
+            "student verification",
+            "saml",
+            "sso",
+            "edugain",
+            "university login",
+            "better-auth",
+            "auth",
+            "api"
+        ]
+    },
+    {
         "name": "StyleShout",
         "description": "Browse our collection of premium-like high-quality free website templates. Beautifully handcrafted designs. The best free website templates you can download.",
         "categories": [
@@ -18180,6 +18679,24 @@
             "project management",
             "self-hosted",
             "open source"
+        ]
+    },
+    {
+        "name": "Taskade",
+        "description": "AI app builder and workspace for projects, agents and automations. Taskade Genesis builds a running app from one prompt. REST API and MCP server.",
+        "categories": [
+            "AI",
+            "Website Builder",
+            "Productivity"
+        ],
+        "url": "https://www.taskade.com",
+        "keywords": [
+            "ai app builder",
+            "ai agents",
+            "automation",
+            "project management",
+            "mcp server",
+            "rest api"
         ]
     },
     {
@@ -18787,6 +19304,24 @@
         "url": "https://thridy.com"
     },
     {
+        "name": "Tide",
+        "description": "Free Apple Silicon macOS desktop workspace for running Claude Code, Codex, and local CLI agents in isolated Git worktrees with split terminals, diff review, LAN/Tailscale pairing, and an optional E2E-encrypted mobile approval relay.",
+        "categories": [
+            "AI",
+            "Productivity",
+            "Terminal"
+        ],
+        "url": "https://us.wwccdd.site/",
+        "keywords": [
+            "claude code",
+            "codex",
+            "git worktree",
+            "macos",
+            "terminal",
+            "ai coding"
+        ]
+    },
+    {
         "name": "TinyPNG",
         "description": "Make your website faster and save bandwidth. TinyPNG optimizes your PNG images by 50-80% while preserving full transparency!",
         "categories": [
@@ -18921,25 +19456,6 @@
             "base64",
             "free tools",
             "browser-based",
-            "no signup"
-        ]
-    },
-    {
-        "name": "ToolStack",
-        "description": "32 free browser-based developer tools: JSON formatter and validator, Base64, image compressor, color and unit converters, calculators, QR codes. No sign-up.",
-        "categories": [
-            "Tooling",
-            "Productivity"
-        ],
-        "url": "https://tools.mindutil.com/",
-        "keywords": [
-            "json",
-            "base64",
-            "image compressor",
-            "color converter",
-            "unit converter",
-            "calculator",
-            "qr code",
             "no signup"
         ]
     },
@@ -19351,6 +19867,23 @@
             "social media data",
             "mcp",
             "webhooks"
+        ]
+    },
+    {
+        "name": "Type Palette",
+        "description": "Offline macOS command palette to save and reuse text snippets, templates, checklists and AI prompt text. Personal use is free.",
+        "categories": [
+            "Productivity"
+        ],
+        "url": "https://www.typepalette.com/",
+        "keywords": [
+            "macOS",
+            "snippets",
+            "templates",
+            "productivity",
+            "offline",
+            "command palette",
+            "prompt library"
         ]
     },
     {
@@ -20253,6 +20786,24 @@
         ]
     },
     {
+        "name": "Vibeship Guard",
+        "description": "MIT-licensed local security scanner and VS Code extension checking AI-generated TypeScript, Supabase RLS policies, and hardcoded secrets offline.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/vibeship-guard-mcp",
+        "keywords": [
+            "security",
+            "typescript",
+            "supabase",
+            "rls",
+            "secret-scanning",
+            "open source"
+        ]
+    },
+    {
         "name": "VibeStack",
         "description": "Curated directory of AI, design, and development products and tools.",
         "categories": [
@@ -21000,12 +21551,47 @@
         ]
     },
     {
+        "name": "WireGuard Manager",
+        "description": "Manage WireGuard servers and peers in one place: automatic IP allocation, encrypted key storage, .conf downloads and QR codes. Free for 1 server and 3 peers.",
+        "categories": [
+            "Tooling",
+            "Security",
+            "Cloud Computing"
+        ],
+        "url": "https://wg.vpnsmith.com/",
+        "keywords": [
+            "wireguard",
+            "vpn",
+            "devops",
+            "networking",
+            "peer management",
+            "qr code"
+        ]
+    },
+    {
         "name": "Wix",
         "description": "Create a free website with Wix.com. Choose a stunning template and customize anything with the Wix website builder—no coding skills needed. Create yours today!",
         "categories": [
             "Website Builder"
         ],
         "url": "https://www.wix.com/"
+    },
+    {
+        "name": "WoofAPI",
+        "description": "Unified OpenAI-compatible AI API gateway routing GPT, Claude, Gemini, and DeepSeek behind one key with quota-capped sub-keys and pay-as-you-go billing from $1.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Tooling"
+        ],
+        "url": "https://woofapi.com/",
+        "keywords": [
+            "ai api gateway",
+            "openai compatible api",
+            "llm routing",
+            "quota-capped api keys",
+            "multi-model api"
+        ]
     },
     {
         "name": "WordCraftApp",
@@ -21199,6 +21785,22 @@
         ]
     },
     {
+        "name": "XXF Tools",
+        "description": "Compare JSON responses, format large IDs without rounding, generate TypeScript interfaces and convert Java properties to YAML in the browser.",
+        "categories": [
+            "Tooling",
+            "Code Generator"
+        ],
+        "url": "https://xxf.app/",
+        "keywords": [
+            "json",
+            "diff",
+            "typescript",
+            "yaml",
+            "api debugging"
+        ]
+    },
+    {
         "name": "YAML Preflight",
         "description": "Validate strict YAML, duplicate keys, and common GitHub Actions permission mistakes locally in your browser.",
         "categories": [
@@ -21326,6 +21928,24 @@
             "spf",
             "dkim",
             "status page"
+        ]
+    },
+    {
+        "name": "ZPL Viewer",
+        "description": "Browser-based ZPL (Zebra Programming Language) viewer and renderer: preview thermal labels at 152-600 dpi and export PNG or PDF locally with zero uploads.",
+        "categories": [
+            "Tooling",
+            "Testing"
+        ],
+        "url": "https://zplviewer.app",
+        "keywords": [
+            "zpl",
+            "zebra",
+            "thermal labels",
+            "barcode",
+            "shipping labels",
+            "pdf",
+            "png"
         ]
     },
     {

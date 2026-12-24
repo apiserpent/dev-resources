@@ -232,19 +232,30 @@ export const resources: Resource[] = [
         url: 'https://phphub.net/',
     },
     {
+        name: 'PHPRunner',
+        description:
+            'Build database-driven PHP web apps with forms, search, dashboards, reports and user permissions. Design visually and deploy on your own infrastructure.',
+        categories: ['Code Generator'],
+        url: 'https://xlinesoft.com/',
+        keywords: [
+            'PHP',
+            'low-code',
+            'database',
+            'web application builder',
+            'code generator',
+            'forms',
+            'reports',
+            'dashboards',
+            'user permissions',
+            'self-hosted',
+        ],
+    },
+    {
         name: 'PhpStorm',
         description:
             'PhpStorm is a perfect PHP IDE for working with Symfony, Laravel, Drupal, WordPress, Laminas, Magento, Joomla!, CakePHP, Yii, and other frameworks.',
         categories: ['Editor', 'Programming'],
         url: 'https://www.jetbrains.com/phpstorm/',
-    },
-    {
-        name: 'pic2svg',
-        description:
-            'Hosted raster-to-vector converter that turns PNG/JPG images into editable SVG paths and exports PDF, EPS, AI, and DXF for design and CNC workflows.',
-        categories: ['Image', 'Design', 'Logo'],
-        url: 'https://pic2svg.com',
-        keywords: ['image to svg', 'raster to vector', 'png to svg', 'DXF export'],
     },
     {
         name: 'Pic2Vector',
@@ -607,6 +618,24 @@ export const resources: Resource[] = [
         categories: ['AI', 'Security', 'Authentication'],
         url: 'https://proxed.ai/',
         keywords: ['ai api security', 'ios api protection', 'secure ai integration', 'api key management'],
+    },
+    {
+        name: 'Proxy Workbench',
+        description:
+            'Open-source app, CLI and local API that checks HTTP/SOCKS proxies against your own site and serves the working ones on one rotating local port.',
+        categories: ['Scraping', 'Tooling', 'Open Source'],
+        url: 'https://github.com/DavidVoitenko/proxy-workbench',
+        keywords: [
+            'proxy',
+            'proxy checker',
+            'socks5',
+            'rotating proxy',
+            'web scraping',
+            'mcp',
+            'n8n',
+            'clash',
+            'sing-box',
+        ],
     },
     {
         name: 'proxy.monster',

@@ -176,6 +176,14 @@ export const resources: Resource[] = [
         keywords: ['json', 'formatter', 'validator', 'repair', 'diff', 'converter'],
     },
     {
+        name: 'BestMCPServers',
+        description:
+            'Open directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, VS Code, and other AI clients.',
+        categories: ['AI', 'Tooling', 'Open Source'],
+        url: 'https://bestmcpservers.ai',
+        keywords: ['mcp', 'model context protocol', 'ai agents', 'claude', 'cursor'],
+    },
+    {
         name: 'BestWebsiteTemplate.com',
         description:
             'Free library of 1,000+ hand-reviewed Webflow, Framer and Shopify website templates, each scored for design and build quality.',
@@ -278,6 +286,13 @@ export const resources: Resource[] = [
         categories: ['Web3', 'Startup'],
         url: 'https://www.bitzaro.com/',
         keywords: ['bitcoin', 'blockchain', 'cryptocurrency', 'decentralized finance (defi)'],
+    },
+    {
+        name: 'Bklit UI',
+        description: 'Open-source (MIT) animated chart components for React, installed as source with the shadcn CLI.',
+        categories: ['UI', 'Library', 'Open Source'],
+        url: 'https://bklit.com',
+        keywords: ['react', 'charts', 'data visualization', 'shadcn', 'tailwind'],
     },
     {
         name: 'Black Illustrations',

@@ -57,6 +57,14 @@ export const resources: Resource[] = [
         keywords: ['coding agents', 'agent orchestration', 'project management', 'self-hosted', 'open source'],
     },
     {
+        name: 'Taskade',
+        description:
+            'AI app builder and workspace for projects, agents and automations. Taskade Genesis builds a running app from one prompt. REST API and MCP server.',
+        categories: ['AI', 'Website Builder', 'Productivity'],
+        url: 'https://www.taskade.com',
+        keywords: ['ai app builder', 'ai agents', 'automation', 'project management', 'mcp server', 'rest api'],
+    },
+    {
         name: 'Tatask',
         description:
             'Break down your biggest goals into actionable tasks. Tatask is the zen productivity app from the future.',
@@ -419,6 +427,14 @@ export const resources: Resource[] = [
         url: 'https://thridy.com',
     },
     {
+        name: 'Tide',
+        description:
+            'Free Apple Silicon macOS desktop workspace for running Claude Code, Codex, and local CLI agents in isolated Git worktrees with split terminals, diff review, LAN/Tailscale pairing, and an optional E2E-encrypted mobile approval relay.',
+        categories: ['AI', 'Productivity', 'Terminal'],
+        url: 'https://us.wwccdd.site/',
+        keywords: ['claude code', 'codex', 'git worktree', 'macos', 'terminal', 'ai coding'],
+    },
+    {
         name: 'TinyPNG',
         description:
             'Make your website faster and save bandwidth. TinyPNG optimizes your PNG images by 50-80% while preserving full transparency!',
@@ -500,23 +516,6 @@ export const resources: Resource[] = [
             'base64',
             'free tools',
             'browser-based',
-            'no signup',
-        ],
-    },
-    {
-        name: 'ToolStack',
-        description:
-            '32 free browser-based developer tools: JSON formatter and validator, Base64, image compressor, color and unit converters, calculators, QR codes. No sign-up.',
-        categories: ['Tooling', 'Productivity'],
-        url: 'https://tools.mindutil.com/',
-        keywords: [
-            'json',
-            'base64',
-            'image compressor',
-            'color converter',
-            'unit converter',
-            'calculator',
-            'qr code',
             'no signup',
         ],
     },
@@ -782,6 +781,14 @@ export const resources: Resource[] = [
         categories: ['Social Media', 'Scraping', 'AI'],
         url: 'https://twitterapi.io',
         keywords: ['twitter', 'x', 'twitter api', 'tweets', 'social media data', 'mcp', 'webhooks'],
+    },
+    {
+        name: 'Type Palette',
+        description:
+            'Offline macOS command palette to save and reuse text snippets, templates, checklists and AI prompt text. Personal use is free.',
+        categories: ['Productivity'],
+        url: 'https://www.typepalette.com/',
+        keywords: ['macOS', 'snippets', 'templates', 'productivity', 'offline', 'command palette', 'prompt library'],
     },
     {
         name: 'Type Think AI',

@@ -21,6 +21,14 @@ export const resources: Resource[] = [
         keywords: ['domain name', 'dev tools', 'AI', 'CLI'],
     },
     {
+        name: 'NanoGPT',
+        description:
+            'OpenAI-compatible API for hundreds of text, image and video models, paid per request with no subscription; deposits in card, crypto or Nano (XNO).',
+        categories: ['AI', 'API Building'],
+        url: 'https://nano-gpt.com',
+        keywords: ['llm', 'openai compatible', 'pay per request', 'image generation', 'nano', 'xno'],
+    },
+    {
         name: 'Narrow AI',
         description:
             'Automated Prompt Engineering and Optimization platform that can autonomously write, monitor, and optimize prompts for any model',
@@ -266,6 +274,14 @@ export const resources: Resource[] = [
         categories: ['Cloud Computing', 'Hosting'],
         url: 'https://nocthost.com',
         keywords: ['vps', 'cloud servers', 'gpu', 'hourly billing', 'api', 'terraform'],
+    },
+    {
+        name: 'NodeHelix',
+        description:
+            'OpenAI-compatible API for DeepSeek, GLM and Seed chat models, image and video generation, plus cloud servers and an MCP server. Prepaid, pay per use.',
+        categories: ['AI', 'API Building', 'Cloud Computing'],
+        url: 'https://nodehelix.io',
+        keywords: ['llm', 'ai gateway', 'openai compatible', 'deepseek', 'video generation', 'mcp', 'vps'],
     },
     {
         name: 'Nomad List',

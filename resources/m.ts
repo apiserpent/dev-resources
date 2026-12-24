@@ -419,6 +419,14 @@ export const resources: Resource[] = [
         keywords: ['3d', 'glb', 'mcp', 'cc0', 'threejs', 'gamedev', 'ai'],
     },
     {
+        name: 'Mirabase',
+        description:
+            'Open-source context system for AI agents with versioned files, search, and cited memory compiled into one context pack per task over MCP, REST, and SDKs.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://mirabase.io',
+        keywords: ['context engineering', 'agent memory', 'mcp', 'rag', 'semantic search', 'self-hosted'],
+    },
+    {
         name: 'Mirage Cloud IA',
         description:
             'Mirage Cloud is an AI platform with 12 specialised agents that automate accounting, HR, finance and sales for French SMEs.',
@@ -433,6 +441,14 @@ export const resources: Resource[] = [
         categories: ['Design', 'Startup', 'Productivity'],
         url: 'https://www.miruni.io/',
         keywords: ['design tool', 'visual feedback', 'web development tools', 'website collaboration tools'],
+    },
+    {
+        name: 'MITNC.site',
+        description:
+            'Free browser-based MITNC-1.0 (MIT + No Claude) license generator for GitHub projects. Copy or download a LICENSE file without signup.',
+        categories: ['Legal', 'Code Generator', 'Tooling'],
+        url: 'https://mitnc.site',
+        keywords: ['license', 'mit', 'mitnc', 'license generator', 'github', 'no claude'],
     },
     {
         name: 'MixAI',
@@ -589,6 +605,14 @@ export const resources: Resource[] = [
         categories: ['Hosting', 'Cloud Computing'],
         url: 'https://motsell.com',
         keywords: ['vps', 'vds', 'linux', 'hosting', 'cloud', 'proxy', 'docker'],
+    },
+    {
+        name: 'Mova UI',
+        description:
+            'Open-source (MIT) library of 220+ interactive React motion components, View Transitions, Liquid Glass controls, an offline CLI, and a coding-agent skill.',
+        categories: ['UI', 'Animation', 'Library'],
+        url: 'https://mova-ui.com',
+        keywords: ['react', 'motion', 'animation', 'components', 'ui library', 'view transitions', 'tailwind'],
     },
     {
         name: 'MoveKit',

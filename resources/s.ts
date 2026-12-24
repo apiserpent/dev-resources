@@ -155,6 +155,14 @@ export const resources: Resource[] = [
         keywords: ['screenshot api', 'screenshot automation', 'screenshot service'],
     },
     {
+        name: 'screenshot-mockup-specs',
+        description:
+            'Zero-dependency Node.js CLI and JSON spec registry to validate PNG screenshot dimensions and aspect ratios for Product Hunt, X, LinkedIn, GitHub, and App Store launches.',
+        categories: ['Screenshot', 'Tooling', 'Open Source'],
+        url: 'https://github.com/meet9400-boop/screenshot-mockup-specs',
+        keywords: ['screenshot', 'mockup', 'png', 'cli', 'nodejs', 'launch assets', 'open source'],
+    },
+    {
         name: 'ScreenSize',
         description:
             'Check your screen size, viewport, resolution and device pixel ratio in real time, with device screen specs and Tailwind/Bootstrap breakpoint references.',
@@ -181,6 +189,14 @@ export const resources: Resource[] = [
             'Drive more traffic and revenue with the SearchAtlas SEO Software platform! Get better results from your SEO campaigns with cutting-edge marketing and SEO tools.',
         categories: ['SEO', 'Marketing'],
         url: 'https://searchatlas.com',
+    },
+    {
+        name: 'Seele AI',
+        description:
+            'Generate game code and assets from prompts, test the gameplay in a browser, and publish a web build.',
+        categories: ['AI', 'Code Generator'],
+        url: 'https://www.seeles.ai/',
+        keywords: ['game development', 'three.js', 'game assets'],
     },
     {
         name: 'seenode',
@@ -759,6 +775,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Slopsquat CI/CD Guard',
+        description:
+            'Zero-telemetry VS Code and Open VSX extension blocking AI-hallucinated npm/PyPI packages, OSV CVEs, and GitHub Actions injection risks.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/slopsquat-cicd-guard',
+        keywords: ['vscode', 'open-vsx', 'slopsquatting', 'osv', 'github-actions', 'security'],
+    },
+    {
         name: 'Slow & Steady',
         description:
             "Join us as we share what it's like to build and launch a bootstrapped startup while working for yourself full-time. Benedikt is working on Userlist with two other co-founders and Brian is running solo on a product to combat loneliness on remote teams.",
@@ -1179,6 +1203,14 @@ export const resources: Resource[] = [
             'copywriting',
             'article generator',
         ],
+    },
+    {
+        name: 'Studid',
+        description:
+            'Verify students and university staff through their own university login (SAML, eduGAIN). Two REST calls, free, no account. Better Auth plugin available.',
+        categories: ['Authentication'],
+        url: 'https://studid.io',
+        keywords: ['student verification', 'saml', 'sso', 'edugain', 'university login', 'better-auth', 'auth', 'api'],
     },
     {
         name: 'StyleShout',

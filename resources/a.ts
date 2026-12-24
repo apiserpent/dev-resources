@@ -81,6 +81,14 @@ export const resources: Resource[] = [
         keywords: ['ai agents', 'mcp', 'policy engine', 'human-in-the-loop', 'audit trail', 'guardrails'],
     },
     {
+        name: 'Actions CI/CD Security & Cost MCP',
+        description:
+            'MIT-licensed Node.js MCP server auditing GitHub Actions workflows for pull_request_target injection, unpinned SHAs, and runner cost leaks.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/actions-cicd-security-cost-mcp',
+        keywords: ['github-actions', 'cicd', 'security', 'mcp', 'devsecops', 'finops'],
+    },
+    {
         name: 'Actvt',
         description:
             'macOS menu bar app that monitors your Mac and your AI coding agents, with Claude Code and Codex session history, cost and token analytics, and an embedded MCP server.',
@@ -363,6 +371,14 @@ export const resources: Resource[] = [
         categories: ['Marketing', 'Design', 'AI'],
         url: 'https://venngage.com/ai-tools/one-pager-generator',
         keywords: ['one pager generator', 'ai one pager generator', 'create one pager', 'one pager template'],
+    },
+    {
+        name: 'AI Slopsquat & OSV License Guard MCP',
+        description:
+            'MIT-licensed local stdio & hosted Streamable-HTTP MCP server blocking AI-hallucinated npm/PyPI packages, OSV.dev CVEs, and GPL/AGPL conflicts in CI/CD.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp',
+        keywords: ['slopsquatting', 'osv', 'cve', 'license', 'mcp', 'security'],
     },
     {
         name: 'AI Website Prompt Generator',
@@ -753,6 +769,14 @@ export const resources: Resource[] = [
         categories: ['Cloud Computing', 'Productivity'],
         url: 'https://aptakube.com',
         keywords: ['kubernetes'],
+    },
+    {
+        name: 'ArabyHost',
+        description:
+            'Web hosting and domains for Egypt and the Arab world: cPanel on LiteSpeed, SSH, Node.js and Python plans, a domain API and an MCP server for your AI assistant.',
+        categories: ['Hosting', 'Domain'],
+        url: 'https://arabyhost.com/en/',
+        keywords: ['web hosting', 'domains', 'cpanel', 'litespeed', 'nodejs', 'python', 'mcp', 'arabic', 'egypt'],
     },
     {
         name: 'Archcore',

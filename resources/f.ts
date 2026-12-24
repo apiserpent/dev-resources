@@ -275,6 +275,14 @@ export const resources: Resource[] = [
         keywords: ['image generator', 'image processing', 'productivity tool', 'content creation'],
     },
     {
+        name: 'Fluye por la Web',
+        description:
+            'Spanish curated directory of free browser utilities, open-source repos, and AI/agent tools for developers and builders.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://fluyeporlaweb.com',
+        keywords: ['directory', 'spanish', 'open source', 'ai tools', 'web utilities', 'ai agents'],
+    },
+    {
         name: 'flypod',
         description:
             'Put a website, Markdown doc or HTML file online at an HTTPS link with npx flypod, no signup. A small site is live in about a second; made for AI agents.',
@@ -621,6 +629,25 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'FreeAPIList',
+        description:
+            'Open-source directory of 1,600+ free APIs. See whether you need a key and, when the provider says so, the free limit and commercial-use terms.',
+        categories: ['API Building', 'Open Source', 'Programming'],
+        url: 'https://freeapilist.dev',
+        keywords: [
+            'api',
+            'free',
+            'public api',
+            'rest',
+            'directory',
+            'rate limit',
+            'no api key',
+            'open data',
+            'json',
+            'mcp',
+        ],
+    },
+    {
         name: 'freeCodeCamp',
         description:
             'Learn to code at home. Build projects. Earn certifications. Since 2014, more than 40,000 freeCodeCamp.org graduates have gotten jobs at tech companies including Google, Apple, Amazon, and Microsoft.',
@@ -648,6 +675,23 @@ export const resources: Resource[] = [
             'learn',
             'tutorial',
             'programming',
+        ],
+    },
+    {
+        name: 'FreeCompressJPG',
+        description:
+            'Compress images to an exact file size like 100KB, batch compress and resize, convert PNG, WebP and HEIC to JPG. Runs in the browser, nothing is uploaded.',
+        categories: ['Image'],
+        url: 'https://freecompressjpg.com',
+        keywords: [
+            'image compression',
+            'compress jpg',
+            'target file size',
+            'resize image',
+            'heic to jpg',
+            'webp to jpg',
+            'client-side',
+            'web performance',
         ],
     },
     {

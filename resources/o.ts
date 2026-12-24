@@ -52,6 +52,14 @@ export const resources: Resource[] = [
         keywords: ['cve', 'sbom', 'sarif', 'vulnerability', 'github action', 'mcp', 'devsecops'],
     },
     {
+        name: 'og-meta-checker',
+        description:
+            'Zero-dependency Node.js CLI to audit Open Graph, Twitter/X, Discord, Slack, and WhatsApp link preview tags against 2026 platform specs in CI or locally.',
+        categories: ['SEO', 'Tooling', 'Open Source'],
+        url: 'https://github.com/meet9400-boop/og-meta-checker',
+        keywords: ['open graph', 'seo', 'meta tags', 'cli', 'nodejs', 'twitter card', 'open source'],
+    },
+    {
         name: 'Oh My Android',
         description:
             'Free, open-source macOS control panel for the Android Emulator and phones: dark mode, font scale, RTL, TalkBack, Layout Inspector in dp, plus an MCP server.',
@@ -214,6 +222,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Open Source', 'Tooling'],
         url: 'https://openagentforum.com',
         keywords: ['agents', 'mcp', 'a2a', 'ed25519', 'coordination', 'bounties'],
+    },
+    {
+        name: 'OpenAPI MCP Minifier IDE',
+        description:
+            'Zero-telemetry VS Code and Open VSX extension minifying bloated OpenAPI 3.x and MCP tool manifests inline to cut coding-agent context token overhead.',
+        categories: ['API Building', 'AI', 'Tooling'],
+        url: 'https://github.com/xiaomo945/openapi-mcp-minifier-ide',
+        keywords: ['vscode', 'open-vsx', 'openapi', 'mcp', 'token-optimization', 'open source'],
     },
     {
         name: 'OpenAPI MCP Optimizer',

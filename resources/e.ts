@@ -204,6 +204,14 @@ export const resources: Resource[] = [
         keywords: ['ai api', 'model hosting', 'openai-compatible', 'gpu cloud', 'mcp', 'hosted agents', 'multimodal'],
     },
     {
+        name: 'Emuly',
+        description:
+            'Free, open source Android emulator in the cloud for AI coding agents. It runs in your own GitHub Codespaces, with a CLI, an API and browser access.',
+        categories: ['Testing', 'AI', 'Open Source'],
+        url: 'https://emuly.xyz',
+        keywords: ['android', 'android emulator', 'mobile testing', 'ai agents', 'github codespaces', 'cli'],
+    },
+    {
         name: 'Encore',
         description:
             'The end-to-end backend development platform that automatically provisions all your cloud infrastructure, based on your business logic.',
@@ -254,6 +262,14 @@ export const resources: Resource[] = [
         categories: ['Legal', 'Tooling', 'Open Source'],
         url: 'https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp',
         keywords: ['cbam', 'eu', 'xml', 'taric', 'eori', 'mcp'],
+    },
+    {
+        name: 'EU CRA SBOM & ENISA MCP',
+        description:
+            'MIT-licensed Node.js MCP server linting EU CRA CycloneDX/SPDX SBOMs and computing Article 14 ENISA SRP 24h/72h/14d reporting deadlines.',
+        categories: ['Security', 'Tooling', 'Open Source'],
+        url: 'https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp',
+        keywords: ['eu-cra', 'sbom', 'cyclonedx', 'spdx', 'enisa', 'mcp'],
     },
     {
         name: 'EU Data Act Portability MCP',
