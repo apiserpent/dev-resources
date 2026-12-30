@@ -117,6 +117,14 @@ export const resources: Resource[] = [
         keywords: ['scraping', 'web scraping', 'api', 'mcp', 'ai agents', 'data extraction'],
     },
     {
+        name: 'ScrapeIt',
+        description:
+            'Fetch public pages as HTML or Markdown and extract structured search results with the REST API or Python and Node.js SDKs.',
+        categories: ['Scraping'],
+        url: 'https://www.scrapeit.io',
+        keywords: ['web scraping', 'markdown', 'serp', 'mcp'],
+    },
+    {
         name: 'Scrapfly',
         description:
             'Scrapfly is an enterprise-grade solution providing Web Scraping API that aims to simplify the scraping process by managing everything: real browser rendering, rotating proxies, and fingerprints (TLS, HTTP, browser) to bypass all major anti-bots.',
@@ -874,6 +882,14 @@ export const resources: Resource[] = [
         categories: ['Marketing', 'Analytics', 'AI'],
         url: 'https://www.socialkit.dev/',
         keywords: ['developer tool', 'api', 'youtube api', 'tiktok api'],
+    },
+    {
+        name: 'Socketlist',
+        description:
+            'MCP server directory of servers from the official MCP Registry, each scored on maintenance, security hygiene and adoption.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://socketlist.com/',
+        keywords: ['mcp', 'model context protocol', 'mcp server directory', 'claude', 'cursor'],
     },
     {
         name: 'Soft Skills Engineering',

@@ -1,5 +1,5 @@
 {
-"count": 1646,
+"count": 1657,
 "data": [
     {
         "name": "1001 Fonts",
@@ -249,6 +249,24 @@
             "Color"
         ],
         "url": "https://learnui.design/tools/accessible-color-generator.html"
+    },
+    {
+        "name": "AccessTag",
+        "description": "ADA Title II, ISO 14289-1 (PDF/UA-1), and WCAG 2.2 AA accessibility auditor with a browser-local 0-import Wasm64 playground, REST API, and MCP server.",
+        "categories": [
+            "Accessibility",
+            "Testing",
+            "Tooling"
+        ],
+        "url": "https://accesstag.neuramance.com",
+        "keywords": [
+            "accessibility",
+            "wcag",
+            "pdf-ua",
+            "ada",
+            "a11y",
+            "wasm"
+        ]
     },
     {
         "name": "Achromatic",
@@ -1372,6 +1390,23 @@
             "API Building"
         ],
         "url": "https://cloud.google.com/apigee"
+    },
+    {
+        "name": "ApiRuna",
+        "description": "Unified pay-as-you-go AI model API for developers in Russia, compatible with OpenAI and Anthropic protocols, for Claude Code, Codex and custom apps.",
+        "categories": [
+            "AI",
+            "API Building"
+        ],
+        "url": "https://apiruna.ai/",
+        "keywords": [
+            "llm",
+            "api gateway",
+            "openai",
+            "anthropic",
+            "claude code",
+            "codex"
+        ]
     },
     {
         "name": "APISign",
@@ -7357,6 +7392,24 @@
         "url": "https://usefathom.com/"
     },
     {
+        "name": "Favicon Tools",
+        "description": "Free favicon generator and checker: build ICO, PNG, Apple touch and PWA icon kits, and verify a live site's favicons.",
+        "categories": [
+            "Icon",
+            "Image",
+            "Tooling"
+        ],
+        "url": "https://favicontools.com",
+        "keywords": [
+            "favicon",
+            "favicon generator",
+            "favicon checker",
+            "app icon",
+            "pwa",
+            "mcp"
+        ]
+    },
+    {
         "name": "favicondl",
         "description": "Find and download any website's favicon in its best available size (SVG, PNG, ICO), bulk-download up to 100 sites, or call the free no-key favicon API.",
         "categories": [
@@ -9991,6 +10044,23 @@
         ]
     },
     {
+        "name": "Icon Monks",
+        "description": "Free MIT icon library with over 6,000 icons in five weights, and packages for React, Vue, Flutter, SwiftUI and Jetpack Compose.",
+        "categories": [
+            "Icon",
+            "Design",
+            "Open Source"
+        ],
+        "url": "https://www.iconmonks.co/",
+        "keywords": [
+            "icons",
+            "svg icons",
+            "open source icons",
+            "react icons",
+            "vue icons"
+        ]
+    },
+    {
         "name": "IconAI.art",
         "description": "Create app icons from prompts or reference images. Compare styles, refine details with comments, and export PNGs and platform icon packs.",
         "categories": [
@@ -11372,6 +11442,22 @@
             "GitHub Runner",
             "DevOps",
             "CI/CD"
+        ]
+    },
+    {
+        "name": "LaunchQA Pre-Launch Website Check",
+        "description": "Free, open-source GitHub Action and CLI that checks up to 10 website pages for noindex tags, broken links and browser errors.",
+        "categories": [
+            "Testing",
+            "SEO",
+            "Open Source"
+        ],
+        "url": "https://github.com/davonwil3/launchqa-prelaunch-check",
+        "keywords": [
+            "website testing",
+            "pre-launch",
+            "broken links",
+            "github actions"
         ]
     },
     {
@@ -12904,6 +12990,24 @@
         "url": "https://mockae.com/"
     },
     {
+        "name": "MockupTrace",
+        "description": "Overlay a Figma mockup on a live website to check pixel perfect implementation. Free Chrome, Edge, and Firefox extension, runs locally.",
+        "categories": [
+            "Extension",
+            "Design",
+            "Testing"
+        ],
+        "url": "https://mockuptrace.com",
+        "keywords": [
+            "pixel perfect",
+            "design overlay",
+            "figma",
+            "design to code",
+            "visual qa",
+            "browser extension"
+        ]
+    },
+    {
         "name": "ModelSpeeds",
         "description": "Compare live LLM API pricing, TTFT latency, and output token throughput across 80 models with free calculators and open JSON/CSV snapshots.",
         "categories": [
@@ -14027,6 +14131,26 @@
         ]
     },
     {
+        "name": "OnCallReady",
+        "description": "Learn Linux, Docker, Kubernetes and Terraform by fixing broken servers in a simulated browser terminal. All lessons are free, most labs are paid.",
+        "categories": [
+            "Learn",
+            "Terminal",
+            "Cloud Computing"
+        ],
+        "url": "https://oncallready.dev",
+        "keywords": [
+            "linux",
+            "kubernetes",
+            "docker",
+            "terraform",
+            "devops",
+            "sre",
+            "labs",
+            "incident"
+        ]
+    },
+    {
         "name": "One Page Love",
         "description": "One Page Love is a One Page website design gallery showcasing the best Single Page websites, templates and resources.",
         "categories": [
@@ -14798,6 +14922,23 @@
             "shadcn",
             "component registry",
             "open source"
+        ]
+    },
+    {
+        "name": "PcapDecoder",
+        "description": "Free browser-based PCAP/PCAPNG analyzer that parses captures locally without uploading them. Useful for quick network traffic review, protocol inspection, and incident investigation.",
+        "categories": [
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://pcapdecoder.com/online-pcap-analyzer/",
+        "keywords": [
+            "pcap",
+            "pcapng",
+            "packet capture",
+            "network forensics",
+            "wireshark alternative",
+            "browser tool"
         ]
     },
     {
@@ -16082,6 +16223,22 @@
             "Productivity"
         ],
         "url": "https://www.raycast.com"
+    },
+    {
+        "name": "rdyrct",
+        "description": "Short links and QR codes with branded domains, UTM campaigns, and click analytics by country, referrer, device and time—without storing IP addresses.",
+        "categories": [
+            "Marketing"
+        ],
+        "url": "https://rdyrct.com",
+        "keywords": [
+            "URL shortener",
+            "QR codes",
+            "analytics",
+            "UTM",
+            "campaign tracking",
+            "marketing"
+        ]
     },
     {
         "name": "REA",
@@ -18507,6 +18664,22 @@
             "api",
             "youtube api",
             "tiktok api"
+        ]
+    },
+    {
+        "name": "Socketlist",
+        "description": "MCP server directory of servers from the official MCP Registry, each scored on maintenance, security hygiene and adoption.",
+        "categories": [
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://socketlist.com/",
+        "keywords": [
+            "mcp",
+            "model context protocol",
+            "mcp server directory",
+            "claude",
+            "cursor"
         ]
     },
     {
@@ -21816,6 +21989,22 @@
             "trends",
             "short form content",
             "content creators"
+        ]
+    },
+    {
+        "name": "virtax",
+        "description": "Source-available virtualization platform for your own servers: fast microVMs, orchestration, storage and networking under one API.",
+        "categories": [
+            "Cloud Computing",
+            "Tooling"
+        ],
+        "url": "https://virtax.dev",
+        "keywords": [
+            "virtualization",
+            "microvm",
+            "kvm",
+            "sandbox",
+            "self-hosted"
         ]
     },
     {
