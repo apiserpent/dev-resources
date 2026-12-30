@@ -87,6 +87,22 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'CapRounds',
+        description:
+            'Collect client annotations on staging websites and export revision tasks for Claude Code or Cursor.',
+        categories: ['Freelance', 'Productivity'],
+        url: 'https://caprounds.com/',
+        keywords: ['web development', 'staging', 'client feedback', 'Claude Code', 'Cursor'],
+    },
+    {
+        name: 'Carbium',
+        description:
+            'Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and a quote API, with SDKs for TypeScript, Python, Rust and Go, a CLI and an MCP server.',
+        categories: ['Web3', 'Tooling'],
+        url: 'https://carbium.sh',
+        keywords: ['solana', 'blockchain', 'rpc', 'grpc', 'websocket', 'webhooks', 'sdk', 'cli', 'mcp'],
+    },
+    {
         name: 'Carbon',
         description: 'Carbon is the easiest way to create and share beautiful images of your source code.',
         categories: ['Code Snippet', 'Screenshot'],
@@ -419,6 +435,14 @@ export const resources: Resource[] = [
             'video generation',
             'creative tools',
         ],
+    },
+    {
+        name: 'Claude Certification Practice Exams',
+        description:
+            'Free, unofficial Claude practice exams with explanations for developers working on API integrations, agent workflows and tool use.',
+        categories: ['AI', 'Learn'],
+        url: 'https://szymonpaluch.com/claude-certification-practice-exams',
+        keywords: ['claude', 'certification', 'practice exams', 'ccdv-f', 'ccar-f', 'mcp'],
     },
     {
         name: 'CleanIP.cc',
@@ -1058,6 +1082,13 @@ export const resources: Resource[] = [
         url: 'https://mycolor.space/',
     },
     {
+        name: 'ColorXprez',
+        description:
+            'Free color palette generator, WCAG AA/AAA contrast checker, and browser-based image color extractor with CSS and Tailwind exports.',
+        categories: ['Color', 'Design', 'Accessibility'],
+        url: 'https://colorxprez.com/',
+    },
+    {
         name: 'ColorZilla',
         description: 'Advanced Eyedropper, Color Picker, Gradient Generator and more.',
         categories: ['Color', 'Editor', 'Extension'],
@@ -1440,6 +1471,21 @@ export const resources: Resource[] = [
         categories: ['SEO', 'Marketing', 'Scraping'],
         url: 'https://www.crawlraven.com/',
         keywords: ['marketing', 'seo audit', 'technical seo', 'site crawler'],
+    },
+    {
+        name: 'CrawlRoute',
+        description:
+            'Curated directory of web scraping tools: open-source crawler frameworks, scraping APIs, no-code scrapers and browser automation, organized by use case.',
+        categories: ['Scraping', 'Tooling'],
+        url: 'https://crawlroute.com',
+        keywords: [
+            'web scraping tools',
+            'crawler frameworks',
+            'scraping api',
+            'no-code scraper',
+            'browser automation',
+            'tools directory',
+        ],
     },
     {
         name: 'CreativesFeed',

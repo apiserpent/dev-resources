@@ -2,14 +2,6 @@ import { Resource } from 'types'
 
 export const resources: Resource[] = [
     {
-        name: 'Jaabz',
-        description:
-            'Tech job board with filters for remote, visa sponsorship, and relocation roles for international candidates.',
-        categories: ['Job', 'Remote'],
-        url: 'https://jaabz.com/',
-        keywords: ['remote jobs', 'visa sponsorship', 'relocation', 'tech jobs'],
-    },
-    {
         name: 'Jam',
         description: '890+ handcrafted SVG icons to make your web app awesome.',
         categories: ['Icon'],
@@ -21,6 +13,14 @@ export const resources: Resource[] = [
             'A show all about the JAMstack, a new way to build fast & secure apps or websites. Brought to you by Heavybit.',
         categories: ['Podcast', 'Programming'],
         url: 'https://www.heavybit.com/library/podcasts/jamstack-radio/',
+    },
+    {
+        name: 'Jarbird',
+        description:
+            'OpenRouter-compatible Claude and GPT API router with live relay pricing feed (/api/v1/sightings) and open-source bill-diff CLI.',
+        categories: ['AI', 'API Building'],
+        url: 'https://jarbird.com',
+        keywords: ['ai', 'llm', 'openrouter', 'claude', 'api'],
     },
     {
         name: 'JavaScript for impatient programmers',

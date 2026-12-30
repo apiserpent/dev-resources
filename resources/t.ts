@@ -390,6 +390,14 @@ export const resources: Resource[] = [
         keywords: ['social', 'social media scheduler', 'ai social media', 'marketing automation'],
     },
     {
+        name: 'ThemeForge',
+        description:
+            'Free browser-based color theme converter and generator for VS Code (.vsix), Zed, Ghostty, WezTerm, Alacritty, Kitty, and iTerm2 with WCAG 2.1 AA checks.',
+        categories: ['Color', 'Editor', 'Terminal'],
+        url: 'https://suyuelab.com/themeforge/',
+        keywords: ['vscode theme', 'zed theme', 'ghostty', 'terminal theme', 'color scheme', 'wcag', 'vsix'],
+    },
+    {
         name: 'Themeselection',
         description:
             'Selected high quality, modern design, professional and easy-to-use Free Admin Dashboard Template, HTML Themes and UI Kits to create your applications faster.',
@@ -492,14 +500,6 @@ export const resources: Resource[] = [
         categories: ['Marketing', 'Social Media', 'AI'],
         url: 'https://www.toksta.com',
         keywords: ['b2b influencer marketing', 'influencer discovery', 'influencer analytics', 'creator intelligence'],
-    },
-    {
-        name: 'Tool Kumar',
-        description:
-            'Free JSON viewer, formatter, validator, repair and comparison tools. Tree and table views, local processing and no account required.',
-        categories: ['Tooling', 'Editor'],
-        url: 'https://tools.vikasmaur.com/',
-        keywords: ['json', 'formatter', 'validator', 'repair', 'diff', 'tree view', 'client-side'],
     },
     {
         name: 'ToolKit',
@@ -735,12 +735,28 @@ export const resources: Resource[] = [
         keywords: ['url shortener', 'link', 'link shortener'],
     },
     {
+        name: 'trstctl',
+        description:
+            'Issue short-lived certificates to CI jobs and manage application secrets through a self-hosted API, CLI or Terraform provider.',
+        categories: ['Authentication', 'Security'],
+        url: 'https://trstctl.com/',
+        keywords: ['certificates', 'secrets', 'terraform', 'workload identity'],
+    },
+    {
         name: 'Truelist',
         description:
             'Truelist is a subscription-based email verification platform that provides unlimited email validation for sales and marketing lists.',
         categories: ['Email', 'Marketing', 'Productivity'],
         url: 'https://truelist.io/',
         keywords: ['developer tool', 'email validation', 'sales prospecting', 'email deliverability'],
+    },
+    {
+        name: 'Trust Open Source Alternative',
+        description:
+            'Find open-source replacements for developer tools and compare licenses, self-hosting paywalls, maintenance and data export via the web, JSON or MCP.',
+        categories: ['Open Source', 'Tooling'],
+        url: 'https://trustopensourcealternative.com',
+        keywords: ['alternatives', 'self-hosted', 'open core', 'license', 'mcp', 'api'],
     },
     {
         name: 'TrustCaptcha',

@@ -333,6 +333,13 @@ export const resources: Resource[] = [
         keywords: ['claude', 'claude code', 'anthropic', 'agent sdk', 'mcp', 'ai coding'],
     },
     {
+        name: 'LLM Cost',
+        description:
+            'LLM API price comparison and cost calculator: 115 models from 12 providers, each price linked to the official page. Free, no signup.',
+        categories: ['AI', 'Tooling'],
+        url: 'https://llmcost.tech',
+    },
+    {
         name: 'Lobsters',
         description: 'Lobsters is a computing-focused community centered around link aggregation and discussion.',
         categories: ['Forum'],
@@ -420,6 +427,14 @@ export const resources: Resource[] = [
         description: 'Make a logo and build a brand you love with Looka.',
         categories: ['Logo'],
         url: 'https://looka.com',
+    },
+    {
+        name: 'Lookproof',
+        description:
+            "Checks for a domain's SPF, DKIM, DMARC, DNS, TLS and HTTP headers, as an API, an MCP server and free browser tools. Each problem comes with an explanation.",
+        categories: ['Email', 'Domain', 'Security'],
+        url: 'https://lookproof.dev',
+        keywords: ['spf', 'dkim', 'dmarc', 'dns', 'tls', 'mcp', 'api'],
     },
     {
         name: 'Lorem Picsum',

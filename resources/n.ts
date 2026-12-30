@@ -66,6 +66,14 @@ export const resources: Resource[] = [
         keywords: ['database', 'postgreSQL', 'dbaaS', 'postgres hosting'],
     },
     {
+        name: 'Neckrez',
+        description:
+            'Cloud VPS, GPU and bare metal servers billed hourly and paid with cryptocurrency, with a REST API, CLI and Terraform provider.',
+        categories: ['Cloud Computing', 'Hosting'],
+        url: 'https://neckrez.tech',
+        keywords: ['vps', 'cloud servers', 'hourly billing', 'crypto', 'api'],
+    },
+    {
         name: 'Neenja AI',
         description:
             'Neenja AI is a real-time AI platform that provides assistance during live interviews and assessments.',
@@ -209,6 +217,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Nijia',
+        description:
+            'Nijia is a macOS storage tool that maps disk usage and developer workspaces, then lets you review rebuildable artifacts before moving them to Trash.',
+        categories: ['Storage'],
+        url: 'https://nijia.app',
+        keywords: ['macOS', 'disk analysis', 'developer tools', 'storage cleanup'],
+    },
+    {
         name: 'Nitric',
         description: 'A fun and productive framework for building serverless apps',
         categories: ['API Building'],
@@ -282,6 +298,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'API Building', 'Cloud Computing'],
         url: 'https://nodehelix.io',
         keywords: ['llm', 'ai gateway', 'openai compatible', 'deepseek', 'video generation', 'mcp', 'vps'],
+    },
+    {
+        name: 'Nodox',
+        description:
+            'Sandbox APIs compatible with Stripe, Slack, OpenAI and others that return 429s, 5xx errors and duplicate webhooks on request, to test retries.',
+        categories: ['Testing', 'API Building', 'AI'],
+        url: 'https://www.nodox.ai',
+        keywords: ['mock api', 'sandbox', 'rate limit', 'webhooks', 'ai agents', 'mcp'],
     },
     {
         name: 'Nomad List',

@@ -51,6 +51,25 @@ export const resources: Resource[] = [
         keywords: ['color palette', 'tailwind', 'oklch', 'wcag', 'css', 'contrast'],
     },
     {
+        name: 'RankNexus AI',
+        description:
+            'AI visibility platform helping brands get discovered across Google and AI search engines like ChatGPT, Gemini, Perplexity, and AI Overviews.',
+        categories: ['SEO'],
+        url: 'https://www.ranknexus.ai/',
+        keywords: [
+            'AI',
+            'SEO',
+            'AEO',
+            'GEO',
+            'AI Search',
+            'Search Visibility',
+            'Digital Marketing',
+            'SaaS',
+            'Marketing',
+            'Generative AI',
+        ],
+    },
+    {
         name: 'RankWizard',
         description:
             'RankWizard is a programmatic SEO writer that writes your content for you. All you need is keywords and we will deliver your content in minutes.',
@@ -559,6 +578,14 @@ export const resources: Resource[] = [
         keywords: ['reverse engineering', 'rea', 'learning guide', 'cli', 'coding clients'],
     },
     {
+        name: 'Reverse UI',
+        description:
+            'Animated React components with live previews and full source code in Tailwind CSS or Emotion. 21 are free, and an MCP server adds them from your editor.',
+        categories: ['UI', 'Animation', 'Library'],
+        url: 'https://reverseui.com',
+        keywords: ['react', 'components', 'animated', 'tailwind css', 'motion', 'webgl', 'mcp'],
+    },
+    {
         name: 'Revolte',
         description:
             "Revolte's AI agents run development, testing, deployment, and production operations end to end. Not a coding assistant.",
@@ -630,6 +657,14 @@ export const resources: Resource[] = [
         categories: ['Database', 'Storage', 'Tooling'],
         url: 'https://rowsafe.sh',
         keywords: ['postgresql', 'backup', 'recovery', 'restore testing', 'database'],
+    },
+    {
+        name: 'rstream',
+        description:
+            'rstream routes traffic to services on private networks through outbound tunnels. Publish a service at a public URL or keep it private and connect by name.',
+        categories: ['Cloud Computing', 'Tooling'],
+        url: 'https://rstream.io',
+        keywords: ['tunneling', 'private services', 'Kubernetes', 'remote access', 'MCP'],
     },
     {
         name: 'RubyMine',

@@ -147,6 +147,14 @@ export const resources: Resource[] = [
         keywords: ['video', 'editor', 'mac', 'app', 'screen', 'recorder'],
     },
     {
+        name: 'Screenmint',
+        description:
+            'Create thumbnails for a site directory, record scrolling product demos or generate social previews using a REST API. Includes a Postman collection.',
+        categories: ['Screenshot', 'Video', 'Image'],
+        url: 'https://screenmint.dev/',
+        keywords: ['screenshot api', 'web page', 'thumbnails', 'open graph', 'pdf', 'mp4'],
+    },
+    {
         name: 'Screenshot Scout',
         description:
             'Screenshot Scout is a screenshot API for developers that delivers clean, production-ready screenshots of any URL with a single HTTP request.',
@@ -761,6 +769,14 @@ export const resources: Resource[] = [
         keywords: ['ai seo', 'content automation', 'seo tools', 'ai writing'],
     },
     {
+        name: 'SlateRule',
+        description:
+            'Unified compliance and security verification suite combining free live web scanners, MIT CLIs, and MCP servers for CycloneDX/SPDX SBOMs, DMARC/SPF/DKIM, WCAG 2.2 AA accessibility, PCI DSS 6.4.3 SRI/CSP, security.txt, and breach-cost modeling.',
+        categories: ['Security', 'Testing'],
+        url: 'https://slaterule.com',
+        keywords: ['compliance', 'security', 'devsecops', 'sbom', 'dmarc', 'accessibility', 'pci-dss', 'mcp'],
+    },
+    {
         name: 'SlingSite',
         description:
             'Optimize your images and videos for your website in batch with full privacy. Slingsite will create compressed versions of your images and videos for all device resolutions.',
@@ -1135,6 +1151,14 @@ export const resources: Resource[] = [
         url: 'https://startups.gallery/',
     },
     {
+        name: 'StaticBox',
+        description:
+            'Real Chrome for AI agents and scripts on a US home IP, with REST, Playwright CDP and a remote MCP server. Keeps your logins. 7 days free, then $5 a month',
+        categories: ['AI', 'Browser', 'Testing'],
+        url: 'https://staticbox.co',
+        keywords: ['ai agents', 'mcp', 'playwright', 'cdp', 'browser automation', 'staging', 'claude code'],
+    },
+    {
         name: 'Stormkit',
         description:
             'Stormkit integrates perfectly with your git flow. It builds, deploys and scales your javascript apps seamlessly.',
@@ -1283,6 +1307,14 @@ export const resources: Resource[] = [
         categories: ['Productivity', 'AI', 'Analytics'],
         url: 'https://supercamp.ai/',
         keywords: ['ai workspace', 'ai assistant', 'ai agents', 'workflow automation'],
+    },
+    {
+        name: 'SuperToken',
+        description:
+            'Prepaid AI API marketplace for developers offering 50+ LLMs through OpenAI- and Anthropic-compatible endpoints, including free-tier models and one-time IDR or USDT top-ups.',
+        categories: ['AI', 'API Building', 'Tooling'],
+        url: 'https://supertoken.id',
+        keywords: ['ai api', 'llm', 'openai compatible', 'anthropic compatible', 'free llm', 'indonesia'],
     },
     {
         name: 'Surfer',

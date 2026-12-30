@@ -33,6 +33,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'ValidEmail',
+        description:
+            'Email verification API and list cleaning. Checks if an address can receive mail and flags disposable and role addresses. 10 free credits.',
+        categories: ['Email'],
+        url: 'https://validemail.net',
+        keywords: ['email verification', 'email validation', 'list cleaning', 'disposable email', 'api'],
+    },
+    {
         name: 'Vaneform',
         description:
             'Website traffic estimates, domain intelligence, and bulk traffic REST API (up to 100 domains/call) plus a hosted MCP server with observation dates and confidence labels.',
@@ -110,7 +118,8 @@ export const resources: Resource[] = [
         name: 'Velocity',
         description: 'On-demand feedback for Figma prototypes',
         categories: ['UX', 'Prototyping', 'Testing'],
-        url: 'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
+        url:
+            'https://www.figma.com/community/plugin/1397952939678206595/ai-design-reviews-user-simulations-then-human-feedback-1min',
         keywords: ['feedback', 'figma', 'plugin', 'design review'],
     },
     {
@@ -150,12 +159,28 @@ export const resources: Resource[] = [
         keywords: ['sbom', 'cyclonedx', 'spdx', 'eu cra', 'supply chain security', 'openvex'],
     },
     {
+        name: 'Verpeak',
+        description:
+            'AI search visibility, technical SEO/GEO utilities (42-bot crawler checker, robots.txt, /llms.txt, /pricing.md, JSON-LD validators), MIT starter templates, and a read-only Remote MCP server.',
+        categories: ['SEO', 'AI', 'Tooling'],
+        url: 'https://verpeak.com/',
+        keywords: ['seo', 'geo', 'ai search', 'robots.txt', 'llms.txt', 'json-ld', 'mcp'],
+    },
+    {
         name: 'Verva',
         description:
             'Verva humanizes AI-generated text into natural writing that bypasses AI detectors while preserving its meaning. For writers, marketers, and creators.',
         categories: ['AI'],
         url: 'https://verva.com/',
         keywords: ['AI humanizer', 'humanize AI text', 'AI detector', 'AI writing', 'content creation', 'rewriting'],
+    },
+    {
+        name: 'Veselo AI',
+        description:
+            'Unified OpenAI-compatible AI API gateway (209+ LLM, image, video, audio, and TTS models) with remote OAuth 2.1 MCP server, CLI, multi-language SDKs, and 80+ free online developer tools.',
+        categories: ['AI', 'API Building'],
+        url: 'https://veselo.ai/en',
+        keywords: ['ai api', 'llm gateway', 'openai compatible', 'mcp server', 'developer tools'],
     },
     {
         name: 'Vesta',

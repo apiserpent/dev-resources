@@ -97,6 +97,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'Figma EAA WCAG Guard',
+        description:
+            'Open-source Figma plugin for EU EAA WCAG 2.2 AA contrast auditing, target-size checks, and 135% German/Japanese text overflow preflight.',
+        categories: ['Accessibility', 'Design', 'Open Source'],
+        url: 'https://github.com/xiaomo945/figma-eaa-wcag-guard',
+        keywords: ['figma', 'wcag', 'accessibility', 'eaa', 'contrast', 'a11y'],
+    },
+    {
         name: 'FigmaCrush',
         description:
             'FigmaCrush is a curated collection of Figma resources: UI kits, icons, website templates and all sorts of freebies created and shared by the Figma community.',
@@ -118,6 +126,14 @@ export const resources: Resource[] = [
         categories: ['Productivity', 'Tooling'],
         url: 'https://filestomarkdown.com/',
         keywords: ['markdown', 'pdf', 'docx', 'csv', 'file conversion', 'documentation'],
+    },
+    {
+        name: 'Findadomain',
+        description:
+            'Names for a project whose domain is still free, checked at the registries. JSON feeds, an MCP server and a plugin for coding assistants. No account.',
+        categories: ['Domain'],
+        url: 'https://findadomain.name',
+        keywords: ['domain name', 'domain search', 'mcp server', 'project name'],
     },
     {
         name: 'FinetuneFast',
@@ -195,10 +211,26 @@ export const resources: Resource[] = [
         url: 'https://www.fiverr.com/',
     },
     {
+        name: 'FlashJSON',
+        description:
+            'Free JSON, YAML and CSV tools that run in your browser: formatter, diff, repair, converters and a cron explainer. Your data is not uploaded.',
+        categories: ['Tooling', 'Browser'],
+        url: 'https://flashjson.dev/',
+        keywords: ['json', 'yaml', 'csv', 'json formatter', 'json diff', 'client-side'],
+    },
+    {
         name: 'Flaticon',
         description: 'Download all icons in SVG, PSD, PNG, EPS format or as webfonts.',
         categories: ['Icon'],
         url: 'https://www.flaticon.com',
+    },
+    {
+        name: 'Flatkey',
+        description:
+            'OpenAI-compatible API for DeepSeek, Kimi, Qwen, GLM and Gemini chat models, plus image and video generation and an MCP server. Prepaid, pay per use.',
+        categories: ['AI', 'API Building'],
+        url: 'https://flatkey.ai',
+        keywords: ['llm', 'openai compatible', 'deepseek', 'kimi', 'image generation', 'video generation', 'mcp'],
     },
     {
         name: 'Fleexy',
@@ -289,6 +321,14 @@ export const resources: Resource[] = [
         categories: ['Hosting', 'Terminal', 'AI'],
         url: 'https://flypod.dev',
         keywords: ['static hosting', 'deploy', 'cli', 'npx', 'no signup', 'mcp', 'ai agents', 'share html'],
+    },
+    {
+        name: 'FoldCheck',
+        description:
+            'Free browser-based foldable phone website simulator and layout checker across 13 simulated device profiles (52 cover, unfolded, split, and rotated CSS viewports), with a zero-dependency Node CLI.',
+        categories: ['Testing', 'Tooling', 'UX'],
+        url: 'https://foldcheck.com/',
+        keywords: ['foldable', 'responsive testing', 'viewport simulator', 'css', 'layout checker', 'cli'],
     },
     {
         name: 'Folioroute',
@@ -446,6 +486,26 @@ export const resources: Resource[] = [
             'macintosh',
             'mac fonts',
             'macintosh fonts',
+        ],
+    },
+    {
+        name: 'Fontsona',
+        description:
+            'MCP server and web tools that give AI coding tools your fonts, type scale and language pairings as ready-to-paste CSS.',
+        categories: ['Font', 'AI', 'Tooling'],
+        url: 'https://fontsona.ai',
+        keywords: [
+            'fonts',
+            'typography',
+            'font pairing',
+            'type scale',
+            'web fonts',
+            'css',
+            'tailwind',
+            'cjk fonts',
+            'mcp server',
+            'claude code',
+            'codex',
         ],
     },
     {

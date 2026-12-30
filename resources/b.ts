@@ -45,11 +45,26 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'BanglaTools',
+        description: 'Bengali Unicode and Bijoy text conversion tools for writers, students, and developers.',
+        categories: ['Writing'],
+        url: 'https://banglatools.com',
+        keywords: ['Bengali', 'Unicode', 'Bijoy', 'translation'],
+    },
+    {
         name: 'Barra',
         description: 'Website Toolbar Built to Improve Conversion rate by simplifying UX',
         categories: ['Marketing', 'UX', 'Analytics'],
         url: 'https://www.barra.ai/',
         keywords: ['navigation bar', 'action bar', 'offer bar', 'floating action bar'],
+    },
+    {
+        name: 'Barrion',
+        description:
+            'Agentic pentesting for web apps and APIs. Run it on demand, on a schedule or from your CI/CD pipeline.',
+        categories: ['Security', 'Testing', 'AI'],
+        url: 'https://barrion.io',
+        keywords: ['penetration testing', 'pentest', 'api security', 'web app security', 'security testing'],
     },
     {
         name: 'BatchSet',
@@ -205,6 +220,14 @@ export const resources: Resource[] = [
         categories: ['Programming', 'YouTube Channel'],
         url: 'https://www.youtube.com/channel/UCTD_PLq3KAUwkIIs9fk3pAA',
         keywords: ['programming web development javascript react node.js'],
+    },
+    {
+        name: 'BetterToken',
+        description:
+            'Paid multi-model AI API gateway with one API key for text, image, and video models, offering OpenAI- and Anthropic-compatible endpoints.',
+        categories: ['AI'],
+        url: 'https://bettertoken.ai/en/',
+        keywords: ['ai', 'llm', 'api', 'gateway', 'models'],
     },
     {
         name: 'BigDevSoon',
@@ -451,6 +474,14 @@ export const resources: Resource[] = [
             'Website Templates',
             'Templates',
         ],
+    },
+    {
+        name: 'Bothosting',
+        description:
+            'Managed hosting for Discord, Telegram, WhatsApp, and Slack bots, static sites, Node.js, Python, Docker containers, and managed databases, with GitHub App deploys, PR previews, CLI, Agent MCP, and Bring Your Own Node VPS management. Includes a free Spark tier with no card required.',
+        categories: ['Hosting', 'Cloud Computing', 'Tooling'],
+        url: 'https://bothosting.dev',
+        keywords: ['hosting', 'static sites', 'bots', 'docker', 'nodejs', 'python', 'free tier', 'vps'],
     },
     {
         name: 'Botpool',

@@ -68,6 +68,14 @@ export const resources: Resource[] = [
         keywords: ['cro', 'conversion rate optimization', 'landing pages', 'cro audit'],
     },
     {
+        name: 'Panda Federation',
+        description:
+            'Open-source Python MCP servers, pay-per-event Apify Actors, and free browser tools for official public data: citations, federal grants, NPI, and DNS audits.',
+        categories: ['AI', 'Scraping', 'Tooling'],
+        url: 'https://pandafederation.com/',
+        keywords: ['mcp', 'public data', 'apify', 'citation checker', 'dns security', 'grants', 'ai agents'],
+    },
+    {
         name: 'Panoply',
         description: 'Independent directory of data tools',
         categories: ['Analytics', 'Database', 'Tooling'],
@@ -389,14 +397,6 @@ export const resources: Resource[] = [
         keywords: ['image hosting', 'AI agents', 'screenshot hosting', 'image CDN', 'image transforms'],
     },
     {
-        name: 'PixVibe',
-        description:
-            'Image toolkit for developers and AI agents: compress, convert (HEIC, WebP, AVIF), resize, crop, upscale and remove backgrounds. Free tools run in the browser.',
-        categories: ['Image', 'Performance', 'AI'],
-        url: 'https://pixvibe.ai',
-        keywords: ['image compression', 'image converter', 'webp', 'avif', 'heic', 'background removal', 'AI agents'],
-    },
-    {
         name: 'Planet Cert',
         description:
             'PlanetCert offers professional certification training and exam preparation. Get certified in IT, Project Management, and more with our comprehensive courses.',
@@ -644,6 +644,14 @@ export const resources: Resource[] = [
         categories: ['Scraping', 'Tooling', 'Testing'],
         url: 'https://proxy.monster/',
         keywords: ['proxy', 'residential proxies', 'socks5', 'web scraping', 'api', 'mcp'],
+    },
+    {
+        name: 'ProxyVendors',
+        description:
+            'Compare residential, ISP, datacenter, and mobile proxy providers by session, geo coverage, and pricing, plus a free exit IP check and sourcing notices.',
+        categories: ['Scraping', 'Tooling'],
+        url: 'https://proxyvendors.com',
+        keywords: ['proxy', 'residential proxy', 'isp proxy', 'web scraping', 'ip check', 'proxy comparison'],
     },
     {
         name: 'Pttrns',

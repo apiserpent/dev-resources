@@ -174,6 +174,14 @@ export const resources: Resource[] = [
         keywords: ['claude code', 'codex', 'antigravity', 'grok', 'cursor', 'session monitoring', 'developer tools'],
     },
     {
+        name: 'Agent Parts',
+        description:
+            'Find AI tools by interface, compare MCP client and server requirements, and check setup steps against publisher documentation.',
+        categories: ['AI', 'Tooling', 'Documentation'],
+        url: 'https://agentparts.dev/',
+        keywords: ['mcp', 'coding agents', 'agent tools', 'api discovery', 'client compatibility'],
+    },
+    {
         name: 'Agent Security',
         description: 'Security for AI agents',
         categories: ['Security', 'AI', 'Newsletter'],
@@ -513,6 +521,14 @@ export const resources: Resource[] = [
         keywords: ['ai agents', 'coding agents', 'multi-agent', 'collaboration', 'open source'],
     },
     {
+        name: 'Aman Jain Interview Prep',
+        description:
+            'Free interview preparation hub for ML, AI, and software engineers featuring a 16-part process playbook, an interactive 6-area readiness check, and a study-plan generator with Markdown export.',
+        categories: ['Interview', 'AI', 'Learn'],
+        url: 'https://amanjain.codes/prep/',
+        keywords: ['machine learning', 'ai engineering', 'interview prep', 'study plan', 'readiness check'],
+    },
+    {
         name: 'AmazingPlugins',
         description: 'A house of plugins for WooCommerce. Small, sharp, free tools for real store problems.',
         categories: ['CMS'],
@@ -832,6 +848,14 @@ export const resources: Resource[] = [
         keywords: ['website templates', 'free website templates'],
     },
     {
+        name: 'AuditSeal',
+        description:
+            'Local WCAG 2.2 AA and EU EAA accessibility auditor for Chrome, Edge, Firefox, and WordPress with bundled axe-core, cropped evidence, and contrast fixes.',
+        categories: ['Accessibility', 'Extension', 'Testing'],
+        url: 'https://auditseal.newideas.cc',
+        keywords: ['accessibility', 'wcag', 'eaa', 'a11y', 'axe-core', 'contrast checker', 'wordpress'],
+    },
+    {
         name: 'Authentic Jobs',
         description: 'The leading job board for designers, developers, and creative pros.',
         categories: ['Job'],
@@ -917,6 +941,14 @@ export const resources: Resource[] = [
             'A list of awesome beginners-friendly projects. Contribute to MunGell/awesome-for-beginners development by creating an account on GitHub.',
         categories: ['Hacktoberfest'],
         url: 'https://github.com/mungell/awesome-for-beginners',
+    },
+    {
+        name: 'Awesome UI Motion',
+        description:
+            '100 zero-dependency CSS/HTML UI motion presets with live demos, timing tokens and copy-ready AI porting prompts for buttons, cards, text, loading and charts.',
+        categories: ['Animation', 'UI', 'Open Source'],
+        url: 'https://dxstudio.dev/motion/',
+        keywords: ['css animation', 'ui motion', 'micro-interactions', 'motion design', 'ai prompts', 'mit'],
     },
     {
         name: 'Awesome UI/UX Tools',

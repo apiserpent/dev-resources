@@ -31,11 +31,27 @@ export const resources: Resource[] = [
         url: 'https://thebootstrappedfounder.com/zero-to-sold/',
     },
     {
+        name: 'ZeroLog Pipeline Converter',
+        description:
+            'Convert CI/CD pipelines between 12 platforms, including GitHub Actions, GitLab CI and Jenkins, locally in the browser. MIT-licensed.',
+        categories: ['Tooling', 'Open Source', 'Programming'],
+        url: 'https://pipeline-converter.zerolog.ch',
+        keywords: ['ci/cd', 'github actions', 'gitlab ci', 'jenkins', 'pipeline migration', 'webassembly'],
+    },
+    {
         name: 'Zety',
         description:
             'Use this online resume maker to build your resume fast and easy. Get expert advice as you write. Download in minutes and start getting interviews.',
         categories: ['Resume'],
         url: 'https://zety.com/',
+    },
+    {
+        name: 'Zipline',
+        description:
+            'Linux runners for GitHub Actions, switched on with one runs-on line. $0.001 per vCPU-minute, billed by the millisecond, 12,000 vCPU-minutes free a month.',
+        categories: ['Cloud Computing', 'Testing', 'Tooling'],
+        url: 'https://zipline.fast',
+        keywords: ['github actions', 'ci', 'cd', 'runners', 'linux', 'docker', 'build'],
     },
     {
         name: 'ZoneBI',

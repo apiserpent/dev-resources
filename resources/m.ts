@@ -248,6 +248,14 @@ export const resources: Resource[] = [
         keywords: ['streaming markdown', 'ai chat', 'frontend', 'vue', 'react', 'svelte', 'angular'],
     },
     {
+        name: 'MarkupSprig',
+        description:
+            'XML to JSON and XML to CSV converters that run in the browser. Attributes are kept and repeated elements become arrays or rows.',
+        categories: ['Tooling'],
+        url: 'https://markupsprig.com',
+        keywords: ['xml', 'json', 'csv', 'converter'],
+    },
+    {
         name: 'Mastery Games',
         description:
             'Learn frontend development through play, repetition, and sleep. Each game builds up your skills from the ground up using the educational process of scaffolding. You learn one new concept at a time, and leverage spaced repetition to solidify each concept.',
@@ -329,6 +337,14 @@ export const resources: Resource[] = [
         url: 'https://www.memfree.me/',
     },
     {
+        name: 'Memory Cloud',
+        description:
+            'Shared cloud memory for coding Agents such as Claude Code, Codex and Cursor, so a decision saved in one Agent can be recalled in another.',
+        categories: ['AI', 'Productivity', 'Tooling'],
+        url: 'https://www.memcloud.app',
+        keywords: ['agent memory', 'mcp', 'claude code', 'codex', 'cursor', 'coding agents'],
+    },
+    {
         name: 'Meridian',
         description: 'Be more visible in AI search',
         categories: ['Marketing', 'SEO', 'AI'],
@@ -381,6 +397,14 @@ export const resources: Resource[] = [
             'Get the flexibility you need to use integrated solutions, apps, and innovations in technology with your data—wherever it lives — in the cloud, on-premises, or at the edge.',
         categories: ['Database'],
         url: 'https://www.microsoft.com/en-us/sql-server',
+    },
+    {
+        name: 'MileArc',
+        description:
+            'Free, unauthenticated CORS JSON REST API (/api/), stateless Streamable HTTP MCP server (/mcp/), and MIT WGS-84 geodesic library covering 4,080+ scheduled airports.',
+        categories: ['API Building', 'Open Source', 'AI'],
+        url: 'https://flightmilecalculator.com/',
+        keywords: ['api', 'mcp', 'geodesic', 'wgs84', 'airports', 'distance', 'cors', 'json'],
     },
     {
         name: 'MinifyAssets',
@@ -513,6 +537,14 @@ export const resources: Resource[] = [
         url: 'https://mockae.com/',
     },
     {
+        name: 'ModelSpeeds',
+        description:
+            'Compare live LLM API pricing, TTFT latency, and output token throughput across 80 models with free calculators and open JSON/CSV snapshots.',
+        categories: ['AI', 'Performance', 'Tooling'],
+        url: 'https://modelspeeds.com/',
+        keywords: ['llm', 'api pricing', 'benchmarks', 'ttft', 'latency', 'throughput', 'openrouter'],
+    },
+    {
         name: 'MongoDB',
         description:
             'MongoDB is a source-available cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with optional schemas.',
@@ -633,6 +665,25 @@ export const resources: Resource[] = [
             'react-native',
             'expo',
             'flutter',
+        ],
+    },
+    {
+        name: 'MyAgents',
+        description:
+            'Open-source (Apache-2.0) local-first desktop AI agent workbench for macOS & Windows running Claude Code, Codex, and DeepSeek Harness with script-gated tasks.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://myagents.io',
+        keywords: [
+            'ai agents',
+            'claude code',
+            'codex',
+            'deepseek',
+            'mcp',
+            'tauri',
+            'rust',
+            'desktop workbench',
+            'local-first',
+            'automation',
         ],
     },
     {

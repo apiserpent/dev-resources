@@ -168,6 +168,14 @@ export const resources: Resource[] = [
         url: 'https://unlearn.dev/',
     },
     {
+        name: 'Uno',
+        description:
+            'Run commands in isolated Linux microVMs, keep development environments between sessions and deploy static sites through an API or MCP.',
+        categories: ['Cloud Computing', 'Hosting'],
+        url: 'https://uno.place/',
+        keywords: ['linux', 'microvm', 'sandbox', 'mcp'],
+    },
+    {
         name: 'Unsplash',
         description:
             'Beautiful, free images and photos that you can download and use for any project. Better than any royalty free or stock photos.',
@@ -210,6 +218,14 @@ export const resources: Resource[] = [
         keywords: ['database', 'redis', 'serverless', 'durable storage', 'low latency'],
     },
     {
+        name: 'Upwatchly',
+        description:
+            'Monitor API endpoints, websites and cron jobs, then inspect incidents through MCP or publish updates on a status page.',
+        categories: ['Tooling', 'Performance'],
+        url: 'https://upwatchly.com/',
+        keywords: ['uptime', 'monitoring', 'cron', 'status page', 'mcp'],
+    },
+    {
         name: 'Upwork',
         description:
             'Upwork connects businesses of all sizes to freelancers, independent professionals, and agencies for all their hiring needs. Scale your workforce dynamically as business needs change.',
@@ -228,6 +244,14 @@ export const resources: Resource[] = [
         description: 'A collection of keyboard shortcuts for Mac apps, Windows programs, and a variety of websites.',
         categories: ['Productivity'],
         url: 'https://usethekeyboard.com/',
+    },
+    {
+        name: 'UseAITools LLMs.txt & GEO',
+        description:
+            'WordPress plugin that generates a dynamic /llms.txt file and can add optional AI crawler rules to robots.txt.',
+        categories: ['SEO', 'AI', 'Open Source'],
+        url: 'https://github.com/xiaomo945/useaitools-llms-txt-geo',
+        keywords: ['llms-txt', 'geo', 'ai-search', 'seo', 'open-source'],
     },
     {
         name: 'UseArticle',
