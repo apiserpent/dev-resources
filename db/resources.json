@@ -1,5 +1,5 @@
 {
-"count": 1657,
+"count": 1664,
 "data": [
     {
         "name": "1001 Fonts",
@@ -3286,6 +3286,16 @@
         ]
     },
     {
+        "name": "CE30 Chargeback Evidence Builder",
+        "description": "Open-source MIT toolkit and CLI for assembling Visa Compelling Evidence 3.0 chargeback dispute packages from transaction logs.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "Open Source"
+        ],
+        "url": "https://github.com/xiaomo945/ce30-chargeback-evidence-builder"
+    },
+    {
         "name": "Cert Decoder",
         "description": "Cert Decoder is a free online tool for decoding X.509 SSL/TLS certificates in PEM format directly in your browser.",
         "categories": [
@@ -6355,6 +6365,21 @@
             "Template"
         ],
         "url": "https://divjoy.com/"
+    },
+    {
+        "name": "DNS.Tools",
+        "description": "DNS, WHOIS, SSL and email security lookups for any domain, with a REST API and MCP server.",
+        "categories": [
+            "Domain",
+            "Tooling"
+        ],
+        "url": "https://dns.tools",
+        "keywords": [
+            "dns",
+            "whois",
+            "ssl",
+            "dmarc"
+        ]
     },
     {
         "name": "docs-to-rag",
@@ -15600,6 +15625,24 @@
         "url": "https://www.primefaces.org/"
     },
     {
+        "name": "Primetra",
+        "description": "Check any MCP server, find servers by job, and see how AI agents find and use your product. Free public tools need no key.",
+        "categories": [
+            "Analytics",
+            "AI",
+            "Tooling"
+        ],
+        "url": "https://primetra.ai",
+        "keywords": [
+            "mcp",
+            "agent-analytics",
+            "agent-readiness",
+            "ai-search",
+            "mcp-monitoring",
+            "business-intelligence"
+        ]
+    },
+    {
         "name": "Prisma",
         "description": "Prisma ORM, Prisma Postgres (managed PostgreSQL with a free plan, no credit card, zero cold starts) and Prisma Compute hosting for TypeScript apps.",
         "categories": [
@@ -15999,6 +16042,24 @@
             "mcp",
             "barcode",
             "open source"
+        ]
+    },
+    {
+        "name": "Quasarank",
+        "description": "Quasarank is an SEO platform with native MCP integration, built to grow organic search rankings, click-through rate, and AI visibility.",
+        "categories": [
+            "SEO",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://quasarank.com",
+        "keywords": [
+            "seo",
+            "technical seo",
+            "site audit",
+            "mcp",
+            "open source",
+            "cli"
         ]
     },
     {
@@ -17098,6 +17159,23 @@
         ]
     },
     {
+        "name": "Rootscan",
+        "description": "Free passive security check for public websites covering security headers, exposed files such as .env and .git, and leaked client-side keys, with paid signed-in AI pentests.",
+        "categories": [
+            "Security",
+            "Tooling",
+            "AI"
+        ],
+        "url": "https://rootscan.ai/",
+        "keywords": [
+            "security",
+            "website security",
+            "pentest",
+            "security headers",
+            "mcp"
+        ]
+    },
+    {
         "name": "Rosie",
         "description": "AI Phone Answering Service",
         "categories": [
@@ -17414,6 +17492,20 @@
             "mcp",
             "ai agents",
             "data extraction"
+        ]
+    },
+    {
+        "name": "ScrapeIt",
+        "description": "Fetch public pages as HTML or Markdown and extract structured search results with the REST API or Python and Node.js SDKs.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://www.scrapeit.io",
+        "keywords": [
+            "web scraping",
+            "markdown",
+            "serp",
+            "mcp"
         ]
     },
     {
@@ -19113,6 +19205,22 @@
             "browser automation",
             "staging",
             "claude code"
+        ]
+    },
+    {
+        "name": "StayLocalKit Image Compressor",
+        "description": "Browser-local image compressor and converter powered by jSquash WebAssembly (AVIF, OxiPNG, MozJPEG, WebP) with target file-size presets and zero server uploads.",
+        "categories": [
+            "Image"
+        ],
+        "url": "https://staylocalkit.com/tools/image-compressor",
+        "keywords": [
+            "image compression",
+            "avif",
+            "oxipng",
+            "webp",
+            "mozjpeg",
+            "wasm"
         ]
     },
     {
