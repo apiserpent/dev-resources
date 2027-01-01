@@ -366,6 +366,14 @@ export const resources: Resource[] = [
         keywords: ['crypto payments', 'payment gateway', 'stablecoin', 'usdc', 'usdt', 'webhooks', 'woocommerce'],
     },
     {
+        name: 'Blue Team Jobs',
+        description:
+            'Blue Team Jobs is a job board for defensive cybersecurity roles only: SOC analyst, incident response, detection engineering, DFIR and threat hunting.',
+        categories: ['Job'],
+        url: 'https://blueteamjobs.com',
+        keywords: ['cybersecurity', 'blue-team', 'soc', 'job-board'],
+    },
+    {
         name: 'Blurbackground AI',
         description: 'Blurbackground.AI is a free online tool to edit background swiftly.',
         categories: ['AI', 'Image', 'Design'],
@@ -583,6 +591,14 @@ export const resources: Resource[] = [
         ],
     },
     {
+        name: 'broken-proxy',
+        description:
+            'Local HTTP proxy that fails on purpose (407, 429, 502, hang, drop, slow) to test how your code handles proxy errors. One Python file, MIT.',
+        categories: ['Testing', 'Open Source'],
+        url: 'https://github.com/geckoproxies/broken-proxy',
+        keywords: ['proxy', 'testing', 'http', 'fault-injection', 'python'],
+    },
+    {
         name: 'Browserling',
         description:
             'Try for free now! Cross browser test your website immediately in all web browsers - Internet Explorer, Edge, Chrome, Safari, Firefox, and Opera.',
@@ -639,6 +655,14 @@ export const resources: Resource[] = [
             'build management',
             'binaries',
         ],
+    },
+    {
+        name: 'BulkMail',
+        description:
+            'Email API for your own domain with DKIM signing, delivery logs and webhooks. Send login codes, receipts and alerts with one HTTP request.',
+        categories: ['Email'],
+        url: 'https://bulkmail.dev',
+        keywords: ['email', 'api', 'transactional', 'otp', 'webhook'],
     },
     {
         name: 'BulkPicTools',

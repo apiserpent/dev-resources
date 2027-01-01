@@ -106,6 +106,14 @@ export const resources: Resource[] = [
         url: 'https://www.jetbrains.com/datagrip/',
     },
     {
+        name: 'datapuppy',
+        description:
+            'Datadog-style log explorer that runs in your terminal. Pipe in JSON logs from anywhere and search them live, with autocomplete, charts and tabs.',
+        categories: ['Logging', 'Terminal', 'Open Source'],
+        url: 'https://github.com/mdijkstra-oss/datapuppy',
+        keywords: ['logs', 'json', 'jsonl', 'log viewer', 'tui', 'cli', 'debugging', 'observability'],
+    },
+    {
         name: 'DAXRM',
         description:
             'DAXRM, The all-in-one CRM for digital marketers. Streamline SEO, PPC, and campaign management with real-time rank tracking and effortless drag-and-drop reporting.',
@@ -529,6 +537,14 @@ export const resources: Resource[] = [
             'An optimized site generator in React. Docusaurus helps you to move fast and write content. Build documentation websites, blogs, marketing pages, and more.',
         categories: ['Documentation', 'Blog'],
         url: 'https://docusaurus.io',
+    },
+    {
+        name: 'DoDomain',
+        description:
+            'Custom domains for SaaS: your customers connect their own domain in one click, and DoDomain writes and verifies the DNS records.',
+        categories: ['Domain', 'Tooling'],
+        url: 'https://dodomain.io',
+        keywords: ['custom domains', 'dns', 'saas', 'api', 'sdk'],
     },
     {
         name: 'DOM Events',

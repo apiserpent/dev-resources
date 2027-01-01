@@ -483,6 +483,14 @@ export const resources: Resource[] = [
         url: 'https://airtable.com/',
     },
     {
+        name: 'AISIX',
+        description:
+            'Self-hosted AI gateway that routes requests across model providers and lets developers limit which models each API key can use.',
+        categories: ['AI', 'API Building', 'Open Source'],
+        url: 'https://api7.ai/ai-gateway',
+        keywords: ['llm', 'gateway', 'model routing', 'rust'],
+    },
+    {
         name: 'aiwget',
         description:
             "Best AI Tools Directory for Indie Hackers, Creators, and More.Free Submit, Unique Editor's Review, Social Media Promote.",
@@ -915,6 +923,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Productivity'],
         url: 'https://automater.ai',
         keywords: ['ai coding', 'coding agents', 'session history', 'usage tracking', 'desktop app'],
+    },
+    {
+        name: 'Automatio',
+        description:
+            'AI agent for coding, research and web tasks. Describe a job and it writes and runs code, uses a real browser and returns the result.',
+        categories: ['AI'],
+        url: 'https://automatio.ai',
+        keywords: ['ai agent', 'coding', 'research', 'browser'],
     },
     {
         name: 'Automation Tools Directory',

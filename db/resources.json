@@ -1,5 +1,5 @@
 {
-"count": 1664,
+"count": 1678,
 "data": [
     {
         "name": "1001 Fonts",
@@ -1055,6 +1055,22 @@
         "url": "https://airtable.com/"
     },
     {
+        "name": "AISIX",
+        "description": "Self-hosted AI gateway that routes requests across model providers and lets developers limit which models each API key can use.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Open Source"
+        ],
+        "url": "https://api7.ai/ai-gateway",
+        "keywords": [
+            "llm",
+            "gateway",
+            "model routing",
+            "rust"
+        ]
+    },
+    {
         "name": "aiwget",
         "description": "Best AI Tools Directory for Indie Hackers, Creators, and More.Free Submit, Unique Editor's Review, Social Media Promote.",
         "categories": [
@@ -1802,6 +1818,20 @@
             "session history",
             "usage tracking",
             "desktop app"
+        ]
+    },
+    {
+        "name": "Automatio",
+        "description": "AI agent for coding, research and web tasks. Describe a job and it writes and runs code, uses a real browser and returns the result.",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://automatio.ai",
+        "keywords": [
+            "ai agent",
+            "coding",
+            "research",
+            "browser"
         ]
     },
     {
@@ -2576,6 +2606,20 @@
         ]
     },
     {
+        "name": "Blue Team Jobs",
+        "description": "Blue Team Jobs is a job board for defensive cybersecurity roles only: SOC analyst, incident response, detection engineering, DFIR and threat hunting.",
+        "categories": [
+            "Job"
+        ],
+        "url": "https://blueteamjobs.com",
+        "keywords": [
+            "cybersecurity",
+            "blue-team",
+            "soc",
+            "job-board"
+        ]
+    },
+    {
         "name": "Blurbackground AI",
         "description": "Blurbackground.AI is a free online tool to edit background swiftly.",
         "categories": [
@@ -2908,6 +2952,22 @@
         ]
     },
     {
+        "name": "broken-proxy",
+        "description": "Local HTTP proxy that fails on purpose (407, 429, 502, hang, drop, slow) to test how your code handles proxy errors. One Python file, MIT.",
+        "categories": [
+            "Testing",
+            "Open Source"
+        ],
+        "url": "https://github.com/geckoproxies/broken-proxy",
+        "keywords": [
+            "proxy",
+            "testing",
+            "http",
+            "fault-injection",
+            "python"
+        ]
+    },
+    {
         "name": "Browserling",
         "description": "Try for free now! Cross browser test your website immediately in all web browsers - Internet Explorer, Edge, Chrome, Safari, Firefox, and Opera.",
         "categories": [
@@ -2995,6 +3055,21 @@
             "release management",
             "build management",
             "binaries"
+        ]
+    },
+    {
+        "name": "BulkMail",
+        "description": "Email API for your own domain with DKIM signing, delivery logs and webhooks. Send login codes, receipts and alerts with one HTTP request.",
+        "categories": [
+            "Email"
+        ],
+        "url": "https://bulkmail.dev",
+        "keywords": [
+            "email",
+            "api",
+            "transactional",
+            "otp",
+            "webhook"
         ]
     },
     {
@@ -5748,6 +5823,26 @@
         "url": "https://www.jetbrains.com/datagrip/"
     },
     {
+        "name": "datapuppy",
+        "description": "Datadog-style log explorer that runs in your terminal. Pipe in JSON logs from anywhere and search them live, with autocomplete, charts and tabs.",
+        "categories": [
+            "Logging",
+            "Terminal",
+            "Open Source"
+        ],
+        "url": "https://github.com/mdijkstra-oss/datapuppy",
+        "keywords": [
+            "logs",
+            "json",
+            "jsonl",
+            "log viewer",
+            "tui",
+            "cli",
+            "debugging",
+            "observability"
+        ]
+    },
+    {
         "name": "DAXRM",
         "description": "DAXRM, The all-in-one CRM for digital marketers. Streamline SEO, PPC, and campaign management with real-time rank tracking and effortless drag-and-drop reporting.",
         "categories": [
@@ -6438,6 +6533,22 @@
             "Blog"
         ],
         "url": "https://docusaurus.io"
+    },
+    {
+        "name": "DoDomain",
+        "description": "Custom domains for SaaS: your customers connect their own domain in one click, and DoDomain writes and verifies the DNS records.",
+        "categories": [
+            "Domain",
+            "Tooling"
+        ],
+        "url": "https://dodomain.io",
+        "keywords": [
+            "custom domains",
+            "dns",
+            "saas",
+            "api",
+            "sdk"
+        ]
     },
     {
         "name": "DOM Events",
@@ -9008,6 +9119,24 @@
         "url": "https://getterms.io/"
     },
     {
+        "name": "GifSizer",
+        "description": "Browser-local Gifsicle-WASM toolkit for shrinking GitHub README, PR, and docs demo GIFs to exact byte caps via binary-search compression, multi-core Web Worker batch ZIP, and a 55-spec platform upload reference. Zero server uploads.",
+        "categories": [
+            "Image",
+            "Design",
+            "Tooling"
+        ],
+        "url": "https://gifsizer.com",
+        "keywords": [
+            "gif",
+            "wasm",
+            "gifsicle",
+            "readme",
+            "compression",
+            "web-workers"
+        ]
+    },
+    {
         "name": "GifSnap API",
         "description": "GIF search API and native/web SDKs for adding animated media to apps with JavaScript, React, Angular, Swift and Kotlin.",
         "categories": [
@@ -9606,6 +9735,25 @@
             "Color"
         ],
         "url": "https://www.happyhues.co/"
+    },
+    {
+        "name": "HarnessMap",
+        "description": "Independent directory comparing AI coding agents, CLI harnesses, MCP servers, and agent skills, with compatibility, pricing, and status tracking.",
+        "categories": [
+            "AI",
+            "Productivity",
+            "Tooling"
+        ],
+        "url": "https://harnessmap.dev/",
+        "keywords": [
+            "ai coding agents",
+            "coding harness",
+            "mcp servers",
+            "agent skills",
+            "comparison",
+            "developer tools",
+            "directory"
+        ]
     },
     {
         "name": "HarperDB",
@@ -11947,6 +12095,23 @@
         ]
     },
     {
+        "name": "Logiover",
+        "description": "Edge-cached JSON REST APIs, Pay-Per-Event web scrapers, a 75-tool MIT MCP Server for Claude & Cursor, and 14 free client-side browser developer tools (IBAN, EU VAT, DMARC/SPF, VIN, GTIN, HTTP Security Headers & llms.txt).",
+        "categories": [
+            "API Building",
+            "Scraping",
+            "Tooling"
+        ],
+        "url": "https://logiover.com",
+        "keywords": [
+            "rest api",
+            "web scraping",
+            "mcp server",
+            "developer tools",
+            "open data"
+        ]
+    },
+    {
         "name": "logoapi.sh",
         "description": "Free company logo API. SVG logo by domain, no API key or signup. A free alternative to the Clearbit Logo API.",
         "categories": [
@@ -12772,6 +12937,21 @@
             "Database"
         ],
         "url": "https://www.microsoft.com/en-us/sql-server"
+    },
+    {
+        "name": "Migration Desk",
+        "description": "Compare a redirect map with a post-deploy crawl offline. Flag wrong destinations even when the final response is 200. $39 once for desktop Chrome.",
+        "categories": [
+            "Testing",
+            "SEO"
+        ],
+        "url": "https://quicksummit.net/migration-desk/",
+        "keywords": [
+            "redirects",
+            "site migration",
+            "csv",
+            "http"
+        ]
     },
     {
         "name": "MileArc",
@@ -14097,6 +14277,28 @@
             "layout inspector",
             "talkback",
             "rtl"
+        ]
+    },
+    {
+        "name": "OkkProxy",
+        "description": "OkkProxy provides affordable residential, ISP, mobile, and datacenter proxies for web scraping, AI agents, automation, SEO, and data collection.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://okkproxy.com",
+        "keywords": [
+            "proxy",
+            "proxies",
+            "residential proxy",
+            "web scraping",
+            "AI agents",
+            "automation",
+            "data collection",
+            "SEO",
+            "ISP proxy",
+            "mobile proxy",
+            "datacenter proxy",
+            "API"
         ]
     },
     {
@@ -15486,6 +15688,24 @@
             "Testing"
         ],
         "url": "https://polypane.app/"
+    },
+    {
+        "name": "PoreLab INCI Parser",
+        "description": "Zero-dependency JS/Go cosmetic INCI ingredient parser, 912-rule open MIT dataset, and local stdio MCP server with FDA/EU 1%-line weighting.",
+        "categories": [
+            "Open Source",
+            "Library"
+        ],
+        "url": "https://github.com/victorjones2027/inci-comedogenic-parser",
+        "keywords": [
+            "open-source",
+            "javascript",
+            "go",
+            "mcp",
+            "parser",
+            "dataset",
+            "inci"
+        ]
     },
     {
         "name": "PostgreSQL",
@@ -18632,6 +18852,24 @@
             "Startup"
         ],
         "url": "https://www.slowandsteadypodcast.com/"
+    },
+    {
+        "name": "Smart Downloader",
+        "description": "Free web tool and open-source Chrome extension that scans live official publisher pages and GitHub Releases to find verified Windows and macOS software downloads while filtering out fake ads and adware mirrors.",
+        "categories": [
+            "Security",
+            "Extension",
+            "Tooling"
+        ],
+        "url": "https://smart-downloader.com/",
+        "keywords": [
+            "official downloads",
+            "anti-malvertising",
+            "windows",
+            "macos",
+            "chrome extension",
+            "security"
+        ]
     },
     {
         "name": "Smashing Magazine",
