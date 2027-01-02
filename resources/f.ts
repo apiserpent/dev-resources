@@ -84,6 +84,14 @@ export const resources: Resource[] = [
         keywords: ['feedback', 'roadmap', 'changelog', 'open source', 'AI'],
     },
     {
+        name: 'FetchFox',
+        description:
+            'Build scrapers with the JavaScript or TypeScript SDK, then reuse them for fast, low-cost extraction of structured data with field-level citations.',
+        categories: ['Scraping'],
+        url: 'https://fetchfox.ai/',
+        keywords: ['web scraping', 'data extraction', 'API', 'TypeScript', 'MCP'],
+    },
+    {
         name: 'Figma',
         description:
             'Build better products as a team. Design, prototype, and gather feedback all in one place with Figma.',
@@ -638,6 +646,14 @@ export const resources: Resource[] = [
         categories: ['AI', 'Animation', 'Image'],
         url: 'https://www.framesprite.com/',
         keywords: ['sprite', '2d game', 'sprite sheet', 'animation', 'pixel art', 'unity', 'godot'],
+    },
+    {
+        name: 'Free Best Router',
+        description:
+            'Self-hosted OpenAI-compatible router that falls back across free-tier AI providers when a free model hits rate limits or fails.',
+        categories: ['AI', 'Open Source', 'Tooling'],
+        url: 'https://github.com/MajidAsghariTabrizi/free-best-router',
+        keywords: ['ai', 'llm', 'router', 'gateway', 'free', 'fallback', 'openai-compatible', 'self-hosted'],
     },
     {
         name: 'Free Faces',

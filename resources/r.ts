@@ -340,6 +340,14 @@ export const resources: Resource[] = [
         keywords: ['remix-icon', 'icon', 'svg', 'icon-font', 'icon-pack'],
     },
     {
+        name: 'Remoet',
+        description:
+            "Tech jobs from companies' own careers pages, rechecked daily. Filter by technology, location and remote policy.",
+        categories: ['Job', 'Remote'],
+        url: 'https://www.remoet.dev/',
+        keywords: ['jobs', 'careers', 'remote', 'developer', 'tech-stack'],
+    },
+    {
         name: 'Remote Leaf',
         description:
             'Remote Leaf aggregates remote jobs in one organized place from 60+ remote job boards, company career pages, AngelList, Linkedin, Reddit, Twitter, Facebook groups and Hacker news hiring.',
@@ -622,6 +630,14 @@ export const resources: Resource[] = [
         categories: ['Video', 'Image', 'Storage'],
         url: 'https://rixl.com',
         keywords: ['video', 'image', 'hls', 'transcoding', 'media api', 'cdn', 'sdk'],
+    },
+    {
+        name: 'Rizamo',
+        description:
+            'Developer platform for social media: a REST API, an MCP server and TypeScript and Python SDKs to publish posts, read results and answer comments.',
+        categories: ['Social Media'],
+        url: 'https://rizamo.com',
+        keywords: ['social media api', 'mcp', 'rest api', 'typescript', 'python'],
     },
     {
         name: 'Roadmap SH',

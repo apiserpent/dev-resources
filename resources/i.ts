@@ -208,6 +208,25 @@ export const resources: Resource[] = [
         keywords: ['ai coding agent', 'cli', 'terminal', 'claude', 'gpt', 'gemini', 'mcp'],
     },
     {
+        name: 'ImageTo3D',
+        description:
+            'AI image-to-3D generator with a developer API: turn a photo or image URL into an editable, exportable GLB mesh via REST (list models, submit, poll, download), with an OpenAPI 3.1 spec and free trial credits.',
+        categories: ['AI', 'Image', 'Tooling'],
+        url: 'https://image-to-3d.app',
+        keywords: [
+            'image to 3d',
+            '3d model generator',
+            'glb',
+            'obj',
+            'stl',
+            'ai 3d',
+            'rest api',
+            '3d assets',
+            'game development',
+            '3d printing',
+        ],
+    },
+    {
         name: 'imagetoolbox',
         description:
             'Converts images to WebP or AVIF and compresses JPG or WebP to fit a size you pick, in the browser. Also makes favicons. Nothing is uploaded.',
@@ -410,6 +429,14 @@ export const resources: Resource[] = [
         categories: ['Tooling', 'Security', 'API Building'],
         url: 'https://ipkit.dev',
         keywords: ['ip lookup', 'ip geolocation', 'asn', 'vpn detection', 'proxy detection', 'tor', 'json api'],
+    },
+    {
+        name: 'IPvsIP',
+        description:
+            'Zero-tracker suite of 76 browser-local IP, CIDR/VLSM, IPv6, BGP, DNS and Linux VPS utilities, stateless dual-stack curl IP API, and daily 4-vendor VPS cost observatory.',
+        categories: ['Tooling', 'Hosting', 'API Building'],
+        url: 'https://ipvsip.com',
+        keywords: ['ip lookup', 'cidr', 'subnet calculator', 'ipv6', 'dns', 'vps cost', 'devops', 'json api'],
     },
     {
         name: 'IPWho IP Geolocation API',

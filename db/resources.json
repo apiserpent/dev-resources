@@ -1,5 +1,5 @@
 {
-"count": 1678,
+"count": 1693,
 "data": [
     {
         "name": "1001 Fonts",
@@ -481,6 +481,20 @@
             "calling windows",
             "consent",
             "do not call"
+        ]
+    },
+    {
+        "name": "Agent Index",
+        "description": "Directory of AI agents, MCP servers and public APIs, searchable by task",
+        "categories": [
+            "AI"
+        ],
+        "url": "https://aiagentindex.com",
+        "keywords": [
+            "ai agents",
+            "mcp servers",
+            "public apis",
+            "directory"
         ]
     },
     {
@@ -7308,6 +7322,23 @@
         ]
     },
     {
+        "name": "Evalkeeper",
+        "description": "TypeScript eval harness that compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost.",
+        "categories": [
+            "AI",
+            "Testing",
+            "Open Source"
+        ],
+        "url": "https://github.com/seanhudson/evalkeeper",
+        "keywords": [
+            "llm evals",
+            "eval harness",
+            "model comparison",
+            "typescript",
+            "regression testing"
+        ]
+    },
+    {
         "name": "EveryInfra",
         "description": "One API key for structured data from 90 platforms (RedNote, Douyin, TikTok, Amazon and more), web search and CAPTCHA solving via REST, MCP or SDK.",
         "categories": [
@@ -7601,6 +7632,21 @@
             "changelog",
             "open source",
             "AI"
+        ]
+    },
+    {
+        "name": "FetchFox",
+        "description": "Build scrapers with the JavaScript or TypeScript SDK, then reuse them for fast, low-cost extraction of structured data with field-level citations.",
+        "categories": [
+            "Scraping"
+        ],
+        "url": "https://fetchfox.ai/",
+        "keywords": [
+            "web scraping",
+            "data extraction",
+            "API",
+            "TypeScript",
+            "MCP"
         ]
     },
     {
@@ -8459,6 +8505,26 @@
             "pixel art",
             "unity",
             "godot"
+        ]
+    },
+    {
+        "name": "Free Best Router",
+        "description": "Self-hosted OpenAI-compatible router that falls back across free-tier AI providers when a free model hits rate limits or fails.",
+        "categories": [
+            "AI",
+            "Open Source",
+            "Tooling"
+        ],
+        "url": "https://github.com/MajidAsghariTabrizi/free-best-router",
+        "keywords": [
+            "ai",
+            "llm",
+            "router",
+            "gateway",
+            "free",
+            "fallback",
+            "openai-compatible",
+            "self-hosted"
         ]
     },
     {
@@ -10513,6 +10579,28 @@
         ]
     },
     {
+        "name": "ImageTo3D",
+        "description": "AI image-to-3D generator with a developer API: turn a photo or image URL into an editable, exportable GLB mesh via REST (list models, submit, poll, download), with an OpenAPI 3.1 spec and free trial credits.",
+        "categories": [
+            "AI",
+            "Image",
+            "Tooling"
+        ],
+        "url": "https://image-to-3d.app",
+        "keywords": [
+            "image to 3d",
+            "3d model generator",
+            "glb",
+            "obj",
+            "stl",
+            "ai 3d",
+            "rest api",
+            "3d assets",
+            "game development",
+            "3d printing"
+        ]
+    },
+    {
         "name": "imagetoolbox",
         "description": "Converts images to WebP or AVIF and compresses JPG or WebP to fit a size you pick, in the browser. Also makes favicons. Nothing is uploaded.",
         "categories": [
@@ -10823,6 +10911,26 @@
             "vpn detection",
             "proxy detection",
             "tor",
+            "json api"
+        ]
+    },
+    {
+        "name": "IPvsIP",
+        "description": "Zero-tracker suite of 76 browser-local IP, CIDR/VLSM, IPv6, BGP, DNS and Linux VPS utilities, stateless dual-stack curl IP API, and daily 4-vendor VPS cost observatory.",
+        "categories": [
+            "Tooling",
+            "Hosting",
+            "API Building"
+        ],
+        "url": "https://ipvsip.com",
+        "keywords": [
+            "ip lookup",
+            "cidr",
+            "subnet calculator",
+            "ipv6",
+            "dns",
+            "vps cost",
+            "devops",
             "json api"
         ]
     },
@@ -11435,6 +11543,25 @@
             "claude code",
             "cursor",
             "video api"
+        ]
+    },
+    {
+        "name": "Kokonut UI",
+        "description": "Open-source React components for app interfaces and AI chat, built with Tailwind CSS and Motion and installed with the shadcn CLI.",
+        "categories": [
+            "UI",
+            "AI",
+            "Open Source"
+        ],
+        "url": "https://kokonutui.com",
+        "keywords": [
+            "react",
+            "components",
+            "shadcn",
+            "tailwind css",
+            "ai chat",
+            "motion",
+            "mcp"
         ]
     },
     {
@@ -13232,6 +13359,24 @@
         ]
     },
     {
+        "name": "MondayMedic",
+        "description": "Checks apps built with Lovable, Bolt or Cursor for leaked keys and open Supabase tables. Free browser tools check Supabase RLS. Not a full security audit.",
+        "categories": [
+            "Security",
+            "Database",
+            "Testing"
+        ],
+        "url": "https://mondaymedic.com",
+        "keywords": [
+            "supabase",
+            "rls",
+            "row level security",
+            "lovable",
+            "bolt",
+            "cursor"
+        ]
+    },
+    {
         "name": "MongoDB",
         "description": "MongoDB is a source-available cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with optional schemas.",
         "categories": [
@@ -14241,6 +14386,23 @@
         ]
     },
     {
+        "name": "OG Image Generator",
+        "description": "Make 1200×630 Open Graph images in the browser, preview them in a chat, and copy the HTML or Next.js meta tags. Free, no account.",
+        "categories": [
+            "Image",
+            "Social Media",
+            "SEO"
+        ],
+        "url": "https://ogimagegenerator.org",
+        "keywords": [
+            "og-image",
+            "open-graph",
+            "social-preview",
+            "meta-tags",
+            "twitter-card"
+        ]
+    },
+    {
         "name": "og-meta-checker",
         "description": "Zero-dependency Node.js CLI to audit Open Graph, Twitter/X, Discord, Slack, and WhatsApp link preview tags against 2026 platform specs in CI or locally.",
         "categories": [
@@ -15084,6 +15246,24 @@
         ]
     },
     {
+        "name": "PasteShield",
+        "description": "Replaces API keys, tokens and database URLs with placeholders before code reaches an AI assistant, then restores them locally in the reply.",
+        "categories": [
+            "Security",
+            "Extension",
+            "AI"
+        ],
+        "url": "https://github.com/963239327/pasteshield-secret-sanitizer",
+        "keywords": [
+            "vscode extension",
+            "secrets",
+            "redaction",
+            "api keys",
+            "claude code",
+            "cli"
+        ]
+    },
+    {
         "name": "Patterninja",
         "description": "Combine images from our free library or use your own. Produced patterns can be downloaded in high resolution and used for printing and the web.",
         "categories": [
@@ -15149,6 +15329,26 @@
             "shadcn",
             "component registry",
             "open source"
+        ]
+    },
+    {
+        "name": "PayOnceKit",
+        "description": "Astro 5 and Cloudflare Pages starter kit for shipping pay-once local-first PWAs with offline ECDSA P-256 WebCrypto license verification, 3-device seat management, and Creem webhook issuance. Includes a free MIT core and live browser sandbox.",
+        "categories": [
+            "Template",
+            "Security",
+            "Tooling"
+        ],
+        "url": "https://kit.xiaomidi.fun/",
+        "keywords": [
+            "astro",
+            "cloudflare pages",
+            "pwa",
+            "local-first",
+            "licensing",
+            "webcrypto",
+            "ecdsa",
+            "boilerplate"
         ]
     },
     {
@@ -16891,6 +17091,22 @@
         ]
     },
     {
+        "name": "Remoet",
+        "description": "Tech jobs from companies' own careers pages, rechecked daily. Filter by technology, location and remote policy.",
+        "categories": [
+            "Job",
+            "Remote"
+        ],
+        "url": "https://www.remoet.dev/",
+        "keywords": [
+            "jobs",
+            "careers",
+            "remote",
+            "developer",
+            "tech-stack"
+        ]
+    },
+    {
         "name": "Remote Leaf",
         "description": "Remote Leaf aggregates remote jobs in one organized place from 60+ remote job boards, company career pages, AngelList, Linkedin, Reddit, Twitter, Facebook groups and Hacker news hiring.",
         "categories": [
@@ -17343,6 +17559,21 @@
             "media api",
             "cdn",
             "sdk"
+        ]
+    },
+    {
+        "name": "Rizamo",
+        "description": "Developer platform for social media: a REST API, an MCP server and TypeScript and Python SDKs to publish posts, read results and answer comments.",
+        "categories": [
+            "Social Media"
+        ],
+        "url": "https://rizamo.com",
+        "keywords": [
+            "social media api",
+            "mcp",
+            "rest api",
+            "typescript",
+            "python"
         ]
     },
     {
@@ -19251,6 +19482,23 @@
             "timezone",
             "device emulation",
             "browser extension"
+        ]
+    },
+    {
+        "name": "SpriteAI.io",
+        "description": "Build 2D character animations from a reference drawing and export sprite sheets with frame data for game engines such as Godot and Unity.",
+        "categories": [
+            "Animation",
+            "Image",
+            "AI"
+        ],
+        "url": "https://spriteai.io",
+        "keywords": [
+            "game development",
+            "sprite sheet",
+            "pixel art",
+            "godot",
+            "unity"
         ]
     },
     {
@@ -22455,6 +22703,25 @@
             "voice to text",
             "speech to text",
             "voice typing"
+        ]
+    },
+    {
+        "name": "VoiceAIEval",
+        "description": "Independent AI voice agent and speech API pricing benchmark with an interactive 10,000-minute cost calculator and open MIT pricing dataset.",
+        "categories": [
+            "AI",
+            "API Building",
+            "Audio"
+        ],
+        "url": "https://voiceaieval.com",
+        "keywords": [
+            "voice ai",
+            "speech api",
+            "tts",
+            "stt",
+            "pricing",
+            "benchmark",
+            "cost calculator"
         ]
     },
     {
